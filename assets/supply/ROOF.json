@@ -1,0 +1,44 @@
+{
+ "files": {
+  "color": {
+   "path": "pbr/acg_surfaceimperfections009/color.jpg",
+   "sha256": "c391a288966067476d958d3dbeed1861219f31060e99897dd7574d6bd6316c34"
+  },
+  "normal": {
+   "path": "pbr/acg_surfaceimperfections009/normal.jpg",
+   "sha256": "c29ced9321b54868b70aa38f250eda3d25b6faf939f7406fbe5fee4b3b6fb4a3"
+  },
+  "opacity": {
+   "path": "pbr/acg_surfaceimperfections009/opacity.jpg",
+   "sha256": "c391a288966067476d958d3dbeed1861219f31060e99897dd7574d6bd6316c34"
+  }
+ },
+ "package": "ROOF",
+ "request": {
+  "fallback": "build mineral streaks and dried drop edges into pane optical density from seeded multiscale noise",
+  "kind": "pbr",
+  "tags": [
+   "imperfection",
+   "stains",
+   "water"
+  ]
+ },
+ "source": {
+  "author": "ambientCG (Lennart Demes)",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "acg_surfaceimperfections009",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "estimate",
+  "size_m": 0.5,
+  "source": "ambientCG",
+  "url": "https://ambientcg.com/a/SurfaceImperfections009"
+ },
+ "status": "supplied"
+}

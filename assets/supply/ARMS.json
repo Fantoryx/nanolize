@@ -1,0 +1,54 @@
+{
+ "files": {
+  "color": {
+   "path": "pbr/acg_paintedmetal004/color.jpg",
+   "sha256": "8baf917d2c12f96615543638ed69f44fbfded2c365bcacc2e6f9cfa764de97ce"
+  },
+  "disp": {
+   "path": "pbr/acg_paintedmetal004/disp.jpg",
+   "sha256": "157dd445d1882453b3cd9474f1ee06cd1ceac8af12c31a8697e3b26fc39b21e7"
+  },
+  "metal": {
+   "path": "pbr/acg_paintedmetal004/metal.jpg",
+   "sha256": "e64dfb24a9da15dac4d1b52b1f20eec7e659d56a1a1957e92656c7e27a511945"
+  },
+  "normal": {
+   "path": "pbr/acg_paintedmetal004/normal.jpg",
+   "sha256": "57d871803c085c223511202de64f4a238288149c837e2156d53c8bc4a98eb2ba"
+  },
+  "opacity": {
+   "path": "pbr/acg_paintedmetal004/opacity.jpg",
+   "sha256": "55484f5b14e925eea41034ab6b02f6ce192e6044b7befdd6fcc7e6c6e938d206"
+  },
+  "rough": {
+   "path": "pbr/acg_paintedmetal004/rough.jpg",
+   "sha256": "4c02c7319692ca8910e2000bea35f06692d3f6dc931d31faac138ad7d0304fa1"
+  }
+ },
+ "package": "ARMS",
+ "request": {
+  "fallback": "oxide primer and chipped enamel from local mesh wear masks with photographed scratch roughness",
+  "kind": "pbr",
+  "tags": [
+   "painted",
+   "metal",
+   "red"
+  ]
+ },
+ "source": {
+  "extent_m": null,
+  "id": "acg_paintedmetal004",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "unknown",
+  "size_m": null,
+  "source": "ambientCG",
+  "url": "https://ambientcg.com/a/PaintedMetal004"
+ },
+ "status": "supplied"
+}

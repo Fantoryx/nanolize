@@ -1,0 +1,2234 @@
+[
+ {
+  "id": "FLOOR",
+  "title": "Sprung beech, court paint and swept margins",
+  "box": [
+   [
+    -14.3,
+    -16,
+    -0.22
+   ],
+   [
+    14.3,
+    13,
+    0
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "continuous sprung deck",
+    "count": 1
+   },
+   {
+    "thing": "board courses, running along Y at 95 mm pitch",
+    "count": 301
+   },
+   {
+    "thing": "green field",
+    "count": 1
+   },
+   {
+    "thing": "long white side stripes",
+    "count": 4
+   },
+   {
+    "thing": "white transverse stripes",
+    "count": 6
+   },
+   {
+    "thing": "centre service stripes",
+    "count": 2
+   },
+   {
+    "thing": "dark 50 mm arc",
+    "count": 1
+   },
+   {
+    "thing": "pairs of dim speed test marks",
+    "count": 2
+   },
+   {
+    "thing": "perimeter expansion joints",
+    "count": 4
+   },
+   {
+    "thing": "pinhead-sized flush plugs at a patched board",
+    "count": 10
+   },
+   {
+    "thing": "fine grit clusters beyond the swept margin",
+    "count": 12
+   },
+   {
+    "thing": "small flakes of plaster at edges",
+    "count": 24
+   },
+   {
+    "thing": "leaf fragments by the end walls",
+    "count": 9
+   },
+   {
+    "thing": "old oil drops at RED end",
+    "count": 3
+   },
+   {
+    "thing": "hairline scoring marks at the landing in the clear coat",
+    "count": 6
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "broad stance arcs worn to beech",
+    "count": 2
+   },
+   {
+    "thing": "pale lunge scars",
+    "count": 4
+   },
+   {
+    "thing": "interrupted edge chips in paint",
+    "count": 17
+   },
+   {
+    "thing": "heel pivots",
+    "count": 9
+   },
+   {
+    "thing": "narrow skid clusters",
+    "count": 5
+   },
+   {
+    "thing": "offset ghost repaint",
+    "count": 1
+   },
+   {
+    "thing": "darkened replacement staves",
+    "count": 7
+   },
+   {
+    "thing": "irregular islands of dull varnish",
+    "count": 3
+   },
+   {
+    "thing": "water-blackened perimeter seams",
+    "count": 2
+   },
+   {
+    "thing": "lengthwise scrape cut through a sideline",
+    "count": 1
+   },
+   {
+    "thing": "heel impact dents",
+    "count": 4
+   },
+   {
+    "thing": "wiped streak through old drops",
+    "count": 1
+   }
+  ],
+  "moving": [
+   "Reflections of feet, posts, racket and shuttle move in the lacquer"
+  ],
+  "seen": {
+   "S1": "no",
+   "S2": "no",
+   "S3": "mid",
+   "S4": "no",
+   "S5": "mid",
+   "S6": "near",
+   "S7": "mid"
+  }
+ },
+ {
+  "id": "HALL",
+  "title": "Concrete forks, gallery, envelope and services",
+  "box": [
+   [
+    -14.65,
+    -16.4,
+    0
+   ],
+   [
+    14.65,
+    13.4,
+    13.35
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "Y piers with cast shaft",
+    "count": 4
+   },
+   {
+    "thing": "tapered arms",
+    "count": 8
+   },
+   {
+    "thing": "chipped plinths",
+    "count": 4
+   },
+   {
+    "thing": "header beam",
+    "count": 1
+   },
+   {
+    "thing": "twin-level gallery parapet",
+    "count": 1
+   },
+   {
+    "thing": "recessed louvre groups",
+    "count": 5
+   },
+   {
+    "thing": "deep ribbed end walls",
+    "count": 2
+   },
+   {
+    "thing": "plain rear camera wall",
+    "count": 1
+   },
+   {
+    "thing": "full bay backing wall",
+    "count": 1
+   },
+   {
+    "thing": "amber rectangular maintenance sconces",
+    "count": 4
+   },
+   {
+    "thing": "P1 junction box with latch",
+    "count": 1
+   },
+   {
+    "thing": "clipped vertical conduits",
+    "count": 3
+   },
+   {
+    "thing": "hanging insulated cable loop",
+    "count": 1
+   },
+   {
+    "thing": "clamp bands",
+    "count": 19
+   },
+   {
+    "thing": "drainpipes threading the forks",
+    "count": 2
+   },
+   {
+    "thing": "stencilled 04 on P2",
+    "count": 1
+   },
+   {
+    "thing": "derelict end radiator guards",
+    "count": 2
+   },
+   {
+    "thing": "lengths of wall skirting",
+    "count": 3
+   },
+   {
+    "thing": "blank plate over a former switch",
+    "count": 1
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "water runs from arm joints",
+    "count": 7
+   },
+   {
+    "thing": "exposed stone spalls",
+    "count": 3
+   },
+   {
+    "thing": "tide stains at plinths",
+    "count": 4
+   },
+   {
+    "thing": "paired sets of ghost fixing holes",
+    "count": 2
+   },
+   {
+    "thing": "loose conduit saddle",
+    "count": 1
+   },
+   {
+    "thing": "crooked box lid",
+    "count": 1
+   },
+   {
+    "thing": "replaced rib strips",
+    "count": 3
+   },
+   {
+    "thing": "dented grille",
+    "count": 1
+   },
+   {
+    "thing": "hairline concrete crack",
+    "count": 1
+   },
+   {
+    "thing": "sooted lamp hoods",
+    "count": 2
+   },
+   {
+    "thing": "salt bloom below a drain",
+    "count": 1
+   },
+   {
+    "thing": "eroded bridge on the 04",
+    "count": 1
+   }
+  ],
+  "moving": [],
+  "seen": {
+   "S1": "far",
+   "S2": "far",
+   "S3": "far",
+   "S4": "far",
+   "S5": "far",
+   "S6": "far",
+   "S7": "far"
+  }
+ },
+ {
+  "id": "BAY",
+  "title": "Door recess, retired seating, banner and stores",
+  "box": [
+   [
+    -8.29,
+    8.93,
+    0
+   ],
+   [
+    8.03,
+    12.99,
+    7.99
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "riveted dark steel door leaves",
+    "count": 2
+   },
+   {
+    "thing": "vertical pull bars",
+    "count": 2
+   },
+   {
+    "thing": "barrel hinges",
+    "count": 6
+   },
+   {
+    "thing": "kick plates",
+    "count": 2
+   },
+   {
+    "thing": "threshold",
+    "count": 1
+   },
+   {
+    "thing": "stitched maroon pennant",
+    "count": 1
+   },
+   {
+    "thing": "gold three-feather emblem",
+    "count": 1
+   },
+   {
+    "thing": "row of illegible fragments",
+    "count": 1
+   },
+   {
+    "thing": "hanger rod",
+    "count": 1
+   },
+   {
+    "thing": "sewn hanger tabs",
+    "count": 8
+   },
+   {
+    "thing": "short chains",
+    "count": 2
+   },
+   {
+    "thing": "banks of wood on steel",
+    "count": 2
+   },
+   {
+    "thing": "descending plank tiers",
+    "count": 10
+   },
+   {
+    "thing": "stepped steel frames",
+    "count": 8
+   },
+   {
+    "thing": "aisle treads",
+    "count": 5
+   },
+   {
+    "thing": "tubular handrail",
+    "count": 1
+   },
+   {
+    "thing": "two-door locker",
+    "count": 1
+   },
+   {
+    "thing": "paired louvre panels",
+    "count": 2
+   },
+   {
+    "thing": "army-green stackable crates",
+    "count": 5
+   },
+   {
+    "thing": "mustard push broom",
+    "count": 1
+   },
+   {
+    "thing": "repaired off-white chair",
+    "count": 1
+   },
+   {
+    "thing": "small padlock",
+    "count": 1
+   },
+   {
+    "thing": "violet paint patch",
+    "count": 1
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "warped seat lip",
+    "count": 1
+   },
+   {
+    "thing": "lighter replacement boards",
+    "count": 2
+   },
+   {
+    "thing": "rusty hinge run",
+    "count": 1
+   },
+   {
+    "thing": "crate stacked skew",
+    "count": 1
+   },
+   {
+    "thing": "worn violet locker patch",
+    "count": 1
+   },
+   {
+    "thing": "drilled-out hasp",
+    "count": 1
+   },
+   {
+    "thing": "wire splints on a chair",
+    "count": 2
+   },
+   {
+    "thing": "loose hem with sloping edge",
+    "count": 1
+   },
+   {
+    "thing": "worn holes in cloth",
+    "count": 3
+   },
+   {
+    "thing": "faded emblem crossing a fold",
+    "count": 1
+   },
+   {
+    "thing": "clipped-away letters",
+    "count": 4
+   },
+   {
+    "thing": "polished pull",
+    "count": 1
+   },
+   {
+    "thing": "dry leak stains",
+    "count": 2
+   }
+  ],
+  "moving": [
+   "Banner hem stirs above the doors"
+  ],
+  "seen": {
+   "S1": "no",
+   "S2": "no",
+   "S3": "far",
+   "S4": "no",
+   "S5": "far",
+   "S6": "far",
+   "S7": "far"
+  }
+ },
+ {
+  "id": "ROOF",
+  "title": "The gridded roof light and dark steel above",
+  "box": [
+   [
+    -14.3,
+    -16,
+    8.99
+   ],
+   [
+    14.3,
+    13,
+    13.85
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "sealed dark roof deck with raised central strip",
+    "count": 1
+   },
+   {
+    "thing": "upstand closures",
+    "count": 2
+   },
+   {
+    "thing": "rectangular skylight",
+    "count": 1
+   },
+   {
+    "thing": "square panes in nine by six grid",
+    "count": 54
+   },
+   {
+    "thing": "lengthwise bars",
+    "count": 10
+   },
+   {
+    "thing": "cross bars",
+    "count": 7
+   },
+   {
+    "thing": "perimeter flashings",
+    "count": 4
+   },
+   {
+    "thing": "primary lattice girders outside clear volume",
+    "count": 4
+   },
+   {
+    "thing": "diagonal braces",
+    "count": 18
+   },
+   {
+    "thing": "bearing pads",
+    "count": 8
+   },
+   {
+    "thing": "abandoned light troughs",
+    "count": 4
+   },
+   {
+    "thing": "suspension cables",
+    "count": 8
+   },
+   {
+    "thing": "clips on sagging power runs",
+    "count": 6
+   },
+   {
+    "thing": "rain channels",
+    "count": 2
+   },
+   {
+    "thing": "lengths of sealant",
+    "count": 12
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "dark coated panes",
+    "count": 9
+   },
+   {
+    "thing": "replacement panes",
+    "count": 4
+   },
+   {
+    "thing": "panes with radial cracks",
+    "count": 2
+   },
+   {
+    "thing": "dirty edge pools",
+    "count": 6
+   },
+   {
+    "thing": "loose cap strip",
+    "count": 1
+   },
+   {
+    "thing": "rust cascades off bolts",
+    "count": 3
+   },
+   {
+    "thing": "mismatched cable loops",
+    "count": 2
+   },
+   {
+    "thing": "missing light diffuser",
+    "count": 1
+   },
+   {
+    "thing": "paint losses at supports",
+    "count": 3
+   },
+   {
+    "thing": "soot bands along ribs",
+    "count": 2
+   }
+  ],
+  "moving": [],
+  "seen": {
+   "S1": "no",
+   "S2": "no",
+   "S3": "no",
+   "S4": "no",
+   "S5": "no",
+   "S6": "far",
+   "S7": "no"
+  }
+ },
+ {
+  "id": "NET",
+  "title": "Catenary, patched binding and posts",
+  "box": [
+   [
+    -0.115,
+    -3.17,
+    0
+   ],
+   [
+    0.115,
+    3.17,
+    1.58
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "rusty steel posts 40 mm diameter",
+    "count": 2
+   },
+   {
+    "thing": "round 200 mm flanges",
+    "count": 2
+   },
+   {
+    "thing": "dark anchor bolts",
+    "count": 8
+   },
+   {
+    "thing": "split collars at 400 mm",
+    "count": 2
+   },
+   {
+    "thing": "capped hook eyes",
+    "count": 2
+   },
+   {
+    "thing": "concealed tension cable",
+    "count": 1
+   },
+   {
+    "thing": "bound khaki header",
+    "count": 1
+   },
+   {
+    "thing": "hanging woven panel of 19 mm pitch",
+    "count": 1
+   },
+   {
+    "thing": "vertical bindings",
+    "count": 2
+   },
+   {
+    "thing": "individual ties",
+    "count": 10
+   },
+   {
+    "thing": "paler bottom cords",
+    "count": 2
+   },
+   {
+    "thing": "repair knots",
+    "count": 4
+   },
+   {
+    "thing": "cap crimps",
+    "count": 2
+   },
+   {
+    "thing": "rows of stitches",
+    "count": 2
+   },
+   {
+    "thing": "loose thread ends",
+    "count": 6
+   },
+   {
+    "thing": "dark cord tails at the flanges",
+    "count": 2
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "small tears in lower mesh",
+    "count": 2
+   },
+   {
+    "thing": "replacement knots of cobalt line",
+    "count": 4
+   },
+   {
+    "thing": "rubbed black handprints",
+    "count": 3
+   },
+   {
+    "thing": "faded seam patch",
+    "count": 1
+   },
+   {
+    "thing": "rough hems",
+    "count": 2
+   },
+   {
+    "thing": "mismatched cap",
+    "count": 1
+   },
+   {
+    "thing": "rust fans at eyes",
+    "count": 2
+   },
+   {
+    "thing": "bent flange washers",
+    "count": 3
+   },
+   {
+    "thing": "slipped tie",
+    "count": 1
+   },
+   {
+    "thing": "off-axis cord tail",
+    "count": 1
+   }
+  ],
+  "moving": [
+   "Slack tape breathes",
+   "Net ripples after landing"
+  ],
+  "seen": {
+   "S1": "no",
+   "S2": "no",
+   "S3": "mid",
+   "S4": "no",
+   "S5": "mid",
+   "S6": "near",
+   "S7": "mid"
+  }
+ },
+ {
+  "id": "CORE",
+  "title": "RED chassis, heat exchanger, pelvis and running gear",
+  "box": [
+   [
+    -4.46,
+    -1.53,
+    0
+   ],
+   [
+    -0.12,
+    1.49,
+    2.51
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "steel chest box",
+    "count": 1
+   },
+   {
+    "thing": "opposed armoured sliding leaves",
+    "count": 2
+   },
+   {
+    "thing": "top slide tracks",
+    "count": 2
+   },
+   {
+    "thing": "diagonally striped right leaf with service patch",
+    "count": 1
+   },
+   {
+    "thing": "slotted left leaf",
+    "count": 1
+   },
+   {
+    "thing": "fan of diameter 240 mm",
+    "count": 1
+   },
+   {
+    "thing": "curled fan blades",
+    "count": 10
+   },
+   {
+    "thing": "red motor hub",
+    "count": 1
+   },
+   {
+    "thing": "internal amber source ring",
+    "count": 1
+   },
+   {
+    "thing": "lower belly cover",
+    "count": 1
+   },
+   {
+    "thing": "tube collar",
+    "count": 1
+   },
+   {
+    "thing": "white-rimmed red cylinders in four banks",
+    "count": 16
+   },
+   {
+    "thing": "black backpack",
+    "count": 1
+   },
+   {
+    "thing": "red rounded hex slotted heat grille",
+    "count": 1
+   },
+   {
+    "thing": "red 09 back plate",
+    "count": 1
+   },
+   {
+    "thing": "carry rack",
+    "count": 1
+   },
+   {
+    "thing": "sink fins",
+    "count": 8
+   },
+   {
+    "thing": "exhaust port",
+    "count": 1
+   },
+   {
+    "thing": "left collar terminal",
+    "count": 1
+   },
+   {
+    "thing": "hydraulic belt pistons",
+    "count": 4
+   },
+   {
+    "thing": "pelvic casting",
+    "count": 1
+   },
+   {
+    "thing": "hip drums",
+    "count": 2
+   },
+   {
+    "thing": "armoured thighs",
+    "count": 2
+   },
+   {
+    "thing": "cream thigh panel",
+    "count": 1
+   },
+   {
+    "thing": "disc knees with ivory hubs",
+    "count": 2
+   },
+   {
+    "thing": "label-bearing shins",
+    "count": 2
+   },
+   {
+    "thing": "ankle dampers",
+    "count": 4
+   },
+   {
+    "thing": "block boots with 40 mm cream tread",
+    "count": 2
+   },
+   {
+    "thing": "belt hose unions",
+    "count": 12
+   },
+   {
+    "thing": "chest bolts",
+    "count": 36
+   },
+   {
+    "thing": "transfer labels",
+    "count": 8
+   },
+   {
+    "thing": "sole grooves per boot",
+    "count": 10
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "deep left leaf gash",
+    "count": 1
+   },
+   {
+    "thing": "scraped right diagonal stripe",
+    "count": 1
+   },
+   {
+    "thing": "broken service label",
+    "count": 1
+   },
+   {
+    "thing": "pin rust trails",
+    "count": 4
+   },
+   {
+    "thing": "neatly clipped pipe repair",
+    "count": 1
+   },
+   {
+    "thing": "replacement hinge screw",
+    "count": 1
+   },
+   {
+    "thing": "oiled knee fitting",
+    "count": 1
+   },
+   {
+    "thing": "heel corners ground down",
+    "count": 2
+   },
+   {
+    "thing": "scorched exhaust lip",
+    "count": 1
+   },
+   {
+    "thing": "gouged sink fins",
+    "count": 3
+   },
+   {
+    "thing": "silver foot corner knocks",
+    "count": 7
+   },
+   {
+    "thing": "chipped bridge through rear 09",
+    "count": 1
+   }
+  ],
+  "moving": [
+   "RED steps and drives",
+   "Chest doors part on rails",
+   "Fan accelerates behind the hub",
+   "RED sinks then drives off both soles",
+   "Boots scissor under airborne pelvis",
+   "Torso unwinds toward net",
+   "RED misses in a second jump",
+   "Both machines step toward the centre"
+  ],
+  "seen": {
+   "S1": "near",
+   "S2": "no",
+   "S3": "far",
+   "S4": "near",
+   "S5": "mid",
+   "S6": "near",
+   "S7": "mid"
+  }
+ },
+ {
+  "id": "ARMS",
+  "title": "RED shoulder carriers, arms, claw and right fist",
+  "box": [
+   [
+    -4.49,
+    -1.85,
+    0.34
+   ],
+   [
+    0.12,
+    2.02,
+    2.99
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "axle bridges",
+    "count": 2
+   },
+   {
+    "thing": "silver dome caps",
+    "count": 2
+   },
+   {
+    "thing": "D-ring shackles",
+    "count": 2
+   },
+   {
+    "thing": "wedge pauldrons",
+    "count": 2
+   },
+   {
+    "thing": "tubular grab handles",
+    "count": 2
+   },
+   {
+    "thing": "faded cream transfers",
+    "count": 2
+   },
+   {
+    "thing": "dark structural upper arms",
+    "count": 2
+   },
+   {
+    "thing": "ribbed elbow hinges",
+    "count": 2
+   },
+   {
+    "thing": "red elbow discs",
+    "count": 4
+   },
+   {
+    "thing": "forearm rotary bearings",
+    "count": 2
+   },
+   {
+    "thing": "vented red gauntlets",
+    "count": 2
+   },
+   {
+    "thing": "gimbal wrists",
+    "count": 2
+   },
+   {
+    "thing": "right armoured palm",
+    "count": 1
+   },
+   {
+    "thing": "curled right fingers",
+    "count": 4
+   },
+   {
+    "thing": "opposing thumb",
+    "count": 1
+   },
+   {
+    "thing": "four-finger cream claw",
+    "count": 1
+   },
+   {
+    "thing": "grip contact pads",
+    "count": 8
+   },
+   {
+    "thing": "knuckle pins",
+    "count": 10
+   },
+   {
+    "thing": "cable clips",
+    "count": 8
+   },
+   {
+    "thing": "short hose runs",
+    "count": 4
+   },
+   {
+    "thing": "armour fasteners",
+    "count": 24
+   },
+   {
+    "thing": "gauge ports",
+    "count": 2
+   },
+   {
+    "thing": "tiny hand tally",
+    "count": 1
+   },
+   {
+    "thing": "wrist retaining rings",
+    "count": 2
+   },
+   {
+    "thing": "thumb stops",
+    "count": 2
+   },
+   {
+    "thing": "worn blue-green service lid on right elbow",
+    "count": 1
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "tally partly wiped from racket cuff",
+    "count": 1
+   },
+   {
+    "thing": "contact pads polished through",
+    "count": 4
+   },
+   {
+    "thing": "replaced dull teal inspection cap",
+    "count": 1
+   },
+   {
+    "thing": "bruised pauldrons",
+    "count": 2
+   },
+   {
+    "thing": "deeply nicked right handle",
+    "count": 1
+   },
+   {
+    "thing": "bare silver shackle rub",
+    "count": 1
+   },
+   {
+    "thing": "dirt lines behind wrist rings",
+    "count": 2
+   },
+   {
+    "thing": "cream finger patched with primer",
+    "count": 1
+   },
+   {
+    "thing": "crescent grease stains",
+    "count": 4
+   },
+   {
+    "thing": "bent plate corner",
+    "count": 1
+   },
+   {
+    "thing": "missing label corners",
+    "count": 2
+   }
+  ],
+  "moving": [
+   "Right arm carries the raised hoop out left",
+   "RED whips the cream racket overhead",
+   "Shackles and grab handles settle after impulses",
+   "RED steps and drives",
+   "Both rackets meet then rebound"
+  ],
+  "seen": {
+   "S1": "near",
+   "S2": "no",
+   "S3": "far",
+   "S4": "near",
+   "S5": "mid",
+   "S6": "near",
+   "S7": "mid"
+  }
+ },
+ {
+  "id": "RED",
+  "title": "09 — head, turret and two amber grids",
+  "box": [
+   [
+    -4.32,
+    -1.25,
+    1.13
+   ],
+   [
+    -0.2,
+    1.34,
+    2.96
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "octagonal red crown",
+    "count": 1
+   },
+   {
+    "thing": "open crown slots",
+    "count": 8
+   },
+   {
+    "thing": "cream 09 stencil",
+    "count": 1
+   },
+   {
+    "thing": "inset LATCH lever",
+    "count": 1
+   },
+   {
+    "thing": "broken maintenance micro-stencil",
+    "count": 1
+   },
+   {
+    "thing": "triangular open sheet-metal ears",
+    "count": 2
+   },
+   {
+    "thing": "split ear hinges",
+    "count": 2
+   },
+   {
+    "thing": "cream brow",
+    "count": 1
+   },
+   {
+    "thing": "red inverted triangle with dark scuff",
+    "count": 1
+   },
+   {
+    "thing": "FCS / 09 stencil",
+    "count": 1
+   },
+   {
+    "thing": "visor catches",
+    "count": 2
+   },
+   {
+    "thing": "recessed amber eye windows",
+    "count": 2
+   },
+   {
+    "thing": "fine wire screens",
+    "count": 2
+   },
+   {
+    "thing": "filament contours per eye",
+    "count": 6
+   },
+   {
+    "thing": "temple discs",
+    "count": 2
+   },
+   {
+    "thing": "small amber side markers",
+    "count": 2
+   },
+   {
+    "thing": "jaw louvres",
+    "count": 2
+   },
+   {
+    "thing": "red chin",
+    "count": 1
+   },
+   {
+    "thing": "dark arrow apertures",
+    "count": 2
+   },
+   {
+    "thing": "cream chin 09",
+    "count": 1
+   },
+   {
+    "thing": "C bracket",
+    "count": 1
+   },
+   {
+    "thing": "pitch servo drum",
+    "count": 1
+   },
+   {
+    "thing": "yaw turntable",
+    "count": 1
+   },
+   {
+    "thing": "red tie rods",
+    "count": 2
+   },
+   {
+    "thing": "small external fasteners",
+    "count": 32
+   },
+   {
+    "thing": "gasket strips",
+    "count": 3
+   },
+   {
+    "thing": "wire ferrules",
+    "count": 2
+   },
+   {
+    "thing": "latch return springs",
+    "count": 2
+   },
+   {
+    "thing": "dark scorch bite on brow edge",
+    "count": 1
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "deep rusty scorch at own right brow",
+    "count": 1
+   },
+   {
+    "thing": "chipped edge through cream zero",
+    "count": 1
+   },
+   {
+    "thing": "partly lost stencil marks",
+    "count": 3
+   },
+   {
+    "thing": "heat-darkened slot",
+    "count": 1
+   },
+   {
+    "thing": "scraped loop tips of unequal wear",
+    "count": 2
+   },
+   {
+    "thing": "mismatched latch bolt",
+    "count": 1
+   },
+   {
+    "thing": "crooked screw witness mark",
+    "count": 1
+   },
+   {
+    "thing": "rusty recess trails",
+    "count": 4
+   },
+   {
+    "thing": "wiped arc through brow dust",
+    "count": 1
+   },
+   {
+    "thing": "jaw teeth rubbed to steel",
+    "count": 2
+   },
+   {
+    "thing": "patched cable sheath",
+    "count": 1
+   }
+  ],
+  "moving": [
+   "RED pitches from bow to level",
+   "Loop ears lag and settle",
+   "Twin amber grids brighten",
+   "RED tracks the high lift",
+   "RED turns only its turret back",
+   "RED turns from the landing back to TEAL"
+  ],
+  "seen": {
+   "S1": "near",
+   "S2": "no",
+   "S3": "far",
+   "S4": "near",
+   "S5": "mid",
+   "S6": "near",
+   "S7": "mid"
+  }
+ },
+ {
+  "id": "JADE",
+  "title": "TEAL chassis, quills and sprung legs",
+  "box": [
+   [
+    0.49,
+    -0.63,
+    0
+   ],
+   [
+    3.96,
+    1.76,
+    1.86
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "compact blue-teal thorax",
+    "count": 1
+   },
+   {
+    "thing": "bevelled rear plate",
+    "count": 1
+   },
+   {
+    "thing": "diagonal hazard bars",
+    "count": 4
+   },
+   {
+    "thing": "rigid dark quills",
+    "count": 6
+   },
+   {
+    "thing": "cervical socket",
+    "count": 1
+   },
+   {
+    "thing": "slim wasp-waist pistons",
+    "count": 4
+   },
+   {
+    "thing": "teal pelvic frame",
+    "count": 1
+   },
+   {
+    "thing": "cream pelvic shield",
+    "count": 1
+   },
+   {
+    "thing": "hip pivots",
+    "count": 2
+   },
+   {
+    "thing": "armoured thighs",
+    "count": 2
+   },
+   {
+    "thing": "disc knees",
+    "count": 2
+   },
+   {
+    "thing": "near orange-bronze knee hub",
+    "count": 1
+   },
+   {
+    "thing": "vented shin panels",
+    "count": 2
+   },
+   {
+    "thing": "telescopic ankle links",
+    "count": 4
+   },
+   {
+    "thing": "sneaker boots",
+    "count": 2
+   },
+   {
+    "thing": "grooved tan treads",
+    "count": 2
+   },
+   {
+    "thing": "tread blocks per sole",
+    "count": 12
+   },
+   {
+    "thing": "heel screws",
+    "count": 8
+   },
+   {
+    "thing": "routed harnesses",
+    "count": 4
+   },
+   {
+    "thing": "retaining bands",
+    "count": 10
+   },
+   {
+    "thing": "plugs",
+    "count": 6
+   },
+   {
+    "thing": "frame bolts",
+    "count": 26
+   },
+   {
+    "thing": "access hatches",
+    "count": 2
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "scoop-side hip scraped in parallel",
+    "count": 1
+   },
+   {
+    "thing": "left boot toe sanded down",
+    "count": 1
+   },
+   {
+    "thing": "cuts across hazard stripe",
+    "count": 3
+   },
+   {
+    "thing": "wrong cream replacement panel",
+    "count": 1
+   },
+   {
+    "thing": "stained calf vents",
+    "count": 2
+   },
+   {
+    "thing": "scratched bronze rim",
+    "count": 1
+   },
+   {
+    "thing": "dark rubber skids on shell",
+    "count": 3
+   },
+   {
+    "thing": "abraded tread corners",
+    "count": 4
+   },
+   {
+    "thing": "neat cable repair",
+    "count": 1
+   },
+   {
+    "thing": "missing corner of leg sticker",
+    "count": 1
+   },
+   {
+    "thing": "chipped countersinks",
+    "count": 4
+   }
+  ],
+  "moving": [
+   "TEAL bounces to cover the forecourt",
+   "TEAL split-steps and slides into a lunge",
+   "Both machines step toward the centre"
+  ],
+  "seen": {
+   "S1": "no",
+   "S2": "near",
+   "S3": "mid",
+   "S4": "no",
+   "S5": "no",
+   "S6": "mid",
+   "S7": "mid"
+  }
+ },
+ {
+  "id": "GRIP",
+  "title": "TEAL arms, service clamp and left gripper",
+  "box": [
+   [
+    0.07,
+    -0.74,
+    0.045
+   ],
+   [
+    4.25,
+    2.04,
+    2.12
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "large dark chrome shoulder balls",
+    "count": 2
+   },
+   {
+    "thing": "socket yokes",
+    "count": 2
+   },
+   {
+    "thing": "box upper arms",
+    "count": 2
+   },
+   {
+    "thing": "drum elbows",
+    "count": 2
+   },
+   {
+    "thing": "ribbed rubber bellows",
+    "count": 2
+   },
+   {
+    "thing": "teal forearms",
+    "count": 2
+   },
+   {
+    "thing": "wrist swivels",
+    "count": 2
+   },
+   {
+    "thing": "left palm",
+    "count": 1
+   },
+   {
+    "thing": "gripping fingers",
+    "count": 3
+   },
+   {
+    "thing": "opposed thumb",
+    "count": 1
+   },
+   {
+    "thing": "flat right clamp carriage",
+    "count": 1
+   },
+   {
+    "thing": "parallel jaws",
+    "count": 2
+   },
+   {
+    "thing": "soft pads",
+    "count": 2
+   },
+   {
+    "thing": "miniature jaw rails",
+    "count": 2
+   },
+   {
+    "thing": "small pivots",
+    "count": 4
+   },
+   {
+    "thing": "worn guide caps",
+    "count": 2
+   },
+   {
+    "thing": "finger tendons",
+    "count": 6
+   },
+   {
+    "thing": "ferrules",
+    "count": 6
+   },
+   {
+    "thing": "recessed fasteners",
+    "count": 14
+   },
+   {
+    "thing": "scarlet replacement knuckle",
+    "count": 1
+   },
+   {
+    "thing": "index marks",
+    "count": 2
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "jaw pad with diagonal cut",
+    "count": 1
+   },
+   {
+    "thing": "polished clamp flats",
+    "count": 2
+   },
+   {
+    "thing": "scarlet replacement knuckle",
+    "count": 1
+   },
+   {
+    "thing": "rubbed exposed rail",
+    "count": 1
+   },
+   {
+    "thing": "parallel left forearm scrapes",
+    "count": 4
+   },
+   {
+    "thing": "chipped knuckle ends",
+    "count": 2
+   },
+   {
+    "thing": "dusty bellows valleys",
+    "count": 3
+   },
+   {
+    "thing": "oil smudge by a pivot",
+    "count": 1
+   },
+   {
+    "thing": "tool nick on an upper cuff",
+    "count": 1
+   },
+   {
+    "thing": "damaged decal edges",
+    "count": 2
+   }
+  ],
+  "moving": [
+   "Right clamp raises and lowers the feather shuttle",
+   "Right clamp counterbalances behind TEAL",
+   "Left arm reaches into the low save",
+   "Both rackets meet then rebound"
+  ],
+  "seen": {
+   "S1": "no",
+   "S2": "near",
+   "S3": "mid",
+   "S4": "no",
+   "S5": "no",
+   "S6": "mid",
+   "S7": "mid"
+  }
+ },
+ {
+  "id": "TEAL",
+  "title": "Mint iris, optical barrel and sprung antenna",
+  "box": [
+   [
+    0.55,
+    -0.42,
+    0.62
+   ],
+   [
+    3.98,
+    1.63,
+    2.31
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "hexagonal teal shroud",
+    "count": 1
+   },
+   {
+    "thing": "short barrel",
+    "count": 1
+   },
+   {
+    "thing": "stepped rusty outer bezel",
+    "count": 1
+   },
+   {
+    "thing": "brass inner ring",
+    "count": 1
+   },
+   {
+    "thing": "pivoted aperture leaves",
+    "count": 16
+   },
+   {
+    "thing": "iris pins",
+    "count": 16
+   },
+   {
+    "thing": "dark domed glass pupil",
+    "count": 1
+   },
+   {
+    "thing": "recessed mint source",
+    "count": 1
+   },
+   {
+    "thing": "narrow glowing chin arc",
+    "count": 1
+   },
+   {
+    "thing": "locking tabs",
+    "count": 2
+   },
+   {
+    "thing": "rusty ivory clip",
+    "count": 1
+   },
+   {
+    "thing": "open vents",
+    "count": 3
+   },
+   {
+    "thing": "cream rear cap",
+    "count": 1
+   },
+   {
+    "thing": "sprung rubber boot",
+    "count": 1
+   },
+   {
+    "thing": "whip prongs",
+    "count": 2
+   },
+   {
+    "thing": "contrasting tips",
+    "count": 2
+   },
+   {
+    "thing": "S neck bridge",
+    "count": 1
+   },
+   {
+    "thing": "round servo hubs",
+    "count": 2
+   },
+   {
+    "thing": "yaw drum",
+    "count": 1
+   },
+   {
+    "thing": "braided pigtail",
+    "count": 1
+   },
+   {
+    "thing": "screws",
+    "count": 19
+   },
+   {
+    "thing": "thin gasket rings",
+    "count": 2
+   },
+   {
+    "thing": "tinned terminal ferrules",
+    "count": 2
+   },
+   {
+    "thing": "rubbed rubber lens gasket",
+    "count": 1
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "rust bloom under top left tab",
+    "count": 1
+   },
+   {
+    "thing": "scratched coating crescent",
+    "count": 1
+   },
+   {
+    "thing": "rubbed lens clamps",
+    "count": 2
+   },
+   {
+    "thing": "bright dings on dark lip",
+    "count": 3
+   },
+   {
+    "thing": "replaced screw",
+    "count": 1
+   },
+   {
+    "thing": "green oxidation points on brass",
+    "count": 2
+   },
+   {
+    "thing": "chipped tip",
+    "count": 1
+   },
+   {
+    "thing": "cap worn to primer",
+    "count": 1
+   },
+   {
+    "thing": "abraded upper corners",
+    "count": 3
+   },
+   {
+    "thing": "chipped neck cable clip",
+    "count": 1
+   },
+   {
+    "thing": "worn-open inspection stripe",
+    "count": 1
+   }
+  ],
+  "moving": [
+   "TEAL turns the lens head",
+   "Iris stops down",
+   "Twin antenna prongs trail the turn",
+   "TEAL antenna settles"
+  ],
+  "seen": {
+   "S1": "no",
+   "S2": "near",
+   "S3": "mid",
+   "S4": "no",
+   "S5": "no",
+   "S6": "mid",
+   "S7": "mid"
+  }
+ },
+ {
+  "id": "RACKET",
+  "title": "Two match rackets and their flexible beds",
+  "box": [
+   [
+    -4.88,
+    -1.95,
+    0.006
+   ],
+   [
+    4.56,
+    1.93,
+    3.54
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "continuous oval graphite hoops",
+    "count": 2
+   },
+   {
+    "thing": "integrated throats",
+    "count": 2
+   },
+   {
+    "thing": "narrow 7 mm shafts",
+    "count": 2
+   },
+   {
+    "thing": "flared butt caps",
+    "count": 2
+   },
+   {
+    "thing": "wrapped 160 mm handles",
+    "count": 2
+   },
+   {
+    "thing": "tapered ferrules",
+    "count": 2
+   },
+   {
+    "thing": "winding tape ends",
+    "count": 2
+   },
+   {
+    "thing": "red repair bands on RED hoop",
+    "count": 3
+   },
+   {
+    "thing": "red and white cone",
+    "count": 1
+   },
+   {
+    "thing": "silver TEAL cone",
+    "count": 1
+   },
+   {
+    "thing": "woven mains across both",
+    "count": 44
+   },
+   {
+    "thing": "woven crosses across both",
+    "count": 42
+   },
+   {
+    "thing": "dark grommet collars including shared holes",
+    "count": 152
+   },
+   {
+    "thing": "finishing knots",
+    "count": 8
+   },
+   {
+    "thing": "bare nylon tails",
+    "count": 4
+   },
+   {
+    "thing": "clear resin coats",
+    "count": 2
+   },
+   {
+    "thing": "raised butt collars",
+    "count": 2
+   },
+   {
+    "thing": "end ties in alternating strings",
+    "count": 4
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "short red repair bands",
+    "count": 3
+   },
+   {
+    "thing": "blackened touch on cream rim",
+    "count": 1
+   },
+   {
+    "thing": "fine lacquer losses at tips",
+    "count": 2
+   },
+   {
+    "thing": "scuffed grommets",
+    "count": 4
+   },
+   {
+    "thing": "gloss thumb patches",
+    "count": 2
+   },
+   {
+    "thing": "uneven grip ends",
+    "count": 2
+   },
+   {
+    "thing": "dirty string crossing",
+    "count": 1
+   },
+   {
+    "thing": "mismatched tie-off",
+    "count": 1
+   },
+   {
+    "thing": "shallow outer scrapes",
+    "count": 3
+   },
+   {
+    "thing": "small ivory chip beside T",
+    "count": 1
+   }
+  ],
+  "moving": [
+   "Both rackets swing and flex",
+   "Strings give, feather skirt flares",
+   "RED whips the cream racket overhead",
+   "Both rackets meet then rebound"
+  ],
+  "seen": {
+   "S1": "no",
+   "S2": "no",
+   "S3": "mid",
+   "S4": "near",
+   "S5": "mid",
+   "S6": "near",
+   "S7": "mid"
+  }
+ },
+ {
+  "id": "BIRD",
+  "title": "Five grams, sixteen vanes",
+  "box": [
+   [
+    -3.89,
+    -2.49,
+    0
+   ],
+   [
+    3.1,
+    1.36,
+    12.47
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "hemispherical cork with cylindrical shoulder",
+    "count": 1
+   },
+   {
+    "thing": "fine leather skin",
+    "count": 1
+   },
+   {
+    "thing": "green collar",
+    "count": 1
+   },
+   {
+    "thing": "inner fabric disk",
+    "count": 1
+   },
+   {
+    "thing": "drilled root sockets",
+    "count": 16
+   },
+   {
+    "thing": "tapered ivory quills",
+    "count": 16
+   },
+   {
+    "thing": "shingled goose feather vanes",
+    "count": 16
+   },
+   {
+    "thing": "raised spines",
+    "count": 16
+   },
+   {
+    "thing": "thread courses",
+    "count": 2
+   },
+   {
+    "thing": "tied intersections",
+    "count": 32
+   },
+   {
+    "thing": "glue beads",
+    "count": 16
+   },
+   {
+    "thing": "trimmed knot tail",
+    "count": 1
+   },
+   {
+    "thing": "green tape overlap at seam",
+    "count": 1
+   },
+   {
+    "thing": "tiny white seam at base",
+    "count": 1
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "split vane near tip",
+    "count": 1
+   },
+   {
+    "thing": "softened feather tips",
+    "count": 2
+   },
+   {
+    "thing": "tiny parallel nicks",
+    "count": 3
+   },
+   {
+    "thing": "slightly lifted barb",
+    "count": 1
+   },
+   {
+    "thing": "dirty cork graze",
+    "count": 1
+   },
+   {
+    "thing": "glue run along quill",
+    "count": 1
+   },
+   {
+    "thing": "skew binding knot",
+    "count": 1
+   },
+   {
+    "thing": "frayed fibre end",
+    "count": 1
+   },
+   {
+    "thing": "small band scuff",
+    "count": 1
+   },
+   {
+    "thing": "shade darker replacement vane",
+    "count": 1
+   }
+  ],
+  "moving": [
+   "Shuttle turns cork-first on each flight",
+   "Shuttle falls past the swinging racket untouched, on one smooth path",
+   "Strings give, feather skirt flares",
+   "Shuttle turns over, clears tape, rises again and falls",
+   "Cork bounces and shuttle rocks to rest",
+   "Right clamp raises and lowers the feather shuttle"
+  ],
+  "seen": {
+   "S1": "no",
+   "S2": "near",
+   "S3": "mid",
+   "S4": "no",
+   "S5": "mid",
+   "S6": "near",
+   "S7": "no"
+  }
+ },
+ {
+  "id": "LIFE",
+  "title": "Airborne dust, grit, exhaust and sparks",
+  "box": [
+   [
+    -8,
+    -6.52,
+    0
+   ],
+   [
+    7.1,
+    7.25,
+    10.2
+   ]
+  ],
+  "inventory": [
+   {
+    "thing": "sparse court mote field",
+    "count": 1
+   },
+   {
+    "thing": "portrait mote regions",
+    "count": 2
+   },
+   {
+    "thing": "timed foot dust origins",
+    "count": 9
+   },
+   {
+    "thing": "narrow sliding dust trail",
+    "count": 1
+   },
+   {
+    "thing": "expanding pack exhaust pulse",
+    "count": 1
+   },
+   {
+    "thing": "thin late vent wisps",
+    "count": 2
+   },
+   {
+    "thing": "orange collar sparks",
+    "count": 7
+   },
+   {
+    "thing": "tiny loose feather barb",
+    "count": 1
+   },
+   {
+    "thing": "short wakes through dust after fast swings",
+    "count": 3
+   }
+  ],
+  "disorder": [
+   {
+    "thing": "irregular dust knots",
+    "count": 4
+   },
+   {
+    "thing": "heavier grit clusters",
+    "count": 2
+   },
+   {
+    "thing": "stray split barb",
+    "count": 1
+   },
+   {
+    "thing": "faint grit skips",
+    "count": 3
+   },
+   {
+    "thing": "asymmetrical puff off rear boot",
+    "count": 1
+   },
+   {
+    "thing": "streaks of disturbed motes",
+    "count": 2
+   },
+   {
+    "thing": "crooked steam eddy",
+    "count": 1
+   },
+   {
+    "thing": "broken wisps",
+    "count": 2
+   },
+   {
+    "thing": "short-lived spark fragments",
+    "count": 3
+   },
+   {
+    "thing": "dust curl in wake of lead heel",
+    "count": 1
+   }
+  ],
+  "moving": [
+   "Dust motes drift through the shafts",
+   "Dust kicks from TEAL’s lead sole",
+   "A few sparks spit from RED’s left collar",
+   "Takeoff dust lifts",
+   "Steam curls from the backpack",
+   "Dust from the split, heel slide and late RED landing",
+   "Dust follows the sliding boot",
+   "One loose white barb drifts in the air"
+  ],
+  "seen": {
+   "S1": "near",
+   "S2": "near",
+   "S3": "mid",
+   "S4": "near",
+   "S5": "mid",
+   "S6": "near",
+   "S7": "mid"
+  }
+ }
+]

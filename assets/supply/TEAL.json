@@ -1,0 +1,14 @@
+{
+ "package": "TEAL",
+ "reason": "expected kind pbr, model or atlas, search words in tags and a fallback",
+ "request": {
+  "fallback": "Layer blue-black steel with localized iron oxide blooms, torn enamel masks and a turned roughness pattern.",
+  "kind": "pbr",
+  "tags": [
+   "rusty",
+   "metal",
+   "04"
+  ]
+ },
+ "status": "refused"
+}

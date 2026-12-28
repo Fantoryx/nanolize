@@ -1,0 +1,98 @@
+{
+  "name": "robot",
+  "shots": [
+    {
+      "sid": "S1",
+      "length": 50,
+      "first": 1,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 411.8401794433594,
+      "blur": true,
+      "shutter": 0.5
+    },
+    {
+      "sid": "S2",
+      "length": 60,
+      "first": 51,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 411.97210693359375,
+      "blur": true,
+      "shutter": 0.5
+    },
+    {
+      "sid": "S3",
+      "length": 155,
+      "first": 111,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 351.0147399902344,
+      "blur": true,
+      "shutter": 0.375
+    },
+    {
+      "sid": "S4",
+      "length": 33,
+      "first": 266,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 352.0233459472656,
+      "blur": true,
+      "shutter": 0.4000000059604645
+    },
+    {
+      "sid": "S5",
+      "length": 134,
+      "first": 299,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 353.064697265625,
+      "blur": true,
+      "shutter": 0.36000001430511475
+    },
+    {
+      "sid": "S6",
+      "length": 220,
+      "first": 433,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 351.69415283203125,
+      "blur": true,
+      "shutter": 0.41999998688697815
+    },
+    {
+      "sid": "S7",
+      "length": 68,
+      "first": 653,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 351.9476318359375,
+      "blur": true,
+      "shutter": 0.5
+    }
+  ],
+  "formats": [
+    [
+      "4k_2x1",
+      3840,
+      1920,
+      true,
+      15
+    ],
+    [
+      "4k",
+      3840,
+      2160,
+      false,
+      15
+    ],
+    [
+      "preview",
+      1920,
+      960,
+      true,
+      18
+    ]
+  ]
+}

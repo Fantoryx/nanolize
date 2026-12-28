@@ -1,0 +1,612 @@
+{
+  "items": [
+    {
+      "id": "acg_concrete035",
+      "kind": "pbr",
+      "group": "concrete",
+      "tags": [
+        "concrete",
+        "dark",
+        "grey",
+        "old",
+        "plaster",
+        "rough"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/Concrete035",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        1024
+      ],
+      "files": {
+        "color": "pbr/acg_concrete035/color.jpg",
+        "disp": "pbr/acg_concrete035/disp.jpg",
+        "normal": "pbr/acg_concrete035/normal.jpg",
+        "rough": "pbr/acg_concrete035/rough.jpg"
+      },
+      "size_m": 2.0,
+      "size_from": "estimate",
+      "desc": "Concrete 035 (Concrete)",
+      "desc_from": "source",
+      "author": "ambientCG (Lennart Demes)",
+      "fetched": "2026-12-21",
+      "source_id": "Concrete035",
+      "res": "2k"
+    },
+    {
+      "id": "painted_concrete",
+      "kind": "pbr",
+      "group": "concrete",
+      "tags": [
+        "chipped",
+        "concrete",
+        "cracked",
+        "damaged",
+        "dirty",
+        "flat",
+        "floor",
+        "green",
+        "ground",
+        "indoor",
+        "paint",
+        "painted",
+        "plaster-concrete",
+        "scratched",
+        "stained",
+        "weathered",
+        "worn"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/painted_concrete",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/painted_concrete/color.jpg",
+        "rough": "pbr/painted_concrete/rough.jpg",
+        "normal": "pbr/painted_concrete/normal.jpg",
+        "disp": "pbr/painted_concrete/disp.png",
+        "ao": "pbr/painted_concrete/ao.jpg"
+      },
+      "size_m": 2.0,
+      "desc": "8k, and, bare, beneath, chipped, concrete, cracks, green, of, paint, painted, revealing, scratches, stains, texture, weathered, with, worn"
+    },
+    {
+      "id": "acg_leaking001",
+      "kind": "pbr",
+      "group": "decal stain",
+      "tags": [
+        "decal",
+        "leaking",
+        "moisture",
+        "smear",
+        "smudge",
+        "stain",
+        "streaks",
+        "wet"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/Leaking001",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        1024
+      ],
+      "files": {
+        "color": "pbr/acg_leaking001/color.jpg",
+        "disp": "pbr/acg_leaking001/disp.jpg",
+        "normal": "pbr/acg_leaking001/normal.jpg",
+        "opacity": "pbr/acg_leaking001/opacity.jpg",
+        "rough": "pbr/acg_leaking001/rough.jpg"
+      },
+      "size_m": 1.5,
+      "size_from": "estimate",
+      "desc": "Leaking 001 (Leaking)",
+      "desc_from": "source",
+      "author": "ambientCG (Lennart Demes)",
+      "fetched": "2026-12-21",
+      "source_id": "Leaking001",
+      "res": "2k"
+    },
+    {
+      "id": "acg_scratches003",
+      "kind": "pbr",
+      "group": "imperfection",
+      "tags": [
+        "imperfection",
+        "imperfections",
+        "scratched",
+        "scratches",
+        "surface"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/Scratches003",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/acg_scratches003/color.jpg",
+        "normal": "pbr/acg_scratches003/normal.jpg",
+        "opacity": "pbr/acg_scratches003/opacity.jpg"
+      },
+      "size_m": 0.5,
+      "size_from": "estimate",
+      "desc": "Scratches 003 (Scratches)",
+      "desc_from": "source",
+      "author": "ambientCG (Lennart Demes)",
+      "fetched": "2026-12-21",
+      "source_id": "Scratches003",
+      "res": "2k"
+    },
+    {
+      "id": "acg_scratches005",
+      "kind": "pbr",
+      "group": "imperfection",
+      "tags": [
+        "imperfection",
+        "imperfections",
+        "scratched",
+        "scratches",
+        "surface"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/Scratches005",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/acg_scratches005/color.jpg",
+        "normal": "pbr/acg_scratches005/normal.jpg",
+        "opacity": "pbr/acg_scratches005/opacity.jpg"
+      },
+      "size_m": 0.5,
+      "size_from": "estimate",
+      "desc": "Scratches 005 (Scratches)",
+      "desc_from": "source",
+      "author": "ambientCG (Lennart Demes)",
+      "fetched": "2026-12-21",
+      "source_id": "Scratches005",
+      "res": "2k"
+    },
+    {
+      "id": "acg_surfaceimperfections003",
+      "kind": "pbr",
+      "group": "imperfection",
+      "tags": [
+        "imperfection",
+        "imperfections",
+        "smear",
+        "smudge",
+        "surface"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/SurfaceImperfections003",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/acg_surfaceimperfections003/color.jpg",
+        "normal": "pbr/acg_surfaceimperfections003/normal.jpg",
+        "opacity": "pbr/acg_surfaceimperfections003/opacity.jpg"
+      },
+      "size_m": null,
+      "desc": "Surface Imperfections 003 (Surface Imperfections)"
+    },
+    {
+      "id": "acg_surfaceimperfections008",
+      "kind": "pbr",
+      "group": "imperfection",
+      "tags": [
+        "dirt",
+        "imperfection",
+        "imperfections",
+        "rough",
+        "smear",
+        "surface"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/SurfaceImperfections008",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/acg_surfaceimperfections008/color.jpg",
+        "normal": "pbr/acg_surfaceimperfections008/normal.jpg",
+        "opacity": "pbr/acg_surfaceimperfections008/opacity.jpg"
+      },
+      "size_m": 0.5,
+      "size_from": "estimate",
+      "desc": "Surface Imperfections 008 (Surface Imperfections)",
+      "desc_from": "source",
+      "author": "ambientCG (Lennart Demes)",
+      "fetched": "2026-12-21",
+      "source_id": "SurfaceImperfections008",
+      "res": "2k"
+    },
+    {
+      "id": "acg_surfaceimperfections009",
+      "kind": "pbr",
+      "group": "imperfection",
+      "tags": [
+        "imperfection",
+        "imperfections",
+        "stains",
+        "surface",
+        "water"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/SurfaceImperfections009",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/acg_surfaceimperfections009/color.jpg",
+        "normal": "pbr/acg_surfaceimperfections009/normal.jpg",
+        "opacity": "pbr/acg_surfaceimperfections009/opacity.jpg"
+      },
+      "size_m": 0.5,
+      "size_from": "estimate",
+      "desc": "Surface Imperfections 009 (Surface Imperfections)",
+      "desc_from": "source",
+      "author": "ambientCG (Lennart Demes)",
+      "fetched": "2026-12-21",
+      "source_id": "SurfaceImperfections009",
+      "res": "2k"
+    },
+    {
+      "id": "acg_surfaceimperfections014",
+      "kind": "pbr",
+      "group": "imperfection",
+      "tags": [
+        "dust",
+        "imperfection",
+        "imperfections",
+        "surface"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/SurfaceImperfections014",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/acg_surfaceimperfections014/color.jpg",
+        "disp": "pbr/acg_surfaceimperfections014/disp.jpg",
+        "normal": "pbr/acg_surfaceimperfections014/normal.jpg",
+        "opacity": "pbr/acg_surfaceimperfections014/opacity.jpg",
+        "rough": "pbr/acg_surfaceimperfections014/rough.jpg"
+      },
+      "size_m": 0.65,
+      "size_from": "source",
+      "desc": "Surface Imperfections 014 (Surface Imperfections)",
+      "desc_from": "source",
+      "author": "ambientCG (Lennart Demes)",
+      "fetched": "2026-12-21",
+      "source_id": "SurfaceImperfections014",
+      "res": "2k"
+    },
+    {
+      "id": "leather_white",
+      "kind": "pbr",
+      "group": "leather",
+      "tags": [
+        "animal-hide",
+        "even",
+        "fabric",
+        "fashion",
+        "leather",
+        "new",
+        "smooth",
+        "textile ",
+        "upholstery",
+        "white"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/leather_white",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/leather_white/color.jpg",
+        "rough": "pbr/leather_white/rough.jpg",
+        "normal": "pbr/leather_white/normal.jpg",
+        "disp": "pbr/leather_white/disp.png",
+        "ao": "pbr/leather_white/ao.jpg"
+      },
+      "size_m": 0.3,
+      "desc": "8k, and, animal-hide, clean, even, fine, finish, grain, leather, material, matte, new, sheen, smooth, subtle, texture, upholstery, white, with"
+    },
+    {
+      "id": "acg_paintedmetal004",
+      "kind": "pbr",
+      "group": "metal",
+      "tags": [
+        "metal",
+        "painted",
+        "red"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/PaintedMetal004",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/acg_paintedmetal004/color.jpg",
+        "disp": "pbr/acg_paintedmetal004/disp.jpg",
+        "metal": "pbr/acg_paintedmetal004/metal.jpg",
+        "normal": "pbr/acg_paintedmetal004/normal.jpg",
+        "opacity": "pbr/acg_paintedmetal004/opacity.jpg",
+        "rough": "pbr/acg_paintedmetal004/rough.jpg"
+      },
+      "size_m": null,
+      "desc": "Painted Metal 004 (Painted Metal)"
+    },
+    {
+      "id": "green_metal_rust",
+      "kind": "pbr",
+      "group": "metal",
+      "tags": [
+        "canister",
+        "dirty",
+        "indoor",
+        "industrial",
+        "man made",
+        "metal",
+        "outdoor",
+        "painted",
+        "ship",
+        "tank"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/green_metal_rust",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/green_metal_rust/color.jpg",
+        "rough": "pbr/green_metal_rust/rough.jpg",
+        "normal": "pbr/green_metal_rust/normal.jpg",
+        "disp": "pbr/green_metal_rust/disp.png",
+        "ao": "pbr/green_metal_rust/ao.jpg"
+      },
+      "size_m": 1.0,
+      "desc": "8k, and, around, fasteners, finish, green, industrial, low-sheen, metal, of, painted, peeling, rust, scratched, streaks, subtle, surface, texture, weathered, with, worn"
+    },
+    {
+      "id": "acg_paintedmetal014",
+      "kind": "pbr",
+      "group": "metal painted",
+      "tags": [
+        "grey",
+        "metal",
+        "painted",
+        "rust"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/PaintedMetal014",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "ao": "pbr/acg_paintedmetal014/ao.jpg",
+        "color": "pbr/acg_paintedmetal014/color.jpg",
+        "disp": "pbr/acg_paintedmetal014/disp.jpg",
+        "metal": "pbr/acg_paintedmetal014/metal.jpg",
+        "normal": "pbr/acg_paintedmetal014/normal.jpg",
+        "rough": "pbr/acg_paintedmetal014/rough.jpg"
+      },
+      "size_m": 1.5,
+      "size_from": "estimate",
+      "desc": "Painted Metal 014 (Painted Metal)",
+      "desc_from": "source",
+      "author": "ambientCG (Lennart Demes)",
+      "fetched": "2026-12-21",
+      "source_id": "PaintedMetal014",
+      "res": "2k"
+    },
+    {
+      "id": "acg_paintedmetal016",
+      "kind": "pbr",
+      "group": "metal painted",
+      "tags": [
+        "metal",
+        "painted",
+        "rust",
+        "stripes",
+        "yellow"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/PaintedMetal016",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "ao": "pbr/acg_paintedmetal016/ao.jpg",
+        "color": "pbr/acg_paintedmetal016/color.jpg",
+        "disp": "pbr/acg_paintedmetal016/disp.jpg",
+        "metal": "pbr/acg_paintedmetal016/metal.jpg",
+        "normal": "pbr/acg_paintedmetal016/normal.jpg",
+        "rough": "pbr/acg_paintedmetal016/rough.jpg"
+      },
+      "size_m": 1.5,
+      "size_from": "estimate",
+      "desc": "Painted Metal 016 (Painted Metal)",
+      "desc_from": "source",
+      "author": "ambientCG (Lennart Demes)",
+      "fetched": "2026-12-21",
+      "source_id": "PaintedMetal016",
+      "res": "2k"
+    },
+    {
+      "id": "rusty_metal_04",
+      "kind": "pbr",
+      "group": "metal rusted",
+      "tags": [
+        "corroded",
+        "corroded metal sheet",
+        "corrosion",
+        "iron",
+        "man made",
+        "metal",
+        "metal sheet",
+        "metallic",
+        "oxidized",
+        "oxidized metal",
+        "rust",
+        "rusted",
+        "rusty",
+        "steel",
+        "steel sheeting"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rusty_metal_04",
+      "licence": "CC0 1.0",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "files": {
+        "color": "pbr/rusty_metal_04/color.jpg",
+        "rough": "pbr/rusty_metal_04/rough.jpg",
+        "normal": "pbr/rusty_metal_04/normal.jpg",
+        "disp": "pbr/rusty_metal_04/disp.png",
+        "ao": "pbr/rusty_metal_04/ao.jpg",
+        "metal": "pbr/rusty_metal_04/metal.jpg"
+      },
+      "size_m": 2.0,
+      "size_from": "source",
+      "desc": "16k, and, blue, coarse, corroded, faint, flaking, of, oxidized, paint, patches, pitted, rust, sheeting, steel, surface, texture, undercoat, with",
+      "author": "Amal Kumar",
+      "fetched": "2026-12-21",
+      "source_id": "rusty_metal_04",
+      "res": "4k"
+    },
+    {
+      "id": "acg_paintedwood008c",
+      "kind": "pbr",
+      "group": "wood",
+      "tags": [
+        "dark",
+        "painted",
+        "wood"
+      ],
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/a/PaintedWood008C",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "ao": "pbr/acg_paintedwood008c/ao.jpg",
+        "color": "pbr/acg_paintedwood008c/color.jpg",
+        "disp": "pbr/acg_paintedwood008c/disp.jpg",
+        "normal": "pbr/acg_paintedwood008c/normal.jpg",
+        "rough": "pbr/acg_paintedwood008c/rough.jpg"
+      },
+      "size_m": null,
+      "desc": "Painted Wood 008 C (Painted Wood)"
+    },
+    {
+      "id": "oak_veneer_01",
+      "kind": "pbr",
+      "group": "wood",
+      "tags": [
+        "grain",
+        "natural",
+        "natural wood",
+        "oak",
+        "raw wood",
+        "road",
+        "veneer",
+        "wood",
+        "wood grain"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/oak_veneer_01",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/oak_veneer_01/color.jpg",
+        "rough": "pbr/oak_veneer_01/rough.jpg",
+        "normal": "pbr/oak_veneer_01/normal.jpg",
+        "disp": "pbr/oak_veneer_01/disp.png",
+        "ao": "pbr/oak_veneer_01/ao.jpg"
+      },
+      "size_m": 1.83,
+      "desc": "16k, a, and, fine, finish, for, furniture, glossy, grain, ideal, interiors, lightly, natural, oak, smooth, texture, tones, veneer, vertical, warm, with"
+    },
+    {
+      "id": "wood_peeling_paint_weathered",
+      "kind": "pbr",
+      "group": "wood",
+      "tags": [
+        "chipped",
+        "cracked",
+        "damaged",
+        "dirty",
+        "discolored",
+        "dry",
+        "faded",
+        "flaked",
+        "man made",
+        "old",
+        "outdoor",
+        "paint",
+        "painted",
+        "peeling",
+        "planks",
+        "rough",
+        "stained",
+        "wall",
+        "weathered",
+        "wood",
+        "worn"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/wood_peeling_paint_weathered/color.jpg",
+        "rough": "pbr/wood_peeling_paint_weathered/rough.jpg",
+        "normal": "pbr/wood_peeling_paint_weathered/normal.jpg",
+        "disp": "pbr/wood_peeling_paint_weathered/disp.png",
+        "ao": "pbr/wood_peeling_paint_weathered/ao.jpg",
+        "opacity": "pbr/wood_peeling_paint_weathered/opacity.jpg"
+      },
+      "size_m": 0.762,
+      "desc": "8k, chipped, cracked, dark, exposing, flaking, of, paint, painted, planks, rough, stained, texture, warm, weathered, with, wood grain"
+    }
+  ]
+}

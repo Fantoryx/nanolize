@@ -1,0 +1,53 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/wood_peeling_paint_weathered/ao.jpg",
+   "sha256": "1b3b47d54a435cbc435ea82abfb41370e75639c95698136f3dcf1a093c4fa4ab"
+  },
+  "color": {
+   "path": "pbr/wood_peeling_paint_weathered/color.jpg",
+   "sha256": "2f8930d993cee4f46d49513fb5434f8b01e4f5ba43f8b4db9e756b7f20dd370c"
+  },
+  "disp": {
+   "path": "pbr/wood_peeling_paint_weathered/disp.png",
+   "sha256": "3c0ae00414741034aefd39a41ec1503bad866b3fc41192c00dd47f86a044c632"
+  },
+  "normal": {
+   "path": "pbr/wood_peeling_paint_weathered/normal.jpg",
+   "sha256": "4363dd4f92564c8714a78da333ccfa302bd23b1d63c2fb2ee82675a61365f774"
+  },
+  "opacity": {
+   "path": "pbr/wood_peeling_paint_weathered/opacity.jpg",
+   "sha256": "d6a52475cbfea7c58f9c729d8dd146e79d19a237b7b30077f692d7070fdcacb8"
+  },
+  "rough": {
+   "path": "pbr/wood_peeling_paint_weathered/rough.jpg",
+   "sha256": "388be4af42ade4366312683c4443f2abb148069a6d71b25c13528a9f925e1ce2"
+  }
+ },
+ "package": "BAY",
+ "request": {
+  "fallback": "Paint directional wood grain and silver raised fibres along the individual seat boards, with a darker stain around screws and ends.",
+  "kind": "pbr",
+  "tags": [
+   "wood",
+   "weathered"
+  ]
+ },
+ "source": {
+  "extent_m": null,
+  "id": "wood_peeling_paint_weathered",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "unspecified",
+  "size_m": 0.762,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/wood_peeling_paint_weathered"
+ },
+ "status": "supplied"
+}

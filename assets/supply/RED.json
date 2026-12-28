@@ -1,0 +1,54 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/acg_paintedmetal016/ao.jpg",
+   "sha256": "df28a97a5fc056cfabe3e1f16059882b68c9ef45df76e359c1a0ed0248dd9344"
+  },
+  "color": {
+   "path": "pbr/acg_paintedmetal016/color.jpg",
+   "sha256": "2fa206663d1a55de0317fa5f7e6e23901cc6360957e88304d14a073ce75cebf6"
+  },
+  "disp": {
+   "path": "pbr/acg_paintedmetal016/disp.jpg",
+   "sha256": "4dd1658ef87369ff5875b9450b11357c7f79e2ce61f0b729a3530a19dc0ab3ec"
+  },
+  "metal": {
+   "path": "pbr/acg_paintedmetal016/metal.jpg",
+   "sha256": "be7457b54eb60780a5df4a084a90ce7095b0510bec51e11a7615b17eb1fa0d3f"
+  },
+  "normal": {
+   "path": "pbr/acg_paintedmetal016/normal.jpg",
+   "sha256": "8ea5a4c049c173a79303502c45a16104ddd9e00d195a3f565f28a21b080f6aa4"
+  },
+  "rough": {
+   "path": "pbr/acg_paintedmetal016/rough.jpg",
+   "sha256": "3239cbd304d16173b05cf7131644e3a191b64a210a8cfd9329c16dd539e50582"
+  }
+ },
+ "package": "RED",
+ "request": {
+  "fallback": "Scuff the enamel in code with directional scratches, ragged paint loss, primer halos and pitted steel on high edges.",
+  "kind": "pbr",
+  "tags": [
+   "paintedmetal004"
+  ]
+ },
+ "source": {
+  "author": "ambientCG (Lennart Demes)",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "acg_paintedmetal016",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "estimate",
+  "size_m": 1.5,
+  "source": "ambientCG",
+  "url": "https://ambientcg.com/a/PaintedMetal016"
+ },
+ "status": "supplied"
+}

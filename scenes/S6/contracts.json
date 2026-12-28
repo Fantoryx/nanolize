@@ -1,0 +1,1798 @@
+{
+ "title": "Weight against a feather",
+ "fps": 24,
+ "resolution": [
+  3840,
+  2160
+ ],
+ "hero": "RED",
+ "shots": [
+  {
+   "id": "S1",
+   "title": "The number on the crown",
+   "frames": 50,
+   "size": "close",
+   "moves": [
+    "RED pitches from bow to level",
+    "Loop ears lag and settle",
+    "Twin amber grids brighten",
+    "Dust motes drift through the shafts"
+   ],
+   "must_see": [
+    "RED"
+   ],
+   "subject": [
+    -3.52,
+    -0.663,
+    1.83
+   ],
+   "camera_zone": [
+    [
+     -2.82,
+     -1.92,
+     1.36
+    ],
+    [
+     -0.9,
+     0.34,
+     2.73
+    ]
+   ],
+   "lens_mm": 89.0,
+   "events": [
+    {
+     "frame": 1,
+     "what": "Slow press toward bowed crown and the two loops",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 23,
+     "what": "Neck servo winds up",
+     "kind": "servo",
+     "side": -0.06,
+     "strength": 0.55,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 29,
+     "what": "Trunnion catches at the top of the snap",
+     "kind": "stop",
+     "side": 0.0,
+     "strength": 0.47,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 30,
+     "what": "Amber eye grids rise toward full output",
+     "kind": "relay",
+     "side": 0.0,
+     "strength": 0.23,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 45,
+     "what": "Eye latch seats as the ears settle",
+     "kind": "click",
+     "side": 0.09,
+     "strength": 0.28,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 50,
+     "what": "End the push on the gaze",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    }
+   ],
+   "targets": [
+    {
+     "part": "RED_Face",
+     "mode": "direct",
+     "risk": "face",
+     "window": [
+      34,
+      44
+     ],
+     "what": "Visor, latch, live amber grids, cheek vents and chin after the snap",
+     "moving": true
+    },
+    {
+     "part": "RED_Crown",
+     "mode": "direct",
+     "window": [
+      4,
+      16
+     ],
+     "what": "Crown stencil 09 in the bowed pose"
+    }
+   ],
+   "protect": [
+    "aperture"
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Offered on two fingers",
+   "frames": 60,
+   "size": "close",
+   "moves": [
+    "TEAL turns the lens head",
+    "Iris stops down",
+    "Twin antenna prongs trail the turn",
+    "Right clamp raises and lowers the feather shuttle",
+    "Dust motes drift through the shafts"
+   ],
+   "must_see": [
+    "TEAL",
+    "GRIP",
+    "BIRD"
+   ],
+   "subject": [
+    3.061,
+    1.051,
+    1.7
+   ],
+   "camera_zone": [
+    [
+     0.28,
+     -0.78,
+     1.1
+    ],
+    [
+     2.27,
+     1.13,
+     2.48
+    ]
+   ],
+   "lens_mm": 85.0,
+   "events": [
+    {
+     "frame": 1,
+     "what": "Dark end wall, lens three-quarter right, barely drifting camera",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 7,
+     "what": "Neck hubs turn toward us",
+     "kind": "chirp",
+     "side": 0.3,
+     "strength": 0.41,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 17,
+     "what": "Iris leaves close in the mint ring",
+     "kind": "iris",
+     "side": 0.27,
+     "strength": 0.28,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 30,
+     "what": "The clamp lifts the cork into the empty left third",
+     "kind": "chirp",
+     "side": -0.44,
+     "strength": 0.39,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 35,
+     "what": "Focus moves from pupil to feathers",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 39,
+     "what": "Pinch stabilises on the feather tips",
+     "kind": "click",
+     "side": -0.48,
+     "strength": 0.17,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 54,
+     "what": "Clamp lowers toward service height",
+     "kind": "chirp",
+     "side": -0.48,
+     "strength": 0.27,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 58,
+     "what": "Focus back to the eye",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    }
+   ],
+   "targets": [
+    {
+     "part": "TEAL_Lens",
+     "mode": "direct",
+     "risk": "optics",
+     "window": [
+      11,
+      23
+     ],
+     "what": "Moving iris leaves behind curved coated glass and a dark pupil",
+     "moving": true
+    },
+    {
+     "part": "GRIP_Clamp",
+     "mode": "direct",
+     "risk": "hand",
+     "window": [
+      38,
+      50
+     ],
+     "what": "Two padded jaws actually retaining the skirt",
+     "moving": true
+    },
+    {
+     "part": "BIRD_",
+     "mode": "direct",
+     "risk": "contact",
+     "window": [
+      39,
+      49
+     ],
+     "what": "Quills, green band, stitched rings and cork in the rack focus",
+     "moving": true
+    }
+   ],
+   "protect": [
+    "aperture"
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Five strokes in one breath",
+   "frames": 155,
+   "size": "wide",
+   "moves": [
+    "RED steps and drives",
+    "TEAL bounces to cover the forecourt",
+    "Both rackets swing and flex",
+    "Shuttle turns cork-first on each flight",
+    "Slack tape breathes",
+    "Dust kicks from TEAL’s lead sole",
+    "Dust motes drift through the shafts"
+   ],
+   "must_see": [
+    "RED",
+    "CORE",
+    "ARMS",
+    "TEAL",
+    "JADE",
+    "GRIP",
+    "FLOOR",
+    "NET",
+    "HALL",
+    "BAY"
+   ],
+   "subject": [
+    0.82,
+    0.04,
+    1.51
+   ],
+   "camera_zone": [
+    [
+     -5.05,
+     -14.46,
+     1.19
+    ],
+    [
+     3.87,
+     -6.51,
+     3.51
+    ]
+   ],
+   "lens_mm": 55.0,
+   "events": [
+    {
+     "frame": 1,
+     "what": "Shuttle held out, RED crouched, start the truck right",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 28,
+     "what": "TEAL lowers its racket for the flick",
+     "kind": "chirp",
+     "side": 0.74,
+     "strength": 0.22,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 34,
+     "what": "Right clamp releases",
+     "kind": "click",
+     "side": 0.68,
+     "strength": 0.24,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 37,
+     "what": "TEAL serves across court",
+     "kind": "serve",
+     "side": 0.65,
+     "strength": 0.49,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 55,
+     "what": "TEAL drops onto the left sole",
+     "kind": "step",
+     "side": 0.82,
+     "strength": 0.2,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 55,
+     "what": "RED adjusts its rear boot",
+     "kind": "stomp",
+     "side": -0.81,
+     "strength": 0.37,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 63,
+     "what": "TEAL takes a light recovery step",
+     "kind": "step",
+     "side": 0.81,
+     "strength": 0.21,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 67,
+     "what": "RED transfers onto the forward foot",
+     "kind": "stomp",
+     "side": -0.73,
+     "strength": 0.49,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 69,
+     "what": "RED forehand drive",
+     "kind": "drive",
+     "side": -0.73,
+     "strength": 0.76,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 77,
+     "what": "TEAL checks its stance",
+     "kind": "step",
+     "side": 0.74,
+     "strength": 0.28,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 83,
+     "what": "Second light TEAL step",
+     "kind": "step",
+     "side": 0.72,
+     "strength": 0.22,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 86,
+     "what": "RED shuffles back under the shoulder",
+     "kind": "stomp",
+     "side": -0.74,
+     "strength": 0.36,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 92,
+     "what": "The two posts almost coincide",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 94,
+     "what": "TEAL braces for a drive",
+     "kind": "step",
+     "side": 0.71,
+     "strength": 0.31,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 95,
+     "what": "TEAL extends left arm and drives",
+     "kind": "drive",
+     "side": 0.59,
+     "strength": 0.62,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 95,
+     "what": "RED left heel returns",
+     "kind": "stomp",
+     "side": -0.76,
+     "strength": 0.23,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 108,
+     "what": "RED rocks back under its raised racket",
+     "kind": "stomp",
+     "side": -0.78,
+     "strength": 0.33,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 114,
+     "what": "TEAL rear foot comes back down",
+     "kind": "step",
+     "side": 0.7,
+     "strength": 0.27,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 118,
+     "what": "RED plants forward",
+     "kind": "stomp",
+     "side": -0.71,
+     "strength": 0.45,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 119,
+     "what": "RED overhead push starts the rightward pan",
+     "kind": "push",
+     "side": -0.72,
+     "strength": 0.63,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 122,
+     "what": "TEAL weights the left sole",
+     "kind": "step",
+     "side": 0.64,
+     "strength": 0.21,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 126,
+     "what": "Leave RED to follow the reply",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 126,
+     "what": "Quick rear foot adjustment",
+     "kind": "step",
+     "side": 0.67,
+     "strength": 0.17,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 132,
+     "what": "Offscreen boot steadies RED",
+     "kind": "stomp",
+     "side": -0.95,
+     "strength": 0.16,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 136,
+     "what": "TEAL loads the front boot with a little dust",
+     "kind": "step",
+     "side": 0.36,
+     "strength": 0.43,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 143,
+     "what": "TEAL underarm lift",
+     "kind": "lift",
+     "side": 0.0,
+     "strength": 0.74,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 144,
+     "what": "RED sets the forward foot out of view",
+     "kind": "stomp",
+     "side": -0.98,
+     "strength": 0.16,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 144,
+     "what": "The high lift leaves through the upper edge",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 154,
+     "what": "End on TEAL looking up, racket still high",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 155,
+     "what": "TEAL rear shoe checks recovery",
+     "kind": "step",
+     "side": 0.27,
+     "strength": 0.19,
+     "shows": [
+      "impact"
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "part": "BIRD_",
+     "mode": "small",
+     "window": [
+      47,
+      55
+     ],
+     "what": "White turning shuttle in the clear above the tape",
+     "min_px": 9
+    },
+    {
+     "part": "NET_Tape",
+     "mode": "direct",
+     "window": [
+      4,
+      18
+     ],
+     "what": "Low catenary and bound top edge in perspective"
+    },
+    {
+     "part": "RACKET_T",
+     "mode": "direct",
+     "window": [
+      142,
+      144
+     ],
+     "what": "TEAL lift and the leaving cork"
+    }
+   ],
+   "protect": [
+    "aperture"
+   ]
+  },
+  {
+   "id": "S4",
+   "title": "Heat under armour",
+   "frames": 33,
+   "size": "medium",
+   "moves": [
+    "RED tracks the high lift",
+    "Right arm carries the raised hoop out left",
+    "Chest doors part on rails",
+    "Fan accelerates behind the hub",
+    "A few sparks spit from RED’s left collar"
+   ],
+   "must_see": [
+    "RED",
+    "CORE",
+    "ARMS"
+   ],
+   "subject": [
+    -3.24,
+    0.0,
+    1.53
+   ],
+   "camera_zone": [
+    [
+     -1.73,
+     -1.27,
+     0.42
+    ],
+    [
+     0.47,
+     0.76,
+     1.95
+    ]
+   ],
+   "lens_mm": 50.0,
+   "events": [
+    {
+     "frame": 1,
+     "what": "Front, waist up, racket soft at screen left",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 2,
+     "what": "Head angles up and rolls",
+     "kind": "servo",
+     "side": -0.1,
+     "strength": 0.34,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 12,
+     "what": "Twin slides part",
+     "kind": "slide",
+     "side": -0.11,
+     "strength": 0.61,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 13,
+     "what": "Fan spools up within the chest",
+     "kind": "fan",
+     "side": -0.13,
+     "strength": 0.58,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 22,
+     "what": "Doors catch at full travel",
+     "kind": "stop",
+     "side": -0.12,
+     "strength": 0.64,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 27,
+     "what": "Weight shifts as the hips turn",
+     "kind": "servo",
+     "side": -0.15,
+     "strength": 0.38,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 29,
+     "what": "Rear foot plants in the turn below frame",
+     "kind": "stomp",
+     "side": -0.11,
+     "strength": 0.39,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 30,
+     "what": "Brief spray of hot sparks at the left collar terminal",
+     "span": [
+      29,
+      33
+     ],
+     "kind": "spark",
+     "side": 0.15,
+     "strength": 0.38,
+     "shows": [
+      "flicker"
+     ]
+    },
+    {
+     "frame": 33,
+     "what": "Cut on the turn into the load",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    }
+   ],
+   "targets": [
+    {
+     "part": "CORE_Chest",
+     "mode": "direct",
+     "risk": "body",
+     "window": [
+      21,
+      29
+     ],
+     "what": "Sliding steel doors, lit vanes, hub and inner frame",
+     "moving": true
+    }
+   ],
+   "protect": [
+    "aperture"
+   ]
+  },
+  {
+   "id": "S5",
+   "title": "The weight of the stroke",
+   "frames": 134,
+   "size": "wide",
+   "moves": [
+    "RED sinks then drives off both soles",
+    "Boots scissor under airborne pelvis",
+    "Torso unwinds toward net",
+    "RED whips the cream racket overhead",
+    "Shuttle falls past the swinging racket untouched, on one smooth path",
+    "Takeoff dust lifts",
+    "Steam curls from the backpack"
+   ],
+   "must_see": [
+    "CORE",
+    "RED",
+    "ARMS",
+    "RACKET",
+    "FLOOR",
+    "NET",
+    "HALL",
+    "BAY"
+   ],
+   "subject": [
+    -2.09,
+    -0.33,
+    1.4
+   ],
+   "camera_zone": [
+    [
+     -3.62,
+     -10.12,
+     0.27
+    ],
+    [
+     0.68,
+     -5.97,
+     2.74
+    ]
+   ],
+   "lens_mm": 44.0,
+   "shutter": 0.36,
+   "events": [
+    {
+     "frame": 1,
+     "what": "Low on RED in profile with the doors open",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 6,
+     "what": "Front sole finds its mark",
+     "kind": "stomp",
+     "side": -0.13,
+     "strength": 0.44,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 13,
+     "what": "The knee and waist cylinders take the weight",
+     "kind": "hydraulic",
+     "side": -0.18,
+     "strength": 0.59,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 29,
+     "what": "Pistons reverse, the free hand points high",
+     "kind": "hydraulic",
+     "side": -0.14,
+     "strength": 0.66,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 31,
+     "what": "Lead foot releases dust from the wood",
+     "kind": "grit",
+     "side": -0.12,
+     "strength": 0.35,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 39,
+     "what": "Last foot launches, grit trailing the tread",
+     "kind": "launch",
+     "side": -0.16,
+     "strength": 0.82,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 50,
+     "what": "Knees draw up, the ground falls away",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 62,
+     "what": "The jump crests under the shaft",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 75,
+     "what": "The falling cork comes into the picture at the upper right",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 86,
+     "what": "Hips unwind ahead of the heavy shoulders",
+     "kind": "servo",
+     "side": -0.12,
+     "strength": 0.43,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 112,
+     "what": "Forearm turns and elbow leads the swing",
+     "kind": "swish",
+     "side": -0.04,
+     "strength": 0.56,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 116,
+     "what": "The rear valve vents a white plume",
+     "kind": "hiss",
+     "side": -0.14,
+     "strength": 0.73,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 118,
+     "what": "The racket head whips past the falling cork and misses it",
+     "kind": "swish",
+     "side": 0.02,
+     "strength": 0.8,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 127,
+     "what": "The front heel of RED meets the boards, the racket head already far below the cork, which falls on untouched",
+     "kind": "stomp",
+     "side": 0.0,
+     "strength": 0.4,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 134,
+     "what": "The tilt follows the lowered arm, the racket hangs steeply below the hand, the cork is still falling free",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    }
+   ],
+   "targets": [
+    {
+     "part": "CORE_Boot",
+     "mode": "direct",
+     "window": [
+      70,
+      90
+     ],
+     "what": "Daylight under the scissoring boots"
+    },
+    {
+     "part": "RACKET_R",
+     "mode": "direct",
+     "window": [
+      117,
+      119
+     ],
+     "what": "The racket head whips past the falling cork without touching it: open air stays between the cork and the rim and strings"
+    },
+    {
+     "part": "BIRD_",
+     "mode": "small",
+     "window": [
+      124,
+      128
+     ],
+     "what": "Cork falling free on one smooth path, well above the racket that has already swept past below it",
+     "min_px": 12
+    }
+   ],
+   "protect": [
+    "aperture"
+   ]
+  },
+  {
+   "id": "S6",
+   "title": "A handspan to spare",
+   "frames": 220,
+   "size": "wide",
+   "moves": [
+    "Strings give a little under the cork and lift it softly",
+    "Shuttle turns over, clears tape, rises again and falls",
+    "TEAL split-steps and slides into a lunge",
+    "Right clamp counterbalances behind TEAL",
+    "RED misses in a second jump",
+    "RED turns only its turret back",
+    "Cork bounces and shuttle rocks to rest",
+    "Net ripples after landing"
+   ],
+   "must_see": [
+    "RACKET",
+    "ARMS",
+    "BIRD",
+    "TEAL",
+    "JADE",
+    "GRIP",
+    "RED",
+    "CORE",
+    "FLOOR",
+    "NET",
+    "HALL",
+    "ROOF"
+   ],
+   "subject": [
+    0.03,
+    0.675,
+    1.708
+   ],
+   "camera_zone": [
+    [
+     -6.86,
+     -9.15,
+     0.045
+    ],
+    [
+     2.12,
+     -1.03,
+     5.12
+    ]
+   ],
+   "lens_mm": 36.0,
+   "shutter": 0.42,
+   "events": [
+    {
+     "frame": 1,
+     "what": "The same cork goes on falling, close, above the lowered racket head and its upturned strings",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 13,
+     "what": "Fingers tighten on the wrapped handle",
+     "kind": "servo",
+     "side": -0.08,
+     "strength": 0.18,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 25,
+     "what": "The only touch: the upturned strings meet the falling cork from below, give a little and lift it",
+     "kind": "strings",
+     "side": -0.01,
+     "strength": 0.3,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 37,
+     "what": "The lifted shuttle rises toward the net, its skirt settling",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 50,
+     "what": "Pan right with the lifted shuttle toward the net",
+     "kind": "swish",
+     "side": 0.02,
+     "strength": 0.36,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 68,
+     "what": "The high view finds TEAL entering from the right",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 74,
+     "what": "RED steps out of the lift onto the racket foot outside frame",
+     "kind": "stomp",
+     "side": -0.91,
+     "strength": 0.34,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 85,
+     "what": "Both feet catch the split step, a low puff of dust",
+     "kind": "step",
+     "side": 0.55,
+     "strength": 0.58,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 92,
+     "what": "RED plants the trailing boot outside frame",
+     "kind": "stomp",
+     "side": -0.92,
+     "strength": 0.27,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 93,
+     "what": "The lifted shuttle is past the low tape and falls toward TEAL",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 98,
+     "what": "TEAL surges forward with the clamp thrown back",
+     "kind": "chirp",
+     "side": 0.44,
+     "strength": 0.43,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 115,
+     "what": "Left heel brakes before contact",
+     "kind": "step",
+     "side": 0.21,
+     "strength": 0.6,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 116,
+     "what": "Lead tread slides through the dust",
+     "kind": "skid",
+     "side": 0.17,
+     "strength": 0.62,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 122,
+     "what": "TEAL saves the cork a handspan above the boards",
+     "kind": "save",
+     "side": -0.23,
+     "strength": 0.82,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 124,
+     "what": "RED releases its right boot to move toward the net",
+     "kind": "scuff",
+     "side": -0.91,
+     "strength": 0.36,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 131,
+     "what": "Left foot finishes its short skid and takes the weight",
+     "kind": "step",
+     "side": 0.12,
+     "strength": 0.24,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 139,
+     "what": "The pullback finds both players across the net",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 140,
+     "what": "The white skirt clears the tape on the return",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 144,
+     "what": "The heavy right boot hits the boards and checks the rush to the net",
+     "kind": "stomp",
+     "side": -0.35,
+     "strength": 0.94,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 152,
+     "what": "TEAL catches the rear boot",
+     "kind": "step",
+     "side": 0.52,
+     "strength": 0.21,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 154,
+     "what": "RED loads the other sole",
+     "kind": "stomp",
+     "side": -0.35,
+     "strength": 0.47,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 158,
+     "what": "RED jumps late under the save",
+     "kind": "launch",
+     "side": -0.19,
+     "strength": 0.79,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 161,
+     "what": "TEAL gathers the left foot",
+     "kind": "step",
+     "side": 0.48,
+     "strength": 0.18,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 166,
+     "what": "TEAL lands on the right foot",
+     "kind": "step",
+     "side": 0.58,
+     "strength": 0.19,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 171,
+     "what": "Rim cuts empty air below the climbing bird",
+     "kind": "swish",
+     "side": 0.04,
+     "strength": 0.47,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 173,
+     "what": "TEAL recovers on the left",
+     "kind": "step",
+     "side": 0.49,
+     "strength": 0.16,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 179,
+     "what": "Shuttle crests under the roof, high beyond reach",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 183,
+     "what": "TEAL sets its rear boot",
+     "kind": "step",
+     "side": 0.44,
+     "strength": 0.17,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 184,
+     "what": "RED lands hard by the tape and sets it trembling",
+     "kind": "stomp",
+     "side": -0.05,
+     "strength": 0.92,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 185,
+     "what": "The other sole catches",
+     "kind": "stomp",
+     "side": 0.08,
+     "strength": 0.41,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 191,
+     "what": "Turret continues around to follow the fall",
+     "kind": "servo",
+     "side": -0.02,
+     "strength": 0.46,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 202,
+     "what": "Camera drops behind RED to the sideline",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 209,
+     "what": "Cork strikes varnish, inside the singles line",
+     "kind": "cork",
+     "side": -0.53,
+     "strength": 0.54,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 213,
+     "what": "Second cork tick after a small bounce",
+     "kind": "cork",
+     "side": -0.58,
+     "strength": 0.2,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 214,
+     "what": "First tip of the feather lip to the timber",
+     "kind": "brush",
+     "side": -0.57,
+     "strength": 0.13,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 219,
+     "what": "Skirt at rest, only the head looks back",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    }
+   ],
+   "targets": [
+    {
+     "part": "RACKET_R",
+     "mode": "direct",
+     "risk": "contact",
+     "window": [
+      24,
+      26
+     ],
+     "what": "One soft touch: the cork comes down onto the open, upturned strings. The strings are under the cork and give only a little, so a faint dent and a small contact shadow are right. The racket head hangs lower than the hand, and the frame is not driving through the shuttle",
+     "moving": true
+    },
+    {
+     "part": "ARMS_Fist",
+     "mode": "direct",
+     "risk": "hand",
+     "window": [
+      20,
+      26
+     ],
+     "what": "Right gauntlet closed around the handle",
+     "moving": true
+    },
+    {
+     "part": "JADE_LegL",
+     "mode": "direct",
+     "risk": "body",
+     "window": [
+      119,
+      125
+     ],
+     "what": "Braking boot and folded knee carrying the lunge before the save",
+     "moving": true
+    },
+    {
+     "part": "ROOF_Pane",
+     "mode": "direct",
+     "window": [
+      164,
+      188
+     ],
+     "what": "Gridded roof light above the late reach"
+    },
+    {
+     "part": "FLOOR_Field",
+     "mode": "direct",
+     "risk": "surface",
+     "window": [
+      209,
+      217
+     ],
+     "what": "Worn boards in raking light beneath cork and its shadow",
+     "moving": false
+    },
+    {
+     "part": "BIRD_",
+     "mode": "small",
+     "window": [
+      216,
+      220
+     ],
+     "what": "The last rock and the settled skirt, with the cork supporting the other end",
+     "min_px": 40
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "title": "Still a pair",
+   "frames": 68,
+   "size": "medium",
+   "moves": [
+    "RED turns from the landing back to TEAL",
+    "Both machines step toward the centre",
+    "Both rackets meet then rebound",
+    "TEAL antenna settles",
+    "Steam curls from the backpack"
+   ],
+   "must_see": [
+    "RED",
+    "CORE",
+    "JADE",
+    "TEAL",
+    "ARMS",
+    "GRIP",
+    "RACKET",
+    "NET",
+    "FLOOR",
+    "HALL"
+   ],
+   "subject": [
+    -0.763,
+    0.45,
+    1.621
+   ],
+   "camera_zone": [
+    [
+     -3.68,
+     -15.45,
+     0.74
+    ],
+    [
+     2.53,
+     -2.29,
+     3.68
+    ]
+   ],
+   "lens_mm": 80.0,
+   "events": [
+    {
+     "frame": 1,
+     "what": "Close behind RED, raised grip and turned head",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 7,
+     "what": "Turret begins to return during whip pull-back",
+     "kind": "servo",
+     "side": -0.29,
+     "strength": 0.49,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 12,
+     "what": "Faint release from the rear port",
+     "kind": "hiss",
+     "side": -0.5,
+     "strength": 0.18,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 21,
+     "what": "TEAL starts toward centre",
+     "kind": "step",
+     "side": 0.64,
+     "strength": 0.27,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 24,
+     "what": "RED squares its right boot",
+     "kind": "stomp",
+     "side": -0.31,
+     "strength": 0.59,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 27,
+     "what": "Settle wide on the two advancing players",
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "switch"
+     ],
+     "sound": false
+    },
+    {
+     "frame": 28,
+     "what": "TEAL left foot down",
+     "kind": "step",
+     "side": 0.49,
+     "strength": 0.3,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 34,
+     "what": "RED second heavy step",
+     "kind": "stomp",
+     "side": -0.37,
+     "strength": 0.61,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 36,
+     "what": "TEAL rear leg gathers",
+     "kind": "step",
+     "side": 0.43,
+     "strength": 0.32,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 43,
+     "what": "RED plants for the salute",
+     "kind": "stomp",
+     "side": -0.4,
+     "strength": 0.52,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 44,
+     "what": "TEAL steps in",
+     "kind": "step",
+     "side": 0.29,
+     "strength": 0.29,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 45,
+     "what": "Both racket heads rise",
+     "kind": "servo",
+     "side": -0.1,
+     "strength": 0.25,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 48,
+     "what": "TEAL squares the trailing sole",
+     "kind": "step",
+     "side": 0.33,
+     "strength": 0.18,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 51,
+     "what": "Racket rims touch above the tape",
+     "kind": "salute",
+     "side": 0.0,
+     "strength": 0.62,
+     "shows": [
+      "impact"
+     ]
+    },
+    {
+     "frame": 52,
+     "what": "Two hoops spring apart and ring",
+     "kind": "ring",
+     "side": 0.0,
+     "strength": 0.29,
+     "shows": [
+      "switch"
+     ]
+    },
+    {
+     "frame": 57,
+     "what": "Hold the salute while the eyes return to one another and the antenna settles",
+     "span": [
+      57,
+      68
+     ],
+     "kind": "picture",
+     "side": 0.0,
+     "strength": 0.0,
+     "shows": [
+      "hold"
+     ],
+     "sound": false
+    }
+   ],
+   "targets": [
+    {
+     "part": "CORE_Pack",
+     "mode": "direct",
+     "window": [
+      1,
+      7
+     ],
+     "what": "Rear grille and 09 under the returning gaze"
+    },
+    {
+     "part": "RACKET_R",
+     "mode": "direct",
+     "window": [
+      50,
+      52
+     ],
+     "what": "Rim touches the other above the net"
+    }
+   ]
+  }
+ ],
+ "card": {
+  "light": "A single afternoon sun from the high gridded roof over TEAL, cool shade, light dust.",
+  "time": "One point at 24 fps. RED's last smash misses at film 416. The only touch of that passage is a soft lift at film 457. TEAL saves at 554. The shuttle touches down at 641.",
+  "subject": "Two worn badminton robots on a swept green court. RED plays right-handed on the left, TEAL left-handed on the right.",
+  "keep": [
+   "Two open triangular ear loops and 09 on RED",
+   "Mint iris and twin whip on TEAL",
+   "Amber door fan after S4",
+   "One worn net, 0.425 m sag and 80 mm tape",
+   "TEAL wins the point",
+   "Square pixels with a centred 2:1 extraction",
+   "No cuts inside a take",
+   "Single feather shuttle, 85 mm long"
+  ]
+ },
+ "asset_ledger": true,
+ "shutter": 0.5,
+ "take": {
+  "from": 48
+ }
+}

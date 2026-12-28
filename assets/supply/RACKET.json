@@ -1,0 +1,42 @@
+{
+ "files": {
+  "color": {
+   "path": "pbr/acg_scratches005/color.jpg",
+   "sha256": "d05cd9cd66f16284ca60a82caa63ad612dcb94c2fa9096a50b1954c35deb509a"
+  },
+  "normal": {
+   "path": "pbr/acg_scratches005/normal.jpg",
+   "sha256": "34ec5218600d1ee2660aaabf8d847f6b00b4dc51cf3ada1d5e40be09efcba0ab"
+  },
+  "opacity": {
+   "path": "pbr/acg_scratches005/opacity.jpg",
+   "sha256": "d05cd9cd66f16284ca60a82caa63ad612dcb94c2fa9096a50b1954c35deb509a"
+  }
+ },
+ "package": "RACKET",
+ "request": {
+  "fallback": "Fine directional grooves in the clear coat and localized chipped paint along the shoulder rails",
+  "kind": "pbr",
+  "tags": [
+   "scratches"
+  ]
+ },
+ "source": {
+  "author": "ambientCG (Lennart Demes)",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "acg_scratches005",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "estimate",
+  "size_m": 0.5,
+  "source": "ambientCG",
+  "url": "https://ambientcg.com/a/Scratches005"
+ },
+ "status": "supplied"
+}

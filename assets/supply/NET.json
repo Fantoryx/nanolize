@@ -1,0 +1,51 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/green_metal_rust/ao.jpg",
+   "sha256": "3d33ff3a82c9b52080b0ee8667b019f388f2f14d7ecc3d06f4826d1a62103378"
+  },
+  "color": {
+   "path": "pbr/green_metal_rust/color.jpg",
+   "sha256": "727515554ffb6410be82d3625a2837fe46612cb186ec391f77c50bd52c4d7ab2"
+  },
+  "disp": {
+   "path": "pbr/green_metal_rust/disp.png",
+   "sha256": "13d587a117400fe87d778d6c3e952d3948817ae8293202a47f9024dc5ffaa74b"
+  },
+  "normal": {
+   "path": "pbr/green_metal_rust/normal.jpg",
+   "sha256": "45ec5d256c91ccf4a87dd4c4a90f6c58b460f3862287f014bfde432055ece239"
+  },
+  "rough": {
+   "path": "pbr/green_metal_rust/rough.jpg",
+   "sha256": "0a691b35df773ab86dbbc86b787f8efaa81497780820abec0832b1e7aac309a6"
+  }
+ },
+ "package": "NET",
+ "request": {
+  "fallback": "Procedural iron oxide blooms on a grey steel substrate, with hand wear, pitting and thin rust runs from the hook eyes.",
+  "kind": "pbr",
+  "tags": [
+   "rust",
+   "metal",
+   "painted",
+   "indoor"
+  ]
+ },
+ "source": {
+  "extent_m": null,
+  "id": "green_metal_rust",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "unspecified",
+  "size_m": 1.0,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/green_metal_rust"
+ },
+ "status": "supplied"
+}

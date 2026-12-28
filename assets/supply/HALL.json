@@ -1,0 +1,13 @@
+{
+ "package": "HALL",
+ "reason": "expected kind pbr, model or atlas, search words in tags and a fallback",
+ "request": {
+  "fallback": "Cast vertical 100 mm board impressions with dark form seams, pitting, repair mortar and local runoff masks over granular cement.",
+  "kind": "pbr",
+  "tags": [
+   "concrete",
+   "044b"
+  ]
+ },
+ "status": "refused"
+}

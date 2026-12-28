@@ -1,0 +1,49 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/leather_white/ao.jpg",
+   "sha256": "77877fdc2d7817ae3f25e6f2c4f578c1039c673d2bf9d9791fd07b907b44d30e"
+  },
+  "color": {
+   "path": "pbr/leather_white/color.jpg",
+   "sha256": "5b2d3f7c2f6f10ea65a644353a9f4e0ce87a6737e09b4cb38c1e1ad3257c86a4"
+  },
+  "disp": {
+   "path": "pbr/leather_white/disp.png",
+   "sha256": "44c81aef15d1e5aa09e51ccad9b8fc7bd7709a4e1e37f648c76127f90c20b60b"
+  },
+  "normal": {
+   "path": "pbr/leather_white/normal.jpg",
+   "sha256": "f06e81389faf7c4bef47b8ed5a5c433b6e3b7d0ac77e4090f65ed9d964a589f6"
+  },
+  "rough": {
+   "path": "pbr/leather_white/rough.jpg",
+   "sha256": "ccf43d38aadaf2b16bf10b587c082a81928cf63f028bd59d061181fb7967af8c"
+  }
+ },
+ "package": "BIRD",
+ "request": {
+  "fallback": "Make a fine pebbled hide from irregular cells with a stretched crease and a directional grey graze on the striking face",
+  "kind": "pbr",
+  "tags": [
+   "white",
+   "leather"
+  ]
+ },
+ "source": {
+  "extent_m": null,
+  "id": "leather_white",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "unspecified",
+  "size_m": 0.3,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/leather_white"
+ },
+ "status": "supplied"
+}
