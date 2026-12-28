@@ -1,0 +1,49 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/oak_veneer_01/ao.jpg",
+   "sha256": "9a5695ea39303690d66908f6ae1c4e5bc0e929ac4ecc7dcf4622438481849496"
+  },
+  "color": {
+   "path": "pbr/oak_veneer_01/color.jpg",
+   "sha256": "0718c2e1a209afe6138ccb41d70e1a18cd825d1e73db33ad7cf80806fa9ce5a4"
+  },
+  "disp": {
+   "path": "pbr/oak_veneer_01/disp.png",
+   "sha256": "49ebd2370bd364a0f83cc83a7188202fa8f9792d21c29827073d85c8e6d65a07"
+  },
+  "normal": {
+   "path": "pbr/oak_veneer_01/normal.jpg",
+   "sha256": "e74a9d3ddcd86473a21815a28464f4dac4ceb8f86e7f170226dede8ed70d8eb9"
+  },
+  "rough": {
+   "path": "pbr/oak_veneer_01/rough.jpg",
+   "sha256": "5c81718ee172299c44e0754fadbe652758b6feed05a8fd88be6efff5aa70ca1e"
+  }
+ },
+ "package": "FRUIT",
+ "request": {
+  "fallback": "Use the local oak_veneer_01 texture as the grain in a hand-worn oiled, scored board surface with a painted rim.",
+  "kind": "pbr",
+  "tags": [
+   "wood",
+   "oak"
+  ]
+ },
+ "source": {
+  "extent_m": null,
+  "id": "oak_veneer_01",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "unspecified",
+  "size_m": 1.83,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/oak_veneer_01"
+ },
+ "status": "supplied"
+}

@@ -1,0 +1,122 @@
+{
+  "name": "tree",
+  "shots": [
+    {
+      "sid": "S1",
+      "length": 84,
+      "first": 1,
+      "grade": {
+        "ambient": 0.18,
+        "exposure": 0.9,
+        "lens": true,
+        "size": "wide",
+        "protect": [
+          "camera",
+          "shutter",
+          "focus"
+        ]
+      },
+      "samples": 2048,
+      "time_limit": 364.5924072265625,
+      "blur": true,
+      "shutter": 0.5
+    },
+    {
+      "sid": "S2",
+      "length": 52,
+      "first": 85,
+      "grade": {
+        "ambient": 0.35,
+        "exposure": 0.5,
+        "lens": true,
+        "dof_stops": 1.0,
+        "size": "medium",
+        "protect": [
+          "camera",
+          "shutter",
+          "focus"
+        ]
+      },
+      "samples": 2048,
+      "time_limit": 439.47064208984375,
+      "blur": true,
+      "shutter": 0.5
+    },
+    {
+      "sid": "S3",
+      "length": 100,
+      "first": 137,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 363.5946350097656,
+      "blur": true,
+      "shutter": 0.5
+    },
+    {
+      "sid": "S4",
+      "length": 42,
+      "first": 237,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 354.2732238769531,
+      "blur": true,
+      "shutter": 0.5
+    },
+    {
+      "sid": "S5",
+      "length": 58,
+      "first": 279,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 457.7730712890625,
+      "blur": true,
+      "shutter": 0.5
+    },
+    {
+      "sid": "S6",
+      "length": 134,
+      "first": 337,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 461.3184814453125,
+      "blur": true,
+      "shutter": 0.5
+    },
+    {
+      "sid": "S7",
+      "length": 134,
+      "first": 471,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 431.8282165527344,
+      "blur": true,
+      "shutter": 0.5
+    },
+    {
+      "sid": "S8",
+      "length": 116,
+      "first": 605,
+      "grade": null,
+      "samples": 2048,
+      "time_limit": 424.3963317871094,
+      "blur": true,
+      "shutter": 0.5
+    }
+  ],
+  "formats": [
+    [
+      "4k",
+      3840,
+      2160,
+      false,
+      15
+    ],
+    [
+      "preview",
+      1920,
+      1080,
+      false,
+      18
+    ]
+  ]
+}

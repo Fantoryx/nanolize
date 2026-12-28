@@ -1,0 +1,22 @@
+{
+  "kloofendal_43d_clear_puresky_4k.exr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/4k/kloofendal_43d_clear_puresky_4k.exr",
+    "dst": "hdri/kloofendal_43d_clear_puresky.exr",
+    "sha256": "b7cae297176ff9cc8828ec88f044833a6eb7f64a353b4c0b294d04f36a5f015f"
+  },
+  "kloofendal_overcast_puresky_4k.exr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/4k/kloofendal_overcast_puresky_4k.exr",
+    "dst": "hdri/kloofendal_overcast_puresky.exr",
+    "sha256": "2b3663f9bebedaef70b6facfcc6e4f332a960a3ea7c46188287ebe1a618f9b3e"
+  },
+  "qwantani_noon_puresky_4k.exr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/4k/qwantani_noon_puresky_4k.exr",
+    "dst": "hdri/qwantani_noon_puresky.exr",
+    "sha256": "835553a54f8759f3f982e478757c5c3a5b18f3eb2f42661c89a3c130fd492f35"
+  },
+  "qwantani_sunset_puresky_4k.exr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/4k/qwantani_sunset_puresky_4k.exr",
+    "dst": "hdri/qwantani_sunset_puresky.exr",
+    "sha256": "62cdbdcc2c427a68feb08bce1ca572759d8847305bacab3a2112bb88b914f3a5"
+  }
+}

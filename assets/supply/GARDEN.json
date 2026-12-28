@@ -1,0 +1,51 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/farm_soil/ao.jpg",
+   "sha256": "6e385bb69e745cf5b0ea10a220d3bc35765f38dfed4267d53eaa3c433bd9629a"
+  },
+  "color": {
+   "path": "pbr/farm_soil/color.jpg",
+   "sha256": "c86b4e3e86218fb06efb69691a7fe25a61dab82fb0967542b33fbd5cacc5ddc0"
+  },
+  "disp": {
+   "path": "pbr/farm_soil/disp.png",
+   "sha256": "206f68da50e3882f47ce0c3ba801d30856caff01d74224e1a726d558c1d37bb2"
+  },
+  "normal": {
+   "path": "pbr/farm_soil/normal.jpg",
+   "sha256": "cfbf20c26de00d3e09a1546803b4f0a71a4d78938e4f1e1eeb37c049249e1240"
+  },
+  "rough": {
+   "path": "pbr/farm_soil/rough.jpg",
+   "sha256": "f12bb70c420b1bbbf630c7b1b509371be43ff2418f131af1e2607a39dc181cb7"
+  }
+ },
+ "package": "GARDEN",
+ "request": {
+  "fallback": "Layer fine humus and coarser grains with procedural noise on sculpted soil and root plug",
+  "kind": "pbr",
+  "tags": [
+   "soil",
+   "cloddy"
+  ]
+ },
+ "source": {
+  "author": "Amal Kumar",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "farm_soil",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": true,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "source",
+  "size_m": 2.0,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/farm_soil"
+ },
+ "status": "supplied"
+}

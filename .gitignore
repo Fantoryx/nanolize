@@ -1,0 +1,12 @@
+/build/
+/output/
+__pycache__/
+*.py[cod]
+*.blend
+*.blend[0-9]*
+*.mp4
+*.m4a
+*.wav
+.env
+.DS_Store
+/assets/hdri/*.exr

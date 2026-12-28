@@ -1,0 +1,54 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/gingham_check/ao.jpg",
+   "sha256": "1787440159f69c147c56bbcb4b1142a9f8a034fd2da574af05c1e4357fe47478"
+  },
+  "color": {
+   "path": "pbr/gingham_check/color.jpg",
+   "sha256": "d01ef65bcfb89c9bb48c81912dd96e483dfab22f9b8cbdf092711a92b3da3ca6"
+  },
+  "disp": {
+   "path": "pbr/gingham_check/disp.png",
+   "sha256": "5fd4f2a4a97c77ddb2db4b1f49eaebc9a99b335f0cf13ab91cd9f78f66259e60"
+  },
+  "metal": {
+   "path": "pbr/gingham_check/metal.jpg",
+   "sha256": "f77c87132852b18e4256b2f16056d65f7d7143b9b1490b43557c4ba562c8b54d"
+  },
+  "normal": {
+   "path": "pbr/gingham_check/normal.jpg",
+   "sha256": "51b9285e744711a2bac94bc5cd7ebf19be2ac9937757b83b50769e347ff20277"
+  },
+  "rough": {
+   "path": "pbr/gingham_check/rough.jpg",
+   "sha256": "601a1cfb422b985e1c7d9ae9469a286caa222e8ef7d983110f66620a17328d07"
+  }
+ },
+ "package": "CHECK",
+ "request": {
+  "fallback": "weave ochre and cream checks on the shirt's tailored UV panels with a linen bump",
+  "kind": "pbr",
+  "tags": [
+   "gingham"
+  ]
+ },
+ "source": {
+  "author": "Rico Cilliers, colormass",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "gingham_check",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": true,
+  "resolution": [
+   2048,
+   2143
+  ],
+  "size_from": "source",
+  "size_m": 0.284,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/gingham_check"
+ },
+ "status": "supplied"
+}

@@ -1,0 +1,2065 @@
+[
+  {
+    "id": "ROOF",
+    "title": "Cotto terrace, lime parapets and curved planter",
+    "box": [
+      [
+        -9.27,
+        -5.27,
+        -0.35
+      ],
+      [
+        6.27,
+        7.27,
+        1.01
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "structural slab",
+        "count": 1
+      },
+      {
+        "thing": "whole or cut tile faces",
+        "count": 1044
+      },
+      {
+        "thing": "recessed joint network",
+        "count": 1
+      },
+      {
+        "thing": "stucco walls",
+        "count": 4
+      },
+      {
+        "thing": "coping lengths including cuts",
+        "count": 62
+      },
+      {
+        "thing": "curved terracotta planter units",
+        "count": 12
+      },
+      {
+        "thing": "radial mortar seams",
+        "count": 12
+      },
+      {
+        "thing": "flush scupper grates",
+        "count": 2
+      },
+      {
+        "thing": "embedded pebble chips",
+        "count": 32
+      },
+      {
+        "thing": "old wall fixing holes",
+        "count": 7
+      },
+      {
+        "thing": "drain lip screws",
+        "count": 4
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "replacement tiles in patches",
+        "count": 13
+      },
+      {
+        "thing": "hairline tile fractures",
+        "count": 8
+      },
+      {
+        "thing": "spalled tile corners",
+        "count": 6
+      },
+      {
+        "thing": "scraped walk paths",
+        "count": 2
+      },
+      {
+        "thing": "runnels under coping joints",
+        "count": 23
+      },
+      {
+        "thing": "mineral tide lines",
+        "count": 4
+      },
+      {
+        "thing": "chips in planter lip",
+        "count": 3
+      },
+      {
+        "thing": "mismatched planter block",
+        "count": 1
+      },
+      {
+        "thing": "mortar repairs",
+        "count": 2
+      },
+      {
+        "thing": "crazed lime patches",
+        "count": 3
+      },
+      {
+        "thing": "copings with missing edge",
+        "count": 5
+      }
+    ],
+    "moving": [],
+    "seen": {
+      "S1": "near",
+      "S2": "mid",
+      "S3": "near",
+      "S4": "near",
+      "S5": "no",
+      "S6": "mid",
+      "S7": "near",
+      "S8": "mid"
+    }
+  },
+  {
+    "id": "TOWN",
+    "title": "The bay, three tank roofs, dome and rising town",
+    "box": [
+      [
+        -12000,
+        -12000,
+        -65
+      ],
+      [
+        12000,
+        500,
+        150
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "bay surface",
+        "count": 1
+      },
+      {
+        "thing": "east hill profile",
+        "count": 1
+      },
+      {
+        "thing": "west mountain ridge with saddle",
+        "count": 1
+      },
+      {
+        "thing": "ribbed church dome and lantern",
+        "count": 1
+      },
+      {
+        "thing": "ochre drum",
+        "count": 1
+      },
+      {
+        "thing": "recessed drum windows",
+        "count": 8
+      },
+      {
+        "thing": "principal roof buildings from NEIGHBOURS",
+        "count": 6
+      },
+      {
+        "thing": "turquoise tanks with conical lids",
+        "count": 2
+      },
+      {
+        "thing": "dark tanks",
+        "count": 2
+      },
+      {
+        "thing": "pale tank",
+        "count": 1
+      },
+      {
+        "thing": "sets tank pipework",
+        "count": 5
+      },
+      {
+        "thing": "pink louvred hut",
+        "count": 1
+      },
+      {
+        "thing": "white chimney stack",
+        "count": 1
+      },
+      {
+        "thing": "clay pots",
+        "count": 3
+      },
+      {
+        "thing": "stepped town blocks",
+        "count": 27
+      },
+      {
+        "thing": "pitched roof sections",
+        "count": 8
+      },
+      {
+        "thing": "groups of shutter openings",
+        "count": 37
+      },
+      {
+        "thing": "service stair heads",
+        "count": 5
+      },
+      {
+        "thing": "awnings",
+        "count": 6
+      },
+      {
+        "thing": "aerials or vents",
+        "count": 12
+      },
+      {
+        "thing": "pipes on pink house",
+        "count": 4
+      },
+      {
+        "thing": "cable spans",
+        "count": 3
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "patched runs of cap tiles",
+        "count": 3
+      },
+      {
+        "thing": "lopsided shutters",
+        "count": 5
+      },
+      {
+        "thing": "pale scar on drum",
+        "count": 1
+      },
+      {
+        "thing": "newer apartment additions",
+        "count": 4
+      },
+      {
+        "thing": "rusted tank bases",
+        "count": 3
+      },
+      {
+        "thing": "slumped cable loops",
+        "count": 5
+      },
+      {
+        "thing": "limewashed repairs",
+        "count": 6
+      },
+      {
+        "thing": "mismatched vents",
+        "count": 4
+      },
+      {
+        "thing": "sun-faded walls",
+        "count": 7
+      },
+      {
+        "thing": "dented downpipe",
+        "count": 1
+      },
+      {
+        "thing": "irregular roof patches",
+        "count": 2
+      }
+    ],
+    "moving": [
+      "Sea ripples slowly below horizon in S1 S2 S4 S7 S8"
+    ],
+    "seen": {
+      "S1": "mid",
+      "S2": "far",
+      "S3": "far",
+      "S4": "mid",
+      "S5": "no",
+      "S6": "no",
+      "S7": "far",
+      "S8": "far"
+    }
+  },
+  {
+    "id": "TREE",
+    "title": "One old pear, its blossom, time-lapse pair and hooked spur",
+    "box": [
+      [
+        -3.18,
+        -2.93,
+        0.47
+      ],
+      [
+        3.08,
+        2.8,
+        5.1
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "plated trunk",
+        "count": 1
+      },
+      {
+        "thing": "low graft bulge",
+        "count": 1
+      },
+      {
+        "thing": "main limbs",
+        "count": 3
+      },
+      {
+        "thing": "persistent broken pruning knuckle",
+        "count": 1
+      },
+      {
+        "thing": "lateral limbs",
+        "count": 19
+      },
+      {
+        "thing": "fruiting sprays",
+        "count": 92
+      },
+      {
+        "thing": "200-degree curl",
+        "count": 1
+      },
+      {
+        "thing": "hanging spur",
+        "count": 1
+      },
+      {
+        "thing": "hooked spur leaves",
+        "count": 8
+      },
+      {
+        "thing": "blossom clusters in A",
+        "count": 820
+      },
+      {
+        "thing": "flower variants with five petals",
+        "count": 6
+      },
+      {
+        "thing": "young leaves in A",
+        "count": 2200
+      },
+      {
+        "thing": "mature blades in C and D",
+        "count": 4700
+      },
+      {
+        "thing": "close growth twigs",
+        "count": 2
+      },
+      {
+        "thing": "growing green pears in C",
+        "count": 2
+      },
+      {
+        "thing": "small unripe hook pear in C",
+        "count": 1
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "saw scars",
+        "count": 3
+      },
+      {
+        "thing": "lichen patches",
+        "count": 9
+      },
+      {
+        "thing": "bare extension shoots",
+        "count": 6
+      },
+      {
+        "thing": "unopened pink bud clusters",
+        "count": 36
+      },
+      {
+        "thing": "spent blossom groups",
+        "count": 7
+      },
+      {
+        "thing": "leaf holes close to growing fruit",
+        "count": 5
+      },
+      {
+        "thing": "curled spurs",
+        "count": 3
+      },
+      {
+        "thing": "bronzed leaf tips",
+        "count": 12
+      },
+      {
+        "thing": "uneven dry calyx stars",
+        "count": 2
+      },
+      {
+        "thing": "bent stem on small pear",
+        "count": 1
+      },
+      {
+        "thing": "bark cavities",
+        "count": 2
+      }
+    ],
+    "moving": [
+      "S1 cluster tremor and whip swing",
+      "S2 young leaf flutter",
+      "S3 two pears swell and shift hue g145–168",
+      "S3 twigs sway and leaves multiply with shimmer",
+      "S4 suspended hook sways",
+      "S5 spur bends then recoils and leaves shake"
+    ],
+    "seen": {
+      "S1": "near",
+      "S2": "near",
+      "S3": "near",
+      "S4": "near",
+      "S5": "near",
+      "S6": "no",
+      "S7": "no",
+      "S8": "no"
+    }
+  },
+  {
+    "id": "LIFE",
+    "title": "Enamel can, water, petals, butterfly and washing",
+    "box": [
+      [
+        -7.6,
+        -3.65,
+        -0.81
+      ],
+      [
+        8.8,
+        5.9,
+        5.05
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "ring soil bed",
+        "count": 1
+      },
+      {
+        "thing": "bark crumbs",
+        "count": 116
+      },
+      {
+        "thing": "gritty stones",
+        "count": 42
+      },
+      {
+        "thing": "patched cobalt can with rolled seams",
+        "count": 1
+      },
+      {
+        "thing": "brass rose",
+        "count": 1
+      },
+      {
+        "thing": "rose holes",
+        "count": 28
+      },
+      {
+        "thing": "worn wooden grips",
+        "count": 2
+      },
+      {
+        "thing": "brass lid disk",
+        "count": 1
+      },
+      {
+        "thing": "diagonal spout brace",
+        "count": 1
+      },
+      {
+        "thing": "water jets",
+        "count": 10
+      },
+      {
+        "thing": "detached beads visible at full pour",
+        "count": 35
+      },
+      {
+        "thing": "splash crowns",
+        "count": 5
+      },
+      {
+        "thing": "growing wet patch",
+        "count": 1
+      },
+      {
+        "thing": "petals in flight",
+        "count": 34
+      },
+      {
+        "thing": "fallen petals",
+        "count": 94
+      },
+      {
+        "thing": "red orange butterfly with four wings and antennae",
+        "count": 1
+      },
+      {
+        "thing": "washing poles",
+        "count": 2
+      },
+      {
+        "thing": "bowed clothesline",
+        "count": 1
+      },
+      {
+        "thing": "green striped white towel",
+        "count": 1
+      },
+      {
+        "thing": "cloths teal and orange",
+        "count": 2
+      },
+      {
+        "thing": "pegs",
+        "count": 7
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "square solder patch",
+        "count": 1
+      },
+      {
+        "thing": "shallow dents",
+        "count": 2
+      },
+      {
+        "thing": "enamel chips",
+        "count": 6
+      },
+      {
+        "thing": "rust seams",
+        "count": 3
+      },
+      {
+        "thing": "worn handle flat",
+        "count": 1
+      },
+      {
+        "thing": "mineral tracks at rose",
+        "count": 5
+      },
+      {
+        "thing": "sun-faded cloth hems",
+        "count": 2
+      },
+      {
+        "thing": "mismatched pegs",
+        "count": 3
+      },
+      {
+        "thing": "bunched towel edge",
+        "count": 1
+      },
+      {
+        "thing": "petal curls",
+        "count": 4
+      },
+      {
+        "thing": "bark clumps on soil",
+        "count": 2
+      }
+    ],
+    "moving": [
+      "S1 boy tips can g33–72",
+      "S1 jets break and fan, splash and soil darkens",
+      "S1 separate settling petals",
+      "S1 flier wings beat and bank",
+      "Laundry lifts in east breeze"
+    ],
+    "seen": {
+      "S1": "near",
+      "S2": "no",
+      "S3": "mid",
+      "S4": "mid",
+      "S5": "no",
+      "S6": "no",
+      "S7": "no",
+      "S8": "near"
+    }
+  },
+  {
+    "id": "GARDEN",
+    "title": "Five timber beds, plug, greens and straw",
+    "box": [
+      [
+        -9,
+        -4.62,
+        0
+      ],
+      [
+        0.17,
+        0.82,
+        1.76
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "timber boxes at maturity",
+        "count": 5
+      },
+      {
+        "thing": "rough planks",
+        "count": 60
+      },
+      {
+        "thing": "galvanized strap positions",
+        "count": 38
+      },
+      {
+        "thing": "coach bolts",
+        "count": 76
+      },
+      {
+        "thing": "short feet",
+        "count": 20
+      },
+      {
+        "thing": "soil volumes",
+        "count": 5
+      },
+      {
+        "thing": "inverted green glass bottle with third fill",
+        "count": 1
+      },
+      {
+        "thing": "small terracotta pot",
+        "count": 1
+      },
+      {
+        "thing": "animated plug with fine roots and hole",
+        "count": 1
+      },
+      {
+        "thing": "35 cm seedling with nine leaves",
+        "count": 1
+      },
+      {
+        "thing": "other small seedling",
+        "count": 1
+      },
+      {
+        "thing": "taller young plant",
+        "count": 1
+      },
+      {
+        "thing": "chard",
+        "count": 1
+      },
+      {
+        "thing": "grass tuft",
+        "count": 1
+      },
+      {
+        "thing": "leafy greens in west beds",
+        "count": 28
+      },
+      {
+        "thing": "summer saplings",
+        "count": 6
+      },
+      {
+        "thing": "straw mulch layers",
+        "count": 5
+      },
+      {
+        "thing": "close soil clods",
+        "count": 85
+      },
+      {
+        "thing": "pebbles",
+        "count": 34
+      },
+      {
+        "thing": "dropping crumbs",
+        "count": 14
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "split board ends",
+        "count": 5
+      },
+      {
+        "thing": "corroded bolt heads",
+        "count": 8
+      },
+      {
+        "thing": "white zinc blooms",
+        "count": 4
+      },
+      {
+        "thing": "drainage stains",
+        "count": 5
+      },
+      {
+        "thing": "replaced short board",
+        "count": 1
+      },
+      {
+        "thing": "loosened soil patches",
+        "count": 7
+      },
+      {
+        "thing": "perforated leaves",
+        "count": 2
+      },
+      {
+        "thing": "dirtied leaf on plug",
+        "count": 1
+      },
+      {
+        "thing": "chip on bottle pot",
+        "count": 1
+      },
+      {
+        "thing": "straw snarls",
+        "count": 9
+      },
+      {
+        "thing": "tilted strap",
+        "count": 1
+      }
+    ],
+    "moving": [
+      "S2 plug lowers and seats g97–120",
+      "S2 leaf wobble and crumbs shed",
+      "S2 grit shifts under raking fingers and pats",
+      "S3 S4 S6 S7 S8 sapling tips and straw flutter"
+    ],
+    "seen": {
+      "S1": "no",
+      "S2": "near",
+      "S3": "mid",
+      "S4": "near",
+      "S5": "no",
+      "S6": "near",
+      "S7": "near",
+      "S8": "near"
+    }
+  },
+  {
+    "id": "DOORS",
+    "title": "Three salvaged doors, trestles, bench and stool",
+    "box": [
+      [
+        -7.33,
+        -3.24,
+        0
+      ],
+      [
+        -0.41,
+        -0.51,
+        2.39
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "blue four-panel door",
+        "count": 1
+      },
+      {
+        "thing": "yellow four-panel door",
+        "count": 1
+      },
+      {
+        "thing": "red three-panel door",
+        "count": 1
+      },
+      {
+        "thing": "sawhorses",
+        "count": 6
+      },
+      {
+        "thing": "legs",
+        "count": 24
+      },
+      {
+        "thing": "low stretchers",
+        "count": 12
+      },
+      {
+        "thing": "brass ball and ornate backplate",
+        "count": 1
+      },
+      {
+        "thing": "blue iron hinge barrels",
+        "count": 3
+      },
+      {
+        "thing": "dark latch on yellow",
+        "count": 1
+      },
+      {
+        "thing": "porcelain knob with black plate",
+        "count": 1
+      },
+      {
+        "thing": "black strap hinges",
+        "count": 2
+      },
+      {
+        "thing": "slotted screws",
+        "count": 26
+      },
+      {
+        "thing": "old lock mortise",
+        "count": 1
+      },
+      {
+        "thing": "round green metal stool with ring",
+        "count": 1
+      },
+      {
+        "thing": "plank bench",
+        "count": 1
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "large bare foot scuffs",
+        "count": 4
+      },
+      {
+        "thing": "flaked moulding ridges",
+        "count": 15
+      },
+      {
+        "thing": "ghost lock scars",
+        "count": 2
+      },
+      {
+        "thing": "paint drips down trestle legs",
+        "count": 5
+      },
+      {
+        "thing": "saw kerfs in beams",
+        "count": 2
+      },
+      {
+        "thing": "shimmed leg",
+        "count": 1
+      },
+      {
+        "thing": "oxidised screws",
+        "count": 6
+      },
+      {
+        "thing": "slot chewed out",
+        "count": 1
+      },
+      {
+        "thing": "sun-bleached red top panel",
+        "count": 1
+      },
+      {
+        "thing": "stool foot chips",
+        "count": 3
+      },
+      {
+        "thing": "mended bench split",
+        "count": 1
+      }
+    ],
+    "moving": [
+      "S3 blue door rotates under load g181–223",
+      "S3 west beam shudder and 2 mm rebound g223–226",
+      "S3 short dust puff on impact"
+    ],
+    "seen": {
+      "S1": "no",
+      "S2": "no",
+      "S3": "near",
+      "S4": "near",
+      "S5": "no",
+      "S6": "near",
+      "S7": "near",
+      "S8": "near"
+    }
+  },
+  {
+    "id": "SUPPER",
+    "title": "Borrowed plates, olives, bread and crumbs",
+    "box": [
+      [
+        -7.22,
+        -2.095,
+        0.79
+      ],
+      [
+        -1.205,
+        -1.3,
+        1.1
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "olive bowl",
+        "count": 1
+      },
+      {
+        "thing": "green olives",
+        "count": 12
+      },
+      {
+        "thing": "black olives",
+        "count": 3
+      },
+      {
+        "thing": "green jug",
+        "count": 1
+      },
+      {
+        "thing": "teal table beaker",
+        "count": 1
+      },
+      {
+        "thing": "small roll plate",
+        "count": 1
+      },
+      {
+        "thing": "round dark roll",
+        "count": 1
+      },
+      {
+        "thing": "loaf plate",
+        "count": 1
+      },
+      {
+        "thing": "floury scored loaf",
+        "count": 1
+      },
+      {
+        "thing": "stacked blue-grey plates",
+        "count": 5
+      },
+      {
+        "thing": "flat plate",
+        "count": 1
+      },
+      {
+        "thing": "fork",
+        "count": 1
+      },
+      {
+        "thing": "bottle vase",
+        "count": 1
+      },
+      {
+        "thing": "small cups",
+        "count": 2
+      },
+      {
+        "thing": "tomato plate",
+        "count": 1
+      },
+      {
+        "thing": "cut tomato portions",
+        "count": 5
+      },
+      {
+        "thing": "spare side plates",
+        "count": 3
+      },
+      {
+        "thing": "crumbs on blue",
+        "count": 34
+      },
+      {
+        "thing": "crumbs on red",
+        "count": 15
+      },
+      {
+        "thing": "stray seeds",
+        "count": 9
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "chipped glaze rims",
+        "count": 2
+      },
+      {
+        "thing": "chipped foot ring",
+        "count": 1
+      },
+      {
+        "thing": "scratched fork cross",
+        "count": 1
+      },
+      {
+        "thing": "off-centre plates in stack",
+        "count": 5
+      },
+      {
+        "thing": "oil print below jug",
+        "count": 1
+      },
+      {
+        "thing": "uneven glaze drips",
+        "count": 3
+      },
+      {
+        "thing": "bruised olives",
+        "count": 2
+      },
+      {
+        "thing": "collapsed crust blister",
+        "count": 1
+      },
+      {
+        "thing": "fingerprint in flour",
+        "count": 1
+      },
+      {
+        "thing": "damp tomato seed smears",
+        "count": 4
+      },
+      {
+        "thing": "mismatched cups",
+        "count": 2
+      }
+    ],
+    "moving": [],
+    "seen": {
+      "S1": "no",
+      "S2": "no",
+      "S3": "no",
+      "S4": "near",
+      "S5": "no",
+      "S6": "near",
+      "S7": "near",
+      "S8": "near"
+    }
+  },
+  {
+    "id": "FRUIT",
+    "title": "The single ripe pear, blade and footed serving board",
+    "box": [
+      [
+        -6.67,
+        -2.55,
+        0.79
+      ],
+      [
+        -1.36,
+        -1.5,
+        1.94
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "95 mm pear in three connected parts",
+        "count": 1
+      },
+      {
+        "thing": "plain cheeks",
+        "count": 2
+      },
+      {
+        "thing": "core slab",
+        "count": 1
+      },
+      {
+        "thing": "curved 25 mm stem",
+        "count": 1
+      },
+      {
+        "thing": "calyx",
+        "count": 1
+      },
+      {
+        "thing": "embedded dark pips",
+        "count": 2
+      },
+      {
+        "thing": "board disc",
+        "count": 1
+      },
+      {
+        "thing": "raised teal rim",
+        "count": 1
+      },
+      {
+        "thing": "cream pinstripes",
+        "count": 2
+      },
+      {
+        "thing": "turned pedestal foot",
+        "count": 1
+      },
+      {
+        "thing": "pale bow-tie keys",
+        "count": 2
+      },
+      {
+        "thing": "carbon blade",
+        "count": 1
+      },
+      {
+        "thing": "brass ferrule",
+        "count": 1
+      },
+      {
+        "thing": "wooden handle",
+        "count": 1
+      },
+      {
+        "thing": "juice beads",
+        "count": 2
+      },
+      {
+        "thing": "displaced crumb",
+        "count": 1
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "radial board crack",
+        "count": 1
+      },
+      {
+        "thing": "rim paint losses",
+        "count": 12
+      },
+      {
+        "thing": "dark juice stains",
+        "count": 2
+      },
+      {
+        "thing": "crossing knife scores",
+        "count": 21
+      },
+      {
+        "thing": "oily cup arc",
+        "count": 1
+      },
+      {
+        "thing": "nick at ground bevel",
+        "count": 1
+      },
+      {
+        "thing": "blade patina islands",
+        "count": 4
+      },
+      {
+        "thing": "worn ferrule edge",
+        "count": 1
+      },
+      {
+        "thing": "russet calyx patch",
+        "count": 1
+      },
+      {
+        "thing": "fine skin scuffs",
+        "count": 3
+      },
+      {
+        "thing": "asymmetrical neck",
+        "count": 1
+      },
+      {
+        "thing": "irregular blush",
+        "count": 1
+      }
+    ],
+    "moving": [
+      "S4 suspended pear turns",
+      "S5 twist and release",
+      "S6 two knife draws and laydown",
+      "S6 cheeks roll and core leans",
+      "S6 S7 S8 whole board track",
+      "S7 slab topples and cheeks slide to rim",
+      "S8 centre shifts and pieces settle",
+      "S8 B lifts and takes bite"
+    ],
+    "seen": {
+      "S1": "no",
+      "S2": "no",
+      "S3": "no",
+      "S4": "near",
+      "S5": "near",
+      "S6": "near",
+      "S7": "near",
+      "S8": "near"
+    }
+  },
+  {
+    "id": "BOY",
+    "title": "The child who gives and receives",
+    "box": [
+      [
+        -7.88,
+        -2.95,
+        0
+      ],
+      [
+        1.04,
+        1.58,
+        1.63
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "slim child",
+        "count": 1
+      },
+      {
+        "thing": "grey blue eyes with tear film",
+        "count": 2
+      },
+      {
+        "thing": "sculpted ears",
+        "count": 2
+      },
+      {
+        "thing": "straw fringe",
+        "count": 1
+      },
+      {
+        "thing": "expressive brows",
+        "count": 2
+      },
+      {
+        "thing": "rows mixed child teeth",
+        "count": 2
+      },
+      {
+        "thing": "striped cotton T-shirt",
+        "count": 1
+      },
+      {
+        "thing": "plaid patch pocket",
+        "count": 1
+      },
+      {
+        "thing": "ribbed bands",
+        "count": 3
+      },
+      {
+        "thing": "teal denim trousers",
+        "count": 1
+      },
+      {
+        "thing": "canvas shoes",
+        "count": 2
+      },
+      {
+        "thing": "red cord",
+        "count": 1
+      },
+      {
+        "thing": "orange beads",
+        "count": 8
+      },
+      {
+        "thing": "turquoise bead",
+        "count": 1
+      },
+      {
+        "thing": "jointed digits and nails",
+        "count": 10
+      },
+      {
+        "thing": "distinct soil masks for hands",
+        "count": 2
+      },
+      {
+        "thing": "cheek and chin smear",
+        "count": 1
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "upper tooth gap",
+        "count": 1
+      },
+      {
+        "thing": "nose freckles",
+        "count": 31
+      },
+      {
+        "thing": "asymmetric cowlick",
+        "count": 1
+      },
+      {
+        "thing": "bright flyaways",
+        "count": 13
+      },
+      {
+        "thing": "slightly stretched collar",
+        "count": 1
+      },
+      {
+        "thing": "sleeve puckers",
+        "count": 2
+      },
+      {
+        "thing": "loose pocket thread",
+        "count": 1
+      },
+      {
+        "thing": "worn denim knees",
+        "count": 2
+      },
+      {
+        "thing": "scuffed shoe caps",
+        "count": 2
+      },
+      {
+        "thing": "frayed bracelet knot",
+        "count": 1
+      },
+      {
+        "thing": "cracked patches in left soil",
+        "count": 7
+      },
+      {
+        "thing": "dirty specks right hand",
+        "count": 12
+      }
+    ],
+    "moving": [
+      "S1 two-handed tip and level",
+      "S1 eyes and head turn up, breathing, fringe lifts",
+      "S4 waves twice and bounces",
+      "D walks by S2 to receiving mark",
+      "S8 reaches and takes weight g635–649",
+      "S8 sets board down",
+      "S8 lifts cheek bites blinks smiles g689–720"
+    ],
+    "seen": {
+      "S1": "near",
+      "S2": "no",
+      "S3": "no",
+      "S4": "mid",
+      "S5": "no",
+      "S6": "no",
+      "S7": "mid",
+      "S8": "near"
+    }
+  },
+  {
+    "id": "TEAL",
+    "title": "The woman who picks and cuts",
+    "box": [
+      [
+        -2.65,
+        -2.95,
+        0
+      ],
+      [
+        -1.34,
+        -1.58,
+        2.04
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "adult woman",
+        "count": 1
+      },
+      {
+        "thing": "grey green eyes",
+        "count": 2
+      },
+      {
+        "thing": "expressive brows",
+        "count": 2
+      },
+      {
+        "thing": "rows teeth",
+        "count": 2
+      },
+      {
+        "thing": "bun with wisps",
+        "count": 1
+      },
+      {
+        "thing": "teal leaf print dress",
+        "count": 1
+      },
+      {
+        "thing": "gathered flutter sleeves",
+        "count": 2
+      },
+      {
+        "thing": "piped V neck",
+        "count": 1
+      },
+      {
+        "thing": "wooden buttons",
+        "count": 6
+      },
+      {
+        "thing": "gathered waist seam",
+        "count": 1
+      },
+      {
+        "thing": "summer flats",
+        "count": 2
+      },
+      {
+        "thing": "articulated digits with nails",
+        "count": 10
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "loose temple curls",
+        "count": 2
+      },
+      {
+        "thing": "fine nape wisps",
+        "count": 11
+      },
+      {
+        "thing": "sun-reddened nose bridge",
+        "count": 1
+      },
+      {
+        "thing": "fine cheek flecks",
+        "count": 19
+      },
+      {
+        "thing": "asymmetric smile",
+        "count": 1
+      },
+      {
+        "thing": "darker waist button",
+        "count": 1
+      },
+      {
+        "thing": "placket puckers",
+        "count": 3
+      },
+      {
+        "thing": "slightly stretched neckline edge",
+        "count": 1
+      },
+      {
+        "thing": "sleeve wrinkles under reach",
+        "count": 4
+      },
+      {
+        "thing": "skirt hem mend",
+        "count": 1
+      },
+      {
+        "thing": "fine knuckle creases per hand",
+        "count": 3
+      }
+    ],
+    "moving": [
+      "S4 open palm wait gesture and head turn",
+      "S5 shoulder lifts, sleeve shifts and fingers twist",
+      "S5 blink then smile",
+      "S6 thumb guides then spreads clear",
+      "S6 two cuts then knife down and both hands lift",
+      "S7 releases to CHECK"
+    ],
+    "seen": {
+      "S1": "no",
+      "S2": "no",
+      "S3": "no",
+      "S4": "near",
+      "S5": "near",
+      "S6": "near",
+      "S7": "near",
+      "S8": "no"
+    }
+  },
+  {
+    "id": "CHECK",
+    "title": "The younger carrier in ochre gingham",
+    "box": [
+      [
+        -3.85,
+        -3.12,
+        0
+      ],
+      [
+        -1.67,
+        -1.46,
+        2.09
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "adult man",
+        "count": 1
+      },
+      {
+        "thing": "short curl crop with low fade",
+        "count": 1
+      },
+      {
+        "thing": "boxed beard with moustache",
+        "count": 1
+      },
+      {
+        "thing": "dark eyes",
+        "count": 2
+      },
+      {
+        "thing": "rows teeth",
+        "count": 2
+      },
+      {
+        "thing": "gold septum ring",
+        "count": 1
+      },
+      {
+        "thing": "cream striped work henley",
+        "count": 1
+      },
+      {
+        "thing": "ochre gingham supper henley",
+        "count": 1
+      },
+      {
+        "thing": "buttons across both shirts",
+        "count": 6
+      },
+      {
+        "thing": "rolled cuffs",
+        "count": 2
+      },
+      {
+        "thing": "pair of cargo trousers",
+        "count": 1
+      },
+      {
+        "thing": "pair dinner trousers",
+        "count": 1
+      },
+      {
+        "thing": "leather shoes",
+        "count": 2
+      },
+      {
+        "thing": "jointed digits with nails",
+        "count": 10
+      },
+      {
+        "thing": "pressed teal glass",
+        "count": 1
+      },
+      {
+        "thing": "half fill water surface",
+        "count": 1
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "irregular fade edge",
+        "count": 1
+      },
+      {
+        "thing": "beard flyaways",
+        "count": 7
+      },
+      {
+        "thing": "cheek hollows",
+        "count": 2
+      },
+      {
+        "thing": "sun-creased eyes",
+        "count": 2
+      },
+      {
+        "thing": "knuckle scrapes",
+        "count": 3
+      },
+      {
+        "thing": "dusty work sleeves",
+        "count": 2
+      },
+      {
+        "thing": "twisted loose hem",
+        "count": 1
+      },
+      {
+        "thing": "slack pocket flaps",
+        "count": 2
+      },
+      {
+        "thing": "softened band collar",
+        "count": 1
+      },
+      {
+        "thing": "unequal cuff folds",
+        "count": 2
+      },
+      {
+        "thing": "shoe toe scuffs",
+        "count": 2
+      },
+      {
+        "thing": "finger smears on glass",
+        "count": 3
+      }
+    ],
+    "moving": [
+      "S3 four-station door lowering with BALD",
+      "S3 hinge and nod",
+      "S4 right hand glass clink",
+      "S6 shifts to picker",
+      "S7 left hand takes and tips then releases board",
+      "S7 laugh pivot and gingham lag",
+      "S7 water sloshes in glass"
+    ],
+    "seen": {
+      "S1": "no",
+      "S2": "no",
+      "S3": "mid",
+      "S4": "near",
+      "S5": "near",
+      "S6": "near",
+      "S7": "near",
+      "S8": "no"
+    }
+  },
+  {
+    "id": "GREEN",
+    "title": "The gardener who catches the board",
+    "box": [
+      [
+        -4.99,
+        -4.84,
+        0
+      ],
+      [
+        -1.76,
+        -1.81,
+        1.88
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "adult woman",
+        "count": 1
+      },
+      {
+        "thing": "light eyes",
+        "count": 2
+      },
+      {
+        "thing": "expressive brows",
+        "count": 2
+      },
+      {
+        "thing": "rows teeth",
+        "count": 2
+      },
+      {
+        "thing": "wavy ginger bob with fringe",
+        "count": 1
+      },
+      {
+        "thing": "leaf-print tee",
+        "count": 1
+      },
+      {
+        "thing": "linen blouse",
+        "count": 1
+      },
+      {
+        "thing": "turned cuffs",
+        "count": 2
+      },
+      {
+        "thing": "pale Peter Pan collar",
+        "count": 1
+      },
+      {
+        "thing": "red sleeve embroidery",
+        "count": 1
+      },
+      {
+        "thing": "gathered pinstripe lower garment",
+        "count": 1
+      },
+      {
+        "thing": "shoes",
+        "count": 2
+      },
+      {
+        "thing": "jointed digits and nails",
+        "count": 10
+      },
+      {
+        "thing": "small pale cup",
+        "count": 1
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "freckles across face",
+        "count": 62
+      },
+      {
+        "thing": "freckles on arms and chest",
+        "count": 42
+      },
+      {
+        "thing": "flyaway curls",
+        "count": 8
+      },
+      {
+        "thing": "irregular fringe",
+        "count": 1
+      },
+      {
+        "thing": "reddened cheek patch",
+        "count": 1
+      },
+      {
+        "thing": "soil flecks on knuckles",
+        "count": 6
+      },
+      {
+        "thing": "dirty nail margins",
+        "count": 4
+      },
+      {
+        "thing": "rubbed pinstriped knee",
+        "count": 1
+      },
+      {
+        "thing": "asymmetric cuff wrinkles",
+        "count": 2
+      },
+      {
+        "thing": "collar tip curl",
+        "count": 1
+      },
+      {
+        "thing": "small chipped cup edge",
+        "count": 1
+      }
+    ],
+    "moving": [
+      "S2 cups lowers releases and firms the plug",
+      "S2 glance up",
+      "S4 chats turned to ELDER, cup lifts",
+      "S7 rises and reaches, startled eyes widen",
+      "S7 catches levels exhales turns laughing",
+      "S7 bob swings as old man takes board"
+    ],
+    "seen": {
+      "S1": "no",
+      "S2": "near",
+      "S3": "no",
+      "S4": "mid",
+      "S5": "no",
+      "S6": "no",
+      "S7": "near",
+      "S8": "no"
+    }
+  },
+  {
+    "id": "BALD",
+    "title": "The older carrier and last giver",
+    "box": [
+      [
+        -6.53,
+        -3.11,
+        0
+      ],
+      [
+        -1.76,
+        -0.42,
+        2.13
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "stocky older man",
+        "count": 1
+      },
+      {
+        "thing": "sparse white grey fringe",
+        "count": 1
+      },
+      {
+        "thing": "bushy moustache",
+        "count": 1
+      },
+      {
+        "thing": "thick brows",
+        "count": 2
+      },
+      {
+        "thing": "large ears",
+        "count": 2
+      },
+      {
+        "thing": "eyes",
+        "count": 2
+      },
+      {
+        "thing": "rows teeth",
+        "count": 2
+      },
+      {
+        "thing": "rust shirt with piped sleeves",
+        "count": 1
+      },
+      {
+        "thing": "striped teal shirt with camp collar",
+        "count": 1
+      },
+      {
+        "thing": "red-brown buttons",
+        "count": 6
+      },
+      {
+        "thing": "olive trousers",
+        "count": 1
+      },
+      {
+        "thing": "dark shoes",
+        "count": 2
+      },
+      {
+        "thing": "jointed digits with nails",
+        "count": 10
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "scalp age spots",
+        "count": 11
+      },
+      {
+        "thing": "uneven forehead lines",
+        "count": 5
+      },
+      {
+        "thing": "deep nasolabial creases",
+        "count": 2
+      },
+      {
+        "thing": "long brow hairs",
+        "count": 6
+      },
+      {
+        "thing": "moustache notch",
+        "count": 1
+      },
+      {
+        "thing": "prominent dorsal veins",
+        "count": 4
+      },
+      {
+        "thing": "sunspots across hands",
+        "count": 5
+      },
+      {
+        "thing": "worn elbow seams",
+        "count": 2
+      },
+      {
+        "thing": "turned collar point",
+        "count": 1
+      },
+      {
+        "thing": "faded trouser knees",
+        "count": 2
+      },
+      {
+        "thing": "dusty shoe edges",
+        "count": 2
+      }
+    ],
+    "moving": [
+      "S3 grips and brakes door in lunge, looks across",
+      "S4 shifts weight watching toast",
+      "S7 left hand approaches and right cups foot",
+      "S7 nods and pivots west",
+      "S8 stoops smiles and yields to BOY",
+      "S8 open palms leave"
+    ],
+    "seen": {
+      "S1": "no",
+      "S2": "no",
+      "S3": "mid",
+      "S4": "mid",
+      "S5": "no",
+      "S6": "no",
+      "S7": "near",
+      "S8": "near"
+    }
+  },
+  {
+    "id": "GUESTS",
+    "title": "Mustard shirt gardener, pitcher bearer and elder",
+    "box": [
+      [
+        -6.05,
+        -4.99,
+        0
+      ],
+      [
+        -0.85,
+        1.47,
+        2.03
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "distinct adults",
+        "count": 3
+      },
+      {
+        "thing": "eyes",
+        "count": 6
+      },
+      {
+        "thing": "sets of teeth",
+        "count": 3
+      },
+      {
+        "thing": "high black topknot",
+        "count": 1
+      },
+      {
+        "thing": "grey curled crop",
+        "count": 1
+      },
+      {
+        "thing": "mustard slub T-shirt",
+        "count": 1
+      },
+      {
+        "thing": "high-waisted jeans",
+        "count": 1
+      },
+      {
+        "thing": "dark maroon T-shirt",
+        "count": 1
+      },
+      {
+        "thing": "dark trousers",
+        "count": 1
+      },
+      {
+        "thing": "paisley maroon blouse",
+        "count": 1
+      },
+      {
+        "thing": "long skirt",
+        "count": 1
+      },
+      {
+        "thing": "pairs of shoes",
+        "count": 3
+      },
+      {
+        "thing": "articulated digits",
+        "count": 30
+      },
+      {
+        "thing": "pale stoneware pitcher",
+        "count": 1
+      },
+      {
+        "thing": "water fill",
+        "count": 1
+      },
+      {
+        "thing": "small tumbler",
+        "count": 1
+      },
+      {
+        "thing": "yellow drink",
+        "count": 1
+      },
+      {
+        "thing": "round woven fan and handle",
+        "count": 1
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "baby hairs at temples",
+        "count": 5
+      },
+      {
+        "thing": "dusty jeans knee",
+        "count": 1
+      },
+      {
+        "thing": "soil-stained fingertips",
+        "count": 4
+      },
+      {
+        "thing": "imperfect sleeve rolls",
+        "count": 2
+      },
+      {
+        "thing": "shoulder sweat patch",
+        "count": 1
+      },
+      {
+        "thing": "elder expression creases",
+        "count": 6
+      },
+      {
+        "thing": "pale knuckle spots",
+        "count": 4
+      },
+      {
+        "thing": "loose fan strand",
+        "count": 1
+      },
+      {
+        "thing": "chipped pitcher glaze points",
+        "count": 2
+      },
+      {
+        "thing": "white glaze run",
+        "count": 1
+      },
+      {
+        "thing": "off-centre tumbler foot",
+        "count": 1
+      }
+    ],
+    "moving": [
+      "S2 kneels reaches scoops lifts then presses twice",
+      "S4 raises yellow drink",
+      "S4 heavy pitcher lift meets pressed glass",
+      "D north diners step back",
+      "S4 S7 round fan strokes",
+      "S7 elder leans as board goes by"
+    ],
+    "seen": {
+      "S1": "no",
+      "S2": "near",
+      "S3": "no",
+      "S4": "mid",
+      "S5": "no",
+      "S6": "no",
+      "S7": "near",
+      "S8": "no"
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+ "package": "GUESTS",
+ "reason": "no match with a unique id, allowed source page and CC0 licence",
+ "request": {
+  "fallback": "Draw an original cream teardrop and floral paisley print procedurally in the metric UV of a maroon fabric.",
+  "kind": "pbr",
+  "tags": [
+   "paisley"
+  ]
+ },
+ "status": "refused"
+}

@@ -1,0 +1,1474 @@
+{
+  "title": "The pear tree on the roof",
+  "fps": 24,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "hero": "FRUIT",
+  "shots": [
+    {
+      "id": "S1",
+      "title": "Water for the tree",
+      "frames": 84,
+      "intent": "Find the only child under the white crown. Crane to the two loaded hands, follow his eyes past a copper butterfly, then truck right into the bark.",
+      "size": "wide",
+      "moves": [
+        "BOY tips both grips",
+        "LIFE fans the water into wet soil",
+        "TREE blossom spurs breathe",
+        "LIFE petals tumble past lens",
+        "LIFE butterfly beats upward",
+        "BOY lifts his eyes and smiles",
+        "LIFE laundry billows"
+      ],
+      "must_see": [
+        "ROOF",
+        "TOWN",
+        "TREE",
+        "BOY",
+        "LIFE"
+      ],
+      "subject": [
+        1.496,
+        -0.88,
+        1.15
+      ],
+      "camera_zone": [
+        [
+          -4.42,
+          -0.55,
+          0.64
+        ],
+        [
+          0.74,
+          6.87,
+          3.33
+        ]
+      ],
+      "lens_mm": 33.0,
+      "shutter": 0.5,
+      "events": [
+        {
+          "frame": 1,
+          "what": "Dome, sea and petals over empty cotto, crane towards the striped boy",
+          "kind": "air",
+          "side": 0.0,
+          "strength": 0.32
+        },
+        {
+          "frame": 6,
+          "what": "One far bell from the dome",
+          "kind": "bell",
+          "side": -0.6,
+          "strength": 0.15
+        },
+        {
+          "frame": 30,
+          "what": "The butterfly crosses above the can",
+          "sound": false
+        },
+        {
+          "frame": 33,
+          "what": "He tips the blue can, both handles creak",
+          "kind": "metal",
+          "side": -0.25,
+          "strength": 0.18
+        },
+        {
+          "frame": 35,
+          "what": "First jets from the rose",
+          "kind": "pour",
+          "side": 0.1,
+          "strength": 0.43
+        },
+        {
+          "frame": 40,
+          "what": "Full fan patters against loam",
+          "kind": "splash",
+          "side": 0.38,
+          "strength": 0.5
+        },
+        {
+          "frame": 56,
+          "what": "A bird high above the tree",
+          "kind": "bird",
+          "side": 0.42,
+          "strength": 0.19
+        },
+        {
+          "frame": 58,
+          "what": "Head tips back to follow the flier",
+          "sound": false
+        },
+        {
+          "frame": 69,
+          "what": "Water thins to trailing drops",
+          "kind": "drip",
+          "side": 0.27,
+          "strength": 0.24
+        },
+        {
+          "frame": 77,
+          "what": "Near bark runs across the lens",
+          "kind": "rush",
+          "side": 0.65,
+          "strength": 0.38
+        },
+        {
+          "frame": 84,
+          "what": "Defocused bark covers both edges of the picture",
+          "sound": false
+        }
+      ],
+      "targets": [
+        {
+          "part": "TREE_",
+          "mode": "direct",
+          "window": [
+            1,
+            11
+          ],
+          "what": "White blossom, open fork and hooked twig"
+        },
+        {
+          "part": "TOWN_",
+          "mode": "direct",
+          "window": [
+            1,
+            9
+          ],
+          "what": "Ribbed dome above stepped roofs"
+        },
+        {
+          "part": "LIFE_",
+          "mode": "direct",
+          "risk": "water",
+          "window": [
+            40,
+            54
+          ],
+          "what": "Brass rose and fan breaking into drops at the planter",
+          "moving": true
+        },
+        {
+          "part": "BOY_",
+          "mode": "direct",
+          "window": [
+            55,
+            69
+          ],
+          "what": "Same striped boy, right wrist cord, small upward smile"
+        }
+      ],
+      "card": {
+        "subject": "A boy of eight waters the pear tree in white blossom.",
+        "light": "High SSE spring morning light, shadow to NW",
+        "time": "0.00–3.50 s",
+        "next": "Hands in earth"
+      }
+    },
+    {
+      "id": "S2",
+      "title": "Hands in earth",
+      "frames": 52,
+      "intent": "Rise from the soil to see two different jobs converging at the stem. The glance up motivates the left whip into the pear spurs.",
+      "size": "medium",
+      "moves": [
+        "GUESTS scoops then pats twice",
+        "GREEN lowers root plug",
+        "GARDEN soil gathers under fingertips",
+        "GARDEN seedling oscillates",
+        "GREEN raises her head"
+      ],
+      "must_see": [
+        "GUESTS",
+        "GREEN",
+        "GARDEN",
+        "ROOF"
+      ],
+      "subject": [
+        -0.832,
+        -3.71,
+        1.01
+      ],
+      "camera_zone": [
+        [
+          -4.62,
+          -3.54,
+          0.54
+        ],
+        [
+          0.8,
+          1.0,
+          2.52
+        ]
+      ],
+      "lens_mm": 41.0,
+      "shutter": 0.5,
+      "events": [
+        {
+          "frame": 1,
+          "what": "Bark still fills the lens",
+          "sound": false
+        },
+        {
+          "frame": 7,
+          "what": "The trunk reveals two women under grey sky",
+          "sound": false
+        },
+        {
+          "frame": 13,
+          "what": "Knuckles and loose stones scrape the plank",
+          "kind": "grit",
+          "side": -0.34,
+          "strength": 0.3
+        },
+        {
+          "frame": 18,
+          "what": "Root ball descends, crumbs trickle",
+          "kind": "soil",
+          "side": 0.08,
+          "strength": 0.24
+        },
+        {
+          "frame": 25,
+          "what": "Yellow straightens to look at the plug",
+          "kind": "cloth",
+          "side": -0.42,
+          "strength": 0.18
+        },
+        {
+          "frame": 33,
+          "what": "Spread fingers rake a ridge inward",
+          "kind": "grit",
+          "side": -0.2,
+          "strength": 0.33
+        },
+        {
+          "frame": 36,
+          "what": "Roots seat in the hole",
+          "kind": "soil",
+          "side": 0.12,
+          "strength": 0.38,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 39,
+          "what": "Palms firm both sides",
+          "kind": "pat",
+          "side": 0.17,
+          "strength": 0.26
+        },
+        {
+          "frame": 41,
+          "what": "The freckled gardener looks up, first pat beside stem",
+          "kind": "pat",
+          "side": -0.19,
+          "strength": 0.28
+        },
+        {
+          "frame": 44,
+          "what": "Second pat",
+          "kind": "pat",
+          "side": -0.18,
+          "strength": 0.23
+        },
+        {
+          "frame": 47,
+          "what": "Whip left and up, parapet streaks past",
+          "kind": "rush",
+          "side": -0.55,
+          "strength": 0.43
+        }
+      ],
+      "targets": [
+        {
+          "part": "GARDEN_",
+          "mode": "direct",
+          "window": [
+            17,
+            33
+          ],
+          "what": "Cohesive plug in two hands, fine roots and loose gritty soil"
+        },
+        {
+          "part": "GUESTS_",
+          "mode": "direct",
+          "window": [
+            20,
+            30
+          ],
+          "what": "Top knot and mustard shirt behind far plank"
+        },
+        {
+          "part": "GREEN_",
+          "mode": "direct",
+          "window": [
+            33,
+            43
+          ],
+          "what": "Firming soil and glance up"
+        }
+      ],
+      "card": {
+        "subject": "Two neighbours plant in bed S1. The woman in the leaf print will catch the board.",
+        "light": "Late spring, soft overcast above south parapet and sea",
+        "time": "3.50–5.67 s",
+        "prev": "Water for the tree",
+        "next": "Two fruitlets and a door"
+      }
+    },
+    {
+      "id": "S3",
+      "title": "Two fruitlets and a door",
+      "frames": 100,
+      "intent": "Catch the time change in the two unequally sized green pears. Rack down past them to a different pair bearing the weight of a door. Circle back behind the trunk.",
+      "size": "wide",
+      "moves": [
+        "TREE two pears swell and turn lighter",
+        "TREE leaves flash and multiply",
+        "CHECK hip hinge and palms",
+        "BALD steps into a lunge",
+        "DOORS blue panel lowers",
+        "DOORS trestle shudder"
+      ],
+      "must_see": [
+        "TREE",
+        "DOORS",
+        "CHECK",
+        "BALD",
+        "GARDEN"
+      ],
+      "subject": [
+        -0.826,
+        -0.844,
+        1.874
+      ],
+      "camera_zone": [
+        [
+          -3.3,
+          -4.25,
+          1.03
+        ],
+        [
+          4.26,
+          1.14,
+          2.94
+        ]
+      ],
+      "lens_mm": 40.0,
+      "shutter": 0.5,
+      "events": [
+        {
+          "frame": 1,
+          "what": "Continue the whip across the rising branches",
+          "sound": false
+        },
+        {
+          "frame": 9,
+          "what": "Focus lands on two green fruitlets",
+          "kind": "leaf",
+          "side": 0.0,
+          "strength": 0.25
+        },
+        {
+          "frame": 16,
+          "what": "Light flickers and leaves shimmer as the pears swell",
+          "span": [
+            16,
+            24
+          ],
+          "kind": "leaf",
+          "side": 0.2,
+          "strength": 0.45,
+          "shows": [
+            "flicker"
+          ]
+        },
+        {
+          "frame": 22,
+          "what": "Hot afternoon insects become audible",
+          "kind": "cicada",
+          "side": 0.38,
+          "strength": 0.28
+        },
+        {
+          "frame": 33,
+          "what": "Tilt and rack from fruit to the two men",
+          "sound": false
+        },
+        {
+          "frame": 45,
+          "what": "Wood shifts against the east beam",
+          "kind": "timber",
+          "side": 0.0,
+          "strength": 0.34
+        },
+        {
+          "frame": 54,
+          "what": "Work shoes brace, cream shirt leans into the load",
+          "kind": "step",
+          "side": -0.38,
+          "strength": 0.25
+        },
+        {
+          "frame": 68,
+          "what": "Old man steps back in a lunge",
+          "kind": "step",
+          "side": 0.55,
+          "strength": 0.41
+        },
+        {
+          "frame": 76,
+          "what": "Both men brake the last arc",
+          "kind": "breath",
+          "side": 0.12,
+          "strength": 0.3
+        },
+        {
+          "frame": 87,
+          "what": "Far stile lands on the second trestle",
+          "kind": "timber",
+          "side": 0.04,
+          "strength": 0.83,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 89,
+          "what": "A single shudder of the beam and brass latch",
+          "kind": "metal",
+          "side": 0.24,
+          "strength": 0.31,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 95,
+          "what": "Approaching bark sweeps right to left",
+          "kind": "rush",
+          "side": 0.53,
+          "strength": 0.4
+        },
+        {
+          "frame": 100,
+          "what": "Full frame of bark",
+          "sound": false
+        }
+      ],
+      "targets": [
+        {
+          "part": "TREE_",
+          "mode": "direct",
+          "risk": "fruit",
+          "window": [
+            11,
+            29
+          ],
+          "what": "Two live fruitlets with dry calyx, stem attachment and swelling skin",
+          "moving": true
+        },
+        {
+          "part": "DOORS_",
+          "mode": "direct",
+          "risk": "contact",
+          "window": [
+            60,
+            78
+          ],
+          "what": "Blue panel in four hands, brass knob, upright red and flat yellow behind",
+          "moving": true
+        },
+        {
+          "part": "BALD_",
+          "mode": "direct",
+          "window": [
+            73,
+            87
+          ],
+          "what": "Loaded lunge on the north side"
+        },
+        {
+          "part": "CHECK_",
+          "mode": "direct",
+          "window": [
+            45,
+            79
+          ],
+          "what": "Cream stripes, both grips on the south edge"
+        }
+      ],
+      "card": {
+        "subject": "Two fruitlets grow. Two men lower a blue door onto trestles beside a yellow one. The red door is upright.",
+        "light": "Overcast clears in time-lapse to a hard SSW summer sun",
+        "time": "5.67–9.83 s",
+        "prev": "Hands in earth",
+        "next": "Table for eight"
+      }
+    },
+    {
+      "id": "S4",
+      "title": "Table for eight",
+      "frames": 42,
+      "intent": "Discover the whole neighbourhood along the doors. Hold a clear triangle of her palm, the fruit and the toast. Push in as she looks up.",
+      "size": "wide",
+      "moves": [
+        "TEAL signals with left hand",
+        "CHECK raises glass",
+        "GUESTS lifts the full pitcher",
+        "GUESTS fans slowly",
+        "BOY waves twice",
+        "GREEN turns with cup",
+        "TREE hook sways"
+      ],
+      "must_see": [
+        "DOORS",
+        "SUPPER",
+        "TEAL",
+        "CHECK",
+        "GUESTS",
+        "GREEN",
+        "BALD",
+        "BOY",
+        "FRUIT"
+      ],
+      "subject": [
+        -2.25,
+        -2.35,
+        1.67
+      ],
+      "camera_zone": [
+        [
+          -2.42,
+          -1.25,
+          0.65
+        ],
+        [
+          1.15,
+          1.76,
+          2.32
+        ]
+      ],
+      "lens_mm": 30.0,
+      "shutter": 0.5,
+      "events": [
+        {
+          "frame": 1,
+          "what": "Bark continues across the join",
+          "sound": false
+        },
+        {
+          "frame": 6,
+          "what": "The door is now a long supper table. Overlapping voices",
+          "kind": "company",
+          "side": 0.0,
+          "strength": 0.43
+        },
+        {
+          "frame": 12,
+          "what": "Fan passes a crock and cups settle",
+          "kind": "crockery",
+          "side": 0.3,
+          "strength": 0.27
+        },
+        {
+          "frame": 17,
+          "what": "The boy waves both arms at the far end",
+          "sound": false
+        },
+        {
+          "frame": 21,
+          "what": "She lifts her free left hand for attention",
+          "kind": "cloth",
+          "side": -0.56,
+          "strength": 0.18
+        },
+        {
+          "frame": 29,
+          "what": "Gingham raises the glass, the tall man answers",
+          "kind": "water",
+          "side": 0.31,
+          "strength": 0.24
+        },
+        {
+          "frame": 35,
+          "what": "Pressed glass taps the pale pitcher once",
+          "kind": "clink",
+          "side": 0.33,
+          "strength": 0.52,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 38,
+          "what": "Push low toward her lifted chin",
+          "kind": "rush",
+          "side": -0.44,
+          "strength": 0.24
+        }
+      ],
+      "targets": [
+        {
+          "part": "TEAL_",
+          "mode": "direct",
+          "window": [
+            17,
+            33
+          ],
+          "what": "Open hand beneath the hanging pear"
+        },
+        {
+          "part": "GUESTS_",
+          "mode": "direct",
+          "window": [
+            32,
+            38
+          ],
+          "what": "Pale pitcher makes light contact with the teal glass"
+        },
+        {
+          "part": "SUPPER_",
+          "mode": "direct",
+          "window": [
+            17,
+            29
+          ],
+          "what": "Place settings gathered on old painted rails"
+        }
+      ],
+      "card": {
+        "subject": "All eight neighbours. The only ripe pear hangs over the blue door. The three doors are now horizontal.",
+        "light": "Late summer, low WSW sunlight, lavender sky fill",
+        "time": "9.83–11.58 s",
+        "prev": "Two fruitlets and a door",
+        "next": "At the joint"
+      }
+    },
+    {
+      "id": "S5",
+      "title": "At the joint",
+      "frames": 58,
+      "intent": "From below, isolate her eyes and the left hand against sky. Let the stem release precede the blink. Tilt after the descending pear.",
+      "size": "close",
+      "moves": [
+        "TEAL fingers cup and turn",
+        "FRUIT rises with stem attached",
+        "TREE hook bows and rings",
+        "TEAL blinks then smiles",
+        "TEAL cap sleeve rides up"
+      ],
+      "must_see": [
+        "TEAL",
+        "FRUIT",
+        "TREE"
+      ],
+      "subject": [
+        -2.1,
+        -2.12,
+        1.3
+      ],
+      "camera_zone": [
+        [
+          -3.14,
+          -1.99,
+          0.62
+        ],
+        [
+          -0.66,
+          0.51,
+          1.92
+        ]
+      ],
+      "lens_mm": 39.0,
+      "shutter": 0.5,
+      "events": [
+        {
+          "frame": 1,
+          "what": "Push continues from the toast below eye level",
+          "sound": false
+        },
+        {
+          "frame": 7,
+          "what": "Her sleeve draws back as the palm opens",
+          "kind": "cloth",
+          "side": -0.18,
+          "strength": 0.24
+        },
+        {
+          "frame": 11,
+          "what": "First fingers make contact",
+          "kind": "leaf",
+          "side": 0.55,
+          "strength": 0.18
+        },
+        {
+          "frame": 15,
+          "what": "Full grip around the pear",
+          "sound": false
+        },
+        {
+          "frame": 25,
+          "what": "She lifts and twists the belly through a quarter turn",
+          "kind": "twig",
+          "side": 0.51,
+          "strength": 0.22
+        },
+        {
+          "frame": 32,
+          "what": "The spur bears down five centimetres",
+          "sound": false
+        },
+        {
+          "frame": 36,
+          "what": "Stem parts at the twig",
+          "kind": "snap",
+          "side": 0.57,
+          "strength": 0.54,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 37,
+          "what": "Released twig rings and leaves shake",
+          "kind": "leaf",
+          "side": 0.55,
+          "strength": 0.41
+        },
+        {
+          "frame": 39,
+          "what": "A blink and an intake of breath",
+          "kind": "breath",
+          "side": -0.33,
+          "strength": 0.28
+        },
+        {
+          "frame": 44,
+          "what": "Open smile at the pear",
+          "sound": false
+        },
+        {
+          "frame": 51,
+          "what": "Tilt quickly down with her left hand",
+          "kind": "cloth",
+          "side": 0.04,
+          "strength": 0.32
+        }
+      ],
+      "targets": [
+        {
+          "part": "TEAL_",
+          "mode": "direct",
+          "risk": "face",
+          "window": [
+            14,
+            32
+          ],
+          "what": "Her low-angle face, eyes tracking, real contact of fingers and pear",
+          "moving": true
+        },
+        {
+          "part": "TREE_",
+          "mode": "direct",
+          "window": [
+            24,
+            36
+          ],
+          "what": "Flexing hook above the attached stem"
+        },
+        {
+          "part": "FRUIT_",
+          "mode": "direct",
+          "window": [
+            36,
+            48
+          ],
+          "what": "Sun-side blush already there as the pear comes away"
+        }
+      ],
+      "card": {
+        "subject": "The picker twists the fruit with her left hand. The stem comes with it.",
+        "light": "Late summer, low WSW sunlight, lavender sky fill",
+        "time": "11.58–14.00 s",
+        "prev": "Table for eight",
+        "next": "Two straight cuts"
+      }
+    },
+    {
+      "id": "S6",
+      "title": "Two straight cuts",
+      "frames": 134,
+      "intent": "Orbit from the foot to the grain. Hold the seam in focus until gravity takes each cheek. Come low to show two empty hands becoming the carriers.",
+      "size": "close",
+      "moves": [
+        "TEAL fingertips release then guide",
+        "FRUIT knife makes two draws",
+        "FRUIT first cheek rolls and rocks",
+        "FRUIT second cheek falls and slab leans",
+        "TEAL two-handed lift"
+      ],
+      "must_see": [
+        "FRUIT",
+        "TEAL",
+        "DOORS"
+      ],
+      "subject": [
+        -2.058,
+        -1.83,
+        1.0
+      ],
+      "camera_zone": [
+        [
+          -3.39,
+          -1.68,
+          0.83
+        ],
+        [
+          -1.14,
+          0.07,
+          2.16
+        ]
+      ],
+      "lens_mm": 46.0,
+      "shutter": 0.5,
+      "events": [
+        {
+          "frame": 1,
+          "what": "Entering the tilt with fruit and knife",
+          "sound": false
+        },
+        {
+          "frame": 13,
+          "what": "Calyx end settles on the wood",
+          "kind": "fruit",
+          "side": 0.0,
+          "strength": 0.4,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 17,
+          "what": "Fingers open",
+          "sound": false
+        },
+        {
+          "frame": 22,
+          "what": "Knife comes in from the left",
+          "kind": "metal",
+          "side": -0.31,
+          "strength": 0.16
+        },
+        {
+          "frame": 29,
+          "what": "First draw through skin and flesh",
+          "kind": "slice",
+          "side": -0.08,
+          "strength": 0.44
+        },
+        {
+          "frame": 45,
+          "what": "Edge meets the board left of the stem",
+          "kind": "chop",
+          "side": -0.09,
+          "strength": 0.63,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 49,
+          "what": "Cheek A rolls onto its skin",
+          "kind": "fruit",
+          "side": -0.27,
+          "strength": 0.36,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 57,
+          "what": "Steel clears the stem",
+          "kind": "metal",
+          "side": -0.15,
+          "strength": 0.14
+        },
+        {
+          "frame": 65,
+          "what": "Second draw through the opposite shoulder",
+          "kind": "slice",
+          "side": 0.07,
+          "strength": 0.45
+        },
+        {
+          "frame": 81,
+          "what": "Edge meets wood again",
+          "kind": "chop",
+          "side": 0.07,
+          "strength": 0.68,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 85,
+          "what": "Cheek B falls, centre leans against A",
+          "kind": "fruit",
+          "side": 0.21,
+          "strength": 0.39,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 91,
+          "what": "Three pieces rock to rest",
+          "sound": false
+        },
+        {
+          "frame": 102,
+          "what": "Knife laid flat on the blue door",
+          "kind": "metal",
+          "side": -0.63,
+          "strength": 0.39,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 113,
+          "what": "Thumb crosses the rim, fingers underneath",
+          "kind": "grip",
+          "side": 0.45,
+          "strength": 0.23
+        },
+        {
+          "frame": 121,
+          "what": "Both hands lift the board",
+          "kind": "timber",
+          "side": 0.0,
+          "strength": 0.22
+        },
+        {
+          "frame": 129,
+          "what": "Tilt up as the first recipient reaches",
+          "kind": "cloth",
+          "side": 0.27,
+          "strength": 0.21
+        }
+      ],
+      "targets": [
+        {
+          "part": "FRUIT_",
+          "mode": "direct",
+          "risk": "contact",
+          "window": [
+            63,
+            89
+          ],
+          "what": "Blade in the second cut, intact stem, moist first cheek and footed board",
+          "moving": true
+        },
+        {
+          "part": "TEAL_",
+          "mode": "direct",
+          "window": [
+            26,
+            42
+          ],
+          "what": "Hammer grip and guiding fingers"
+        },
+        {
+          "part": "FRUIT_",
+          "mode": "direct",
+          "window": [
+            86,
+            96
+          ],
+          "what": "Two plain cheeks and a central slab with the only stem"
+        },
+        {
+          "part": "FRUIT_",
+          "mode": "direct",
+          "window": [
+            116,
+            128
+          ],
+          "what": "Lift clear of the blue door"
+        }
+      ],
+      "card": {
+        "subject": "Exactly two cuts through one pear. Cheeks A and B have plain flesh. Stem, core and pips stay in centre slab C. She puts the knife down.",
+        "light": "Late summer, low WSW sunlight, lavender sky fill",
+        "time": "14.00–19.58 s",
+        "prev": "At the joint",
+        "next": "The catch"
+      }
+    },
+    {
+      "id": "S7",
+      "title": "The catch",
+      "frames": 134,
+      "intent": "Ride the board west from pair to pair, briefly losing height with the slip. Let us read her eyes and all three pieces. Dip to see the foot as the old man takes over.",
+      "size": "medium",
+      "moves": [
+        "TEAL opens both hands",
+        "CHECK pivots laughing with level glass",
+        "FRUIT tips 23 degrees and pieces slide",
+        "GREEN rises and catches with two hands",
+        "GUESTS fan and backward lean",
+        "BALD cups the pedestal"
+      ],
+      "must_see": [
+        "TEAL",
+        "CHECK",
+        "GREEN",
+        "BALD",
+        "FRUIT"
+      ],
+      "subject": [
+        -4.071,
+        -6.97,
+        1.595
+      ],
+      "camera_zone": [
+        [
+          -6.45,
+          -1.53,
+          0.6
+        ],
+        [
+          -1.18,
+          0.54,
+          2.37
+        ]
+      ],
+      "lens_mm": 36.0,
+      "shutter": 0.5,
+      "events": [
+        {
+          "frame": 1,
+          "what": "Rise from blue paint to two faces",
+          "sound": false
+        },
+        {
+          "frame": 5,
+          "what": "First joint hold begins",
+          "kind": "grip",
+          "side": 0.16,
+          "strength": 0.25
+        },
+        {
+          "frame": 15,
+          "what": "Gingham takes the weight",
+          "kind": "grip",
+          "side": 0.22,
+          "strength": 0.27
+        },
+        {
+          "frame": 16,
+          "what": "Small pale cup settles on the yellow door",
+          "kind": "crockery",
+          "side": 0.95,
+          "strength": 0.13,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 21,
+          "what": "He pivots, shirt swings",
+          "kind": "step",
+          "side": -0.1,
+          "strength": 0.33
+        },
+        {
+          "frame": 29,
+          "what": "Water sways against pressed glass",
+          "kind": "water",
+          "side": -0.49,
+          "strength": 0.26
+        },
+        {
+          "frame": 33,
+          "what": "He laughs at the woman rising",
+          "kind": "laugh",
+          "side": -0.4,
+          "strength": 0.52
+        },
+        {
+          "frame": 40,
+          "what": "Bench creaks under her last push",
+          "kind": "timber",
+          "side": 0.58,
+          "strength": 0.23
+        },
+        {
+          "frame": 43,
+          "what": "His wrist gives and the near edge drops",
+          "sound": false
+        },
+        {
+          "frame": 49,
+          "what": "Two cheeks slide as the slab tumbles",
+          "kind": "slide",
+          "side": -0.13,
+          "strength": 0.4
+        },
+        {
+          "frame": 52,
+          "what": "Her eyes widen with a gasp",
+          "kind": "gasp",
+          "side": 0.53,
+          "strength": 0.66
+        },
+        {
+          "frame": 56,
+          "what": "Slab topples, cheeks reach the low rim",
+          "kind": "fruit",
+          "side": -0.1,
+          "strength": 0.34,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 57,
+          "what": "Her right hand arrests the fall",
+          "kind": "grip",
+          "side": 0.33,
+          "strength": 0.42,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 63,
+          "what": "Second hand levels the board",
+          "kind": "grip",
+          "side": 0.23,
+          "strength": 0.29
+        },
+        {
+          "frame": 67,
+          "what": "His hand releases",
+          "sound": false
+        },
+        {
+          "frame": 74,
+          "what": "Relief breaks into laughter",
+          "kind": "laugh",
+          "side": 0.15,
+          "strength": 0.59
+        },
+        {
+          "frame": 80,
+          "what": "A step west, the fan dips",
+          "kind": "step",
+          "side": -0.15,
+          "strength": 0.31
+        },
+        {
+          "frame": 95,
+          "what": "Open palm reaches under the rim, a bird beyond",
+          "kind": "bird",
+          "side": -0.32,
+          "strength": 0.16
+        },
+        {
+          "frame": 99,
+          "what": "Third joint hold",
+          "kind": "grip",
+          "side": 0.32,
+          "strength": 0.27
+        },
+        {
+          "frame": 111,
+          "what": "Palm settles under the foot",
+          "kind": "grip",
+          "side": 0.16,
+          "strength": 0.24
+        },
+        {
+          "frame": 119,
+          "what": "She opens her fingers, he nods",
+          "kind": "breath",
+          "side": 0.42,
+          "strength": 0.2
+        },
+        {
+          "frame": 128,
+          "what": "Turn west towards the waiting boy",
+          "kind": "step",
+          "side": 0.08,
+          "strength": 0.33
+        }
+      ],
+      "targets": [
+        {
+          "part": "CHECK_",
+          "mode": "direct",
+          "risk": "hand",
+          "window": [
+            7,
+            23
+          ],
+          "what": "Medium-brown hands, left thumb over rim, glass in right hand",
+          "moving": true
+        },
+        {
+          "part": "GREEN_",
+          "mode": "direct",
+          "risk": "face",
+          "window": [
+            46,
+            62
+          ],
+          "what": "Freckled face, alarm and outstretched fingers at the tipping rim",
+          "moving": true
+        },
+        {
+          "part": "FRUIT_",
+          "mode": "direct",
+          "window": [
+            48,
+            58
+          ],
+          "what": "Near edge dips 23 degrees, all pieces stay"
+        },
+        {
+          "part": "BALD_",
+          "mode": "direct",
+          "window": [
+            99,
+            115
+          ],
+          "what": "Opposite hands and visible turned foot"
+        }
+      ],
+      "card": {
+        "subject": "Three handovers. The centre falls over at 23 degrees of tilt and all three pieces remain on the board.",
+        "light": "Late summer, low WSW sunlight, lavender sky fill",
+        "time": "19.58–25.17 s",
+        "prev": "Two straight cuts",
+        "next": "The first bite"
+      }
+    },
+    {
+      "id": "S8",
+      "title": "The first bite",
+      "frames": 116,
+      "intent": "Go down to his eye line. Follow all four hands to just the small two, then follow the piece to his mouth. Finish in his lifted gaze toward the giver.",
+      "size": "medium",
+      "moves": [
+        "BALD bends and offers",
+        "BOY takes weight in dirty hands",
+        "FRUIT board settles on red door",
+        "BOY pinches cheek B and bites",
+        "BOY closes eyes then smiles up"
+      ],
+      "must_see": [
+        "BALD",
+        "BOY",
+        "FRUIT",
+        "DOORS"
+      ],
+      "subject": [
+        -6.35,
+        -2.41,
+        1.118
+      ],
+      "camera_zone": [
+        [
+          -7.21,
+          -1.74,
+          0.58
+        ],
+        [
+          -4.41,
+          0.65,
+          2.14
+        ]
+      ],
+      "lens_mm": 43.0,
+      "shutter": 0.5,
+      "events": [
+        {
+          "frame": 1,
+          "what": "Continue turning down to the boy",
+          "sound": false
+        },
+        {
+          "frame": 10,
+          "what": "He reaches right hand first",
+          "kind": "cloth",
+          "side": 0.61,
+          "strength": 0.2
+        },
+        {
+          "frame": 25,
+          "what": "Soil-coated left hand joins",
+          "sound": false
+        },
+        {
+          "frame": 31,
+          "what": "Fourth joint hold starts",
+          "kind": "grip",
+          "side": 0.11,
+          "strength": 0.33
+        },
+        {
+          "frame": 37,
+          "what": "His elbows yield to the weight",
+          "kind": "breath",
+          "side": 0.32,
+          "strength": 0.25
+        },
+        {
+          "frame": 41,
+          "what": "The older left hand opens",
+          "sound": false
+        },
+        {
+          "frame": 45,
+          "what": "Both adult hands away",
+          "kind": "cloth",
+          "side": -0.44,
+          "strength": 0.26
+        },
+        {
+          "frame": 51,
+          "what": "Centre piece slides as the boy lowers the board",
+          "kind": "slide",
+          "side": -0.2,
+          "strength": 0.24
+        },
+        {
+          "frame": 61,
+          "what": "Near edge of foot makes contact",
+          "sound": false
+        },
+        {
+          "frame": 63,
+          "what": "Board settles on the red door",
+          "kind": "timber",
+          "side": -0.32,
+          "strength": 0.67,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 71,
+          "what": "Old man steps back",
+          "kind": "step",
+          "side": -0.83,
+          "strength": 0.23
+        },
+        {
+          "frame": 73,
+          "what": "Right hand hovers over the cheek",
+          "sound": false
+        },
+        {
+          "frame": 85,
+          "what": "Speckled fingers pinch cheek B",
+          "kind": "fruit",
+          "side": -0.04,
+          "strength": 0.19
+        },
+        {
+          "frame": 88,
+          "what": "Lift leaves two pieces, distant bird",
+          "kind": "bird",
+          "side": -0.58,
+          "strength": 0.13
+        },
+        {
+          "frame": 96,
+          "what": "He bites the lifted cheek",
+          "kind": "bite",
+          "side": 0.24,
+          "strength": 0.52,
+          "shows": [
+            "impact"
+          ]
+        },
+        {
+          "frame": 97,
+          "what": "Eyes shut for four frames",
+          "sound": false
+        },
+        {
+          "frame": 101,
+          "what": "Eyes open, chewing",
+          "kind": "chew",
+          "side": 0.32,
+          "strength": 0.21
+        },
+        {
+          "frame": 105,
+          "what": "He looks up at the giver, smile broadens",
+          "kind": "breath",
+          "side": 0.33,
+          "strength": 0.17
+        },
+        {
+          "frame": 116,
+          "what": "Smile and raised piece continue through the last frame",
+          "sound": false
+        }
+      ],
+      "targets": [
+        {
+          "part": "BALD_",
+          "mode": "direct",
+          "risk": "contact",
+          "window": [
+            29,
+            41
+          ],
+          "what": "Weathered hands yielding the load to the smaller pair",
+          "moving": true
+        },
+        {
+          "part": "FRUIT_",
+          "mode": "direct",
+          "window": [
+            76,
+            88
+          ],
+          "what": "Cheek B under the pinching fingers"
+        },
+        {
+          "part": "BOY_",
+          "mode": "direct",
+          "risk": "face",
+          "window": [
+            102,
+            116
+          ],
+          "what": "Eyes lifting, cheeks, uneven teeth, soil and raised fruit",
+          "moving": true
+        }
+      ],
+      "card": {
+        "subject": "The same boy receives the board, takes cheek B with his right hand and tastes it. A and C remain on the red door on the board.",
+        "light": "Late summer, low WSW sunlight, lavender sky fill",
+        "time": "25.17–30.00 s",
+        "prev": "The catch"
+      }
+    }
+  ],
+  "asset_ledger": true,
+  "shutter": 0.5,
+  "take": {
+    "from": 48
+  }
+}

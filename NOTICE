@@ -1,0 +1,13 @@
+This repository includes portions of the nano code2video harness.
+Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+The Blender build utilities and their supporting modules are adapted from
+https://github.com/NVlabs/nanolize/tree/main/nano-code2video/harness
+under the Apache License, Version 2.0. See licenses/nano-code2video.txt.
+Changes include portable path resolution and standalone scene assembly.
+Third-party assets retain their own licenses. See docs/assets.md.
+
+The character helper in assets/human/humankit.py is licensed under
+GPL-3.0-or-later. See assets/human/COPYING. On 2026-12-27 the setup
+example and documentation were adapted for the project directory and
+an SPDX license identifier was added.

@@ -1,0 +1,49 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/red_plaster_weathered/ao.jpg",
+   "sha256": "a047afada5d100d9c759ca99371d8209ff75d75d860344172cdc6f7e261f3b52"
+  },
+  "color": {
+   "path": "pbr/red_plaster_weathered/color.jpg",
+   "sha256": "2868cf4e90ad9fde121a3696aedca294dccb916fb253fe7cfdf5c199639a7730"
+  },
+  "disp": {
+   "path": "pbr/red_plaster_weathered/disp.png",
+   "sha256": "3467810f3f60ca0200bfa3f4c52867fc3cc05e93bceabd4040efcb4b63586ad3"
+  },
+  "normal": {
+   "path": "pbr/red_plaster_weathered/normal.jpg",
+   "sha256": "d9c187c76bef912c92fe07176b058e16f9755ed45ebb3894ee388a23e3f2b234"
+  },
+  "rough": {
+   "path": "pbr/red_plaster_weathered/rough.jpg",
+   "sha256": "2f499ab94b2fddb4dc8e26e2715c3d758fbe63110c5b838d94d14c66d502b927"
+  }
+ },
+ "package": "TOWN",
+ "request": {
+  "fallback": "Layer sun-bleached render, lime patches, mineral aggregate and streaks below the projecting caps on the old houses.",
+  "kind": "pbr",
+  "tags": [
+   "weathered",
+   "plaster"
+  ]
+ },
+ "source": {
+  "extent_m": null,
+  "id": "red_plaster_weathered",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "unspecified",
+  "size_m": 2.0,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/red_plaster_weathered"
+ },
+ "status": "supplied"
+}

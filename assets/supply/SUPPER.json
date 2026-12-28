@@ -1,0 +1,12 @@
+{
+ "package": "SUPPER",
+ "reason": "no match with a unique id, allowed source page and CC0 licence",
+ "request": {
+  "fallback": "Bake colour and flour into the score and blister geometry of two procedural loaves, add a Voronoi pore and toasted crack shader.",
+  "kind": "pbr",
+  "tags": [
+   "bread"
+  ]
+ },
+ "status": "refused"
+}

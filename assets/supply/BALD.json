@@ -1,0 +1,54 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/waffle_pique_cotton/ao.jpg",
+   "sha256": "97ac0b1c0e884b20b8e003a548171c67300f7e887e25cad47174a26e628e23e4"
+  },
+  "color": {
+   "path": "pbr/waffle_pique_cotton/color.jpg",
+   "sha256": "e24b30cfac958cb664bec784e97dc1fcc826265dbaecb8030c64bddd37397866"
+  },
+  "disp": {
+   "path": "pbr/waffle_pique_cotton/disp.png",
+   "sha256": "a932745ccde4e918fb719dc8b56fbb50686066bb95cb8241a01737f2205f8135"
+  },
+  "metal": {
+   "path": "pbr/waffle_pique_cotton/metal.jpg",
+   "sha256": "f91b353fbf03e06831b93c1a4c4b0f9dc8113694fbe7fae8b082556e5560542b"
+  },
+  "normal": {
+   "path": "pbr/waffle_pique_cotton/normal.jpg",
+   "sha256": "7403ce5c9afa673e9052a9b0b469c8eb9dab93b4b27e986fd10545e4e8ba779f"
+  },
+  "rough": {
+   "path": "pbr/waffle_pique_cotton/rough.jpg",
+   "sha256": "cd18e1504d1ed408073dee6aa39614092ded7b8e13fb0e3878e308a594217069"
+  }
+ },
+ "package": "BALD",
+ "request": {
+  "fallback": "build a fine weave with two cloth thread axes in metric garment UV, clouding at seams and washed high points",
+  "kind": "pbr",
+  "tags": [
+   "cotton"
+  ]
+ },
+ "source": {
+  "author": "Rico Cilliers, colormass",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "waffle_pique_cotton",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": true,
+  "resolution": [
+   2048,
+   2019
+  ],
+  "size_from": "source",
+  "size_m": 0.281,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/waffle_pique_cotton"
+ },
+ "status": "supplied"
+}

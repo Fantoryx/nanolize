@@ -1,0 +1,49 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/terracotta_floor_tiles/ao.jpg",
+   "sha256": "fe4dfd33073d169d376e0a3922099cda4840dbfcc47e3faf22fcf50af141ee90"
+  },
+  "color": {
+   "path": "pbr/terracotta_floor_tiles/color.jpg",
+   "sha256": "dd1adc1d35618db8fd58f2d22b51242bc570dc83c23518a1100d3570dfe05559"
+  },
+  "disp": {
+   "path": "pbr/terracotta_floor_tiles/disp.png",
+   "sha256": "205d74453a7a30fbe86ae5c229eda58f1d076d8297d5396963cc4c2512706e2b"
+  },
+  "normal": {
+   "path": "pbr/terracotta_floor_tiles/normal.jpg",
+   "sha256": "7378375dd7d7ec01a33bce4fc679f8a10fad4085746c7ad698724e8ca1113807"
+  },
+  "rough": {
+   "path": "pbr/terracotta_floor_tiles/rough.jpg",
+   "sha256": "3cf4cc8570a87aec65731d81d07c42c81b18635028ddc42be8de336ec0dda2dd"
+  }
+ },
+ "package": "ROOF",
+ "request": {
+  "fallback": "Procedural unglazed clay with individual kiln tones, sandy pores and pale rubbed edges on modeled tiles",
+  "kind": "pbr",
+  "tags": [
+   "terracotta",
+   "tiles"
+  ]
+ },
+ "source": {
+  "extent_m": null,
+  "id": "terracotta_floor_tiles",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "unspecified",
+  "size_m": 2.08,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/terracotta_floor_tiles"
+ },
+ "status": "supplied"
+}
