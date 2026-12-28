@@ -1,0 +1,52 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/rough_plaster_broken/ao.jpg",
+   "sha256": "bb3e0eca7271eeec96bad26af3a1a152ab92ddef7a5a9893e0f5cddf8b6eb488"
+  },
+  "color": {
+   "path": "pbr/rough_plaster_broken/color.jpg",
+   "sha256": "aff4e2eb8cb2c8eae4ae62c9952e6b509946848f07b5e4e8e2e8aa52359c8eb5"
+  },
+  "disp": {
+   "path": "pbr/rough_plaster_broken/disp.png",
+   "sha256": "6e9e8be70bcea30cd3a0c8fe2a3f8f1ef295185f6b03b62ca32f0d4f7d9c53f4"
+  },
+  "normal": {
+   "path": "pbr/rough_plaster_broken/normal.jpg",
+   "sha256": "992f669fe6291a20ae9f86404cfa9d5cafbe964ec5d7775a9bcd6629a5070408"
+  },
+  "rough": {
+   "path": "pbr/rough_plaster_broken/rough.jpg",
+   "sha256": "47829125401c8292fab03e4fd93362cbe59d57a090df85ce625d6524733ec6e7"
+  }
+ },
+ "package": "VILLAGE",
+ "request": {
+  "fallback": "Use warm clay with irregular hand-trowelled relief, mottled lime flecks and a darker silt line.",
+  "kind": "pbr",
+  "tags": [
+   "plaster",
+   "brown",
+   "peeling"
+  ]
+ },
+ "source": {
+  "author": "Rob Tuytel",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "rough_plaster_broken",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": true,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "source",
+  "size_m": 1.5,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/rough_plaster_broken"
+ },
+ "status": "supplied"
+}

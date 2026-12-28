@@ -1,0 +1,1579 @@
+[
+  {
+    "id": "DESERT",
+    "title": "Limestone shelf, caravan sand and distant desert",
+    "box": [
+      [
+        -12000,
+        -6200,
+        -30
+      ],
+      [
+        254,
+        6200,
+        135
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "desert shelf and descending dune apron",
+        "count": 1
+      },
+      {
+        "thing": "crescent slip faces",
+        "count": 2
+      },
+      {
+        "thing": "caravan crest",
+        "count": 1
+      },
+      {
+        "thing": "pale braided track routes",
+        "count": 3
+      },
+      {
+        "thing": "patches of desert pavement 20–100 m across",
+        "count": 18
+      },
+      {
+        "thing": "distant low ridge chains",
+        "count": 4
+      },
+      {
+        "thing": "broken limestone boulders 0.3–1 m around southeast foot",
+        "count": 80
+      },
+      {
+        "thing": "fields of fine wind ripples",
+        "count": 9
+      },
+      {
+        "thing": "scatter pockets of flint and chips",
+        "count": 15
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "track ends lost in blown sand",
+        "count": 6
+      },
+      {
+        "thing": "wheel-free overlapping hoof trails",
+        "count": 3
+      },
+      {
+        "thing": "eroded drainage fans",
+        "count": 5
+      },
+      {
+        "thing": "dark gravel breaks on pale ground",
+        "count": 8
+      },
+      {
+        "thing": "outlying horns breaking away from crests",
+        "count": 4
+      },
+      {
+        "thing": "partly buried boulders",
+        "count": 23
+      },
+      {
+        "thing": "wind-scoured patches at rock feet",
+        "count": 6
+      },
+      {
+        "thing": "interrupted ripple trains",
+        "count": 12
+      },
+      {
+        "thing": "pale chalk washes down the shoulder",
+        "count": 3
+      }
+    ],
+    "moving": [],
+    "seen": {
+      "S1": "far"
+    }
+  },
+  {
+    "id": "BLUFF",
+    "title": "The long quarry step and the weathered head",
+    "box": [
+      [
+        -267,
+        -540,
+        -29
+      ],
+      [
+        124,
+        -408,
+        16
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "head-shaped cap and fretted neck",
+        "count": 1
+      },
+      {
+        "thing": "river cliff",
+        "count": 1
+      },
+      {
+        "thing": "long western quarry scarp",
+        "count": 1
+      },
+      {
+        "thing": "rock-cut dark chambers",
+        "count": 12
+      },
+      {
+        "thing": "low rectangular stone structures",
+        "count": 4
+      },
+      {
+        "thing": "visible contrasting geological beds",
+        "count": 7
+      },
+      {
+        "thing": "shelf collapses",
+        "count": 9
+      },
+      {
+        "thing": "fallen limestone chunks",
+        "count": 65
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "battered cap corners",
+        "count": 2
+      },
+      {
+        "thing": "softer dark seam eroded under chin",
+        "count": 1
+      },
+      {
+        "thing": "offset joint faults",
+        "count": 5
+      },
+      {
+        "thing": "split bedding ends",
+        "count": 7
+      },
+      {
+        "thing": "half-blocked entrances",
+        "count": 3
+      },
+      {
+        "thing": "washed-out paths in talus",
+        "count": 4
+      },
+      {
+        "thing": "missing coping runs",
+        "count": 5
+      },
+      {
+        "thing": "undercut shelves",
+        "count": 3
+      },
+      {
+        "thing": "ochre runnels",
+        "count": 9
+      }
+    ],
+    "moving": [],
+    "seen": {
+      "S1": "far"
+    }
+  },
+  {
+    "id": "RIDGE",
+    "title": "The first 198 courses of Khufu",
+    "box": [
+      [
+        -116,
+        -116,
+        -0.75
+      ],
+      [
+        116,
+        116,
+        135
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "stepped courses on four sides",
+        "count": 198
+      },
+      {
+        "thing": "interlocking corner bonds",
+        "count": 4
+      },
+      {
+        "thing": "dark inner rubble core",
+        "count": 1
+      },
+      {
+        "thing": "chipped block variants",
+        "count": 36
+      },
+      {
+        "thing": "pockets of loose step rubble",
+        "count": 80
+      },
+      {
+        "thing": "mineral runnels spanning courses",
+        "count": 30
+      },
+      {
+        "thing": "deeply exposed rubble cavities",
+        "count": 14
+      },
+      {
+        "thing": "vacant feather-strewn ledge high on south face",
+        "count": 1
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "deeply split corner stones",
+        "count": 24
+      },
+      {
+        "thing": "displaced outer stones near flight",
+        "count": 60
+      },
+      {
+        "thing": "missing face blocks near flight",
+        "count": 48
+      },
+      {
+        "thing": "undercut drip grooves",
+        "count": 17
+      },
+      {
+        "thing": "iron-rich stain patches",
+        "count": 9
+      },
+      {
+        "thing": "spalled lips",
+        "count": 72
+      },
+      {
+        "thing": "collapsed joint fills",
+        "count": 19
+      },
+      {
+        "thing": "rough repair wedges",
+        "count": 22
+      },
+      {
+        "thing": "patches of bleaching on exposed ledges",
+        "count": 9
+      }
+    ],
+    "moving": [],
+    "seen": {
+      "S1": "near"
+    }
+  },
+  {
+    "id": "SUMMIT",
+    "title": "Three broken crowns and a moving shadow",
+    "box": [
+      [
+        -8.25,
+        -8.25,
+        134.85
+      ],
+      [
+        8.25,
+        8.25,
+        139.15
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "partial courses",
+        "count": 3
+      },
+      {
+        "thing": "top block sections",
+        "count": 60
+      },
+      {
+        "thing": "underlying beds of long blocks with infill",
+        "count": 2
+      },
+      {
+        "thing": "sand-filled joint hollows",
+        "count": 12
+      },
+      {
+        "thing": "head-sized stones",
+        "count": 34
+      },
+      {
+        "thing": "fist-sized rubble pieces",
+        "count": 130
+      },
+      {
+        "thing": "gravel chips",
+        "count": 450
+      },
+      {
+        "thing": "thin flakes with real thickness",
+        "count": 32
+      },
+      {
+        "thing": "faintly incised surfaces",
+        "count": 2
+      },
+      {
+        "thing": "exposed fossil discs",
+        "count": 45
+      },
+      {
+        "thing": "old mortar patches",
+        "count": 6
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "missing top sections",
+        "count": 7
+      },
+      {
+        "thing": "great bedding splits",
+        "count": 10
+      },
+      {
+        "thing": "partly detached scales",
+        "count": 26
+      },
+      {
+        "thing": "sagging infill beds",
+        "count": 7
+      },
+      {
+        "thing": "heavily worn corners",
+        "count": 11
+      },
+      {
+        "thing": "scratched-up planes",
+        "count": 2
+      },
+      {
+        "thing": "ochre seams following fissures",
+        "count": 9
+      },
+      {
+        "thing": "pale new breaks",
+        "count": 8
+      },
+      {
+        "thing": "packed dirt wedges",
+        "count": 6
+      },
+      {
+        "thing": "darker damp-looking mineral streaks",
+        "count": 4
+      }
+    ],
+    "moving": [],
+    "seen": {
+      "S1": "near"
+    }
+  },
+  {
+    "id": "FAR",
+    "title": "The capped peak and the small third pyramid",
+    "box": [
+      [
+        -599,
+        -782,
+        -1
+      ],
+      [
+        -231,
+        -191,
+        148
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "large 215 m stepped pyramid",
+        "count": 1
+      },
+      {
+        "thing": "upper casing zone 38 m high",
+        "count": 1
+      },
+      {
+        "thing": "belt of coarse exposed core",
+        "count": 1
+      },
+      {
+        "thing": "short remnant of basal granite",
+        "count": 1
+      },
+      {
+        "thing": "uncased 105 m pyramid",
+        "count": 1
+      },
+      {
+        "thing": "broken sloping arrises on small pyramid",
+        "count": 4
+      },
+      {
+        "thing": "deep vertical erosion gullies",
+        "count": 6
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "tooth-like casing losses",
+        "count": 9
+      },
+      {
+        "thing": "fallen bands below overhang",
+        "count": 3
+      },
+      {
+        "thing": "blunted summit",
+        "count": 1
+      },
+      {
+        "thing": "uneven arris truncations",
+        "count": 7
+      },
+      {
+        "thing": "weathered north-face streak clusters",
+        "count": 4
+      },
+      {
+        "thing": "recessed course ends",
+        "count": 10
+      },
+      {
+        "thing": "sand-choked basal faults",
+        "count": 8
+      },
+      {
+        "thing": "abraded limestone panels on sunward side",
+        "count": 5
+      },
+      {
+        "thing": "dark cuts on small west shoulder",
+        "count": 3
+      }
+    ],
+    "moving": [],
+    "seen": {
+      "S1": "far"
+    }
+  },
+  {
+    "id": "RUINS",
+    "title": "Cemetery, stepped stump and roofless enclosures",
+    "box": [
+      [
+        -212,
+        -352,
+        -20
+      ],
+      [
+        183,
+        -108,
+        8
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "rectangular battered mastabas",
+        "count": 5
+      },
+      {
+        "thing": "shrine court",
+        "count": 1
+      },
+      {
+        "thing": "broken shrine partitions",
+        "count": 14
+      },
+      {
+        "thing": "four-tier stump",
+        "count": 1
+      },
+      {
+        "thing": "collapsed central pit",
+        "count": 1
+      },
+      {
+        "thing": "east scree fan",
+        "count": 1
+      },
+      {
+        "thing": "walled enclosures",
+        "count": 3
+      },
+      {
+        "thing": "short cross walls in enclosures",
+        "count": 7
+      },
+      {
+        "thing": "heaps of fallen dry stone",
+        "count": 18
+      },
+      {
+        "thing": "lintel or threshold remnants",
+        "count": 10
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "fallen mastaba corners",
+        "count": 6
+      },
+      {
+        "thing": "wall breaches",
+        "count": 11
+      },
+      {
+        "thing": "half-buried thresholds",
+        "count": 8
+      },
+      {
+        "thing": "sinking roof patches",
+        "count": 5
+      },
+      {
+        "thing": "stripped veneer zones",
+        "count": 3
+      },
+      {
+        "thing": "mortar seams washed right out",
+        "count": 8
+      },
+      {
+        "thing": "leaning wall ends",
+        "count": 12
+      },
+      {
+        "thing": "dark exposed core patches",
+        "count": 5
+      },
+      {
+        "thing": "isolated blocks outside the collapse",
+        "count": 23
+      }
+    ],
+    "moving": [],
+    "seen": {
+      "S1": "far"
+    }
+  },
+  {
+    "id": "BANKS",
+    "title": "Floodplain, islands, the roost and Reed Point",
+    "box": [
+      [
+        -34,
+        -6200,
+        -31
+      ],
+      [
+        5300,
+        6200,
+        -19
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "irregular west bank",
+        "count": 1
+      },
+      {
+        "thing": "islands",
+        "count": 3
+      },
+      {
+        "thing": "wet landing",
+        "count": 1
+      },
+      {
+        "thing": "dirt path along the cove",
+        "count": 1
+      },
+      {
+        "thing": "grove understory",
+        "count": 1
+      },
+      {
+        "thing": "reed point with ridged crops",
+        "count": 1
+      },
+      {
+        "thing": "bare island yard",
+        "count": 1
+      },
+      {
+        "thing": "low roost thicket",
+        "count": 1
+      },
+      {
+        "thing": "far alluvial plots",
+        "count": 96
+      },
+      {
+        "thing": "silt bars among the flooded fields",
+        "count": 192
+      },
+      {
+        "thing": "nearby planted terraces",
+        "count": 16
+      },
+      {
+        "thing": "riparian reed stands",
+        "count": 34
+      },
+      {
+        "thing": "shrub clusters",
+        "count": 18
+      },
+      {
+        "thing": "sedge fringes touching water",
+        "count": 7
+      },
+      {
+        "thing": "eroded mud toes",
+        "count": 5
+      },
+      {
+        "thing": "short launch tussocks at the waterline",
+        "count": 10
+      },
+      {
+        "thing": "branch perches within the roost",
+        "count": 122
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "drowned plot corners",
+        "count": 7
+      },
+      {
+        "thing": "sparse gaps in reeds",
+        "count": 9
+      },
+      {
+        "thing": "dried former waterlines",
+        "count": 5
+      },
+      {
+        "thing": "torn-out crop rows",
+        "count": 12
+      },
+      {
+        "thing": "paths interrupted by mud",
+        "count": 4
+      },
+      {
+        "thing": "piles of dead stalks",
+        "count": 11
+      },
+      {
+        "thing": "roots exposed in wet earth",
+        "count": 8
+      },
+      {
+        "thing": "bent clumps with snapped tips",
+        "count": 6
+      },
+      {
+        "thing": "stray shrubs escaping furrows",
+        "count": 8
+      },
+      {
+        "thing": "undercut scallops",
+        "count": 9
+      }
+    ],
+    "moving": [
+      "Reed fans lean south and recover in patches f404–696",
+      "Crop blades and roost shrub tips tremble lightly, especially f490–560"
+    ],
+    "seen": {
+      "S1": "far"
+    }
+  },
+  {
+    "id": "VILLAGE",
+    "title": "The three mud-brick settlements and one pale minaret",
+    "box": [
+      [
+        123,
+        -560,
+        -29
+      ],
+      [
+        442,
+        -173,
+        -2
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "village A houses",
+        "count": 11
+      },
+      {
+        "thing": "village B houses",
+        "count": 12
+      },
+      {
+        "thing": "village C houses",
+        "count": 8
+      },
+      {
+        "thing": "whitewashed dome",
+        "count": 1
+      },
+      {
+        "thing": "minaret with balcony and pointed cap",
+        "count": 1
+      },
+      {
+        "thing": "short yard walls",
+        "count": 16
+      },
+      {
+        "thing": "woven shade frames",
+        "count": 3
+      },
+      {
+        "thing": "clay jars",
+        "count": 12
+      },
+      {
+        "thing": "palm ladders",
+        "count": 5
+      },
+      {
+        "thing": "clusters of projecting roof beams",
+        "count": 14
+      },
+      {
+        "thing": "shallow roof stairs",
+        "count": 3
+      },
+      {
+        "thing": "distant robe silhouettes on A roof",
+        "count": 2
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "parapet breaches",
+        "count": 8
+      },
+      {
+        "thing": "exposed brick patches",
+        "count": 4
+      },
+      {
+        "thing": "faded whitewash runs",
+        "count": 10
+      },
+      {
+        "thing": "bent roof poles",
+        "count": 5
+      },
+      {
+        "thing": "blocked windows",
+        "count": 7
+      },
+      {
+        "thing": "patchwork roofs",
+        "count": 6
+      },
+      {
+        "thing": "spalled door reveals",
+        "count": 3
+      },
+      {
+        "thing": "leaning mud buttresses",
+        "count": 6
+      },
+      {
+        "thing": "loose shade corners",
+        "count": 3
+      },
+      {
+        "thing": "water-stained plinths",
+        "count": 5
+      }
+    ],
+    "moving": [
+      "Two terrace dwellers turn after the birds f643–668"
+    ],
+    "seen": {
+      "S1": "far"
+    }
+  },
+  {
+    "id": "PALMS",
+    "title": "Date groves, open sky and swaying crowns",
+    "box": [
+      [
+        -30,
+        -6200,
+        -29
+      ],
+      [
+        5300,
+        6200,
+        -3
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "grove spit palms",
+        "count": 27
+      },
+      {
+        "thing": "palms at root of Reed Point",
+        "count": 11
+      },
+      {
+        "thing": "bluff-foot palms",
+        "count": 9
+      },
+      {
+        "thing": "cove palms",
+        "count": 12
+      },
+      {
+        "thing": "reed islet palms",
+        "count": 3
+      },
+      {
+        "thing": "Egret Island palms",
+        "count": 52
+      },
+      {
+        "thing": "Village Island palms",
+        "count": 28
+      },
+      {
+        "thing": "channel bank palms",
+        "count": 58
+      },
+      {
+        "thing": "far flooded field palms",
+        "count": 100
+      },
+      {
+        "thing": "varied crown and trunk forms",
+        "count": 8
+      },
+      {
+        "thing": "hanging date clusters",
+        "count": 23
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "leaning trunks",
+        "count": 17
+      },
+      {
+        "thing": "thin storm-broken crowns",
+        "count": 13
+      },
+      {
+        "thing": "skirts of dead leaves",
+        "count": 26
+      },
+      {
+        "thing": "cut-frond stubs on nearest trunks",
+        "count": 11
+      },
+      {
+        "thing": "split leaders or double stems",
+        "count": 7
+      },
+      {
+        "thing": "windward gaps in crowns",
+        "count": 12
+      },
+      {
+        "thing": "tangles of snapped frond tips",
+        "count": 14
+      },
+      {
+        "thing": "ragged fibres below crowns",
+        "count": 9
+      },
+      {
+        "thing": "bunches of partly stripped fruit",
+        "count": 6
+      }
+    ],
+    "moving": [
+      "Date frond tips bend south and recover f416–696",
+      "Heavy fruit clusters lag the crowns"
+    ],
+    "seen": {
+      "S1": "far"
+    }
+  },
+  {
+    "id": "RIVER",
+    "title": "The continuous Nile mirror, shallows and contact waves",
+    "box": [
+      [
+        -100,
+        -6200,
+        -34
+      ],
+      [
+        11900,
+        6200,
+        -27.6
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "connected river surface",
+        "count": 1
+      },
+      {
+        "thing": "silty submerged bed",
+        "count": 1
+      },
+      {
+        "thing": "pale sandbars",
+        "count": 7
+      },
+      {
+        "thing": "streaks of submerged weed",
+        "count": 8
+      },
+      {
+        "thing": "shallow shelf under herd",
+        "count": 1
+      },
+      {
+        "thing": "bow curl",
+        "count": 1
+      },
+      {
+        "thing": "wake arms",
+        "count": 2
+      },
+      {
+        "thing": "smooth stern trail",
+        "count": 1
+      },
+      {
+        "thing": "steering eddy",
+        "count": 1
+      },
+      {
+        "thing": "sets of wading rings",
+        "count": 5
+      },
+      {
+        "thing": "short sets of egret rings",
+        "count": 6
+      },
+      {
+        "thing": "skiff ripple train",
+        "count": 3
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "patches of broken catspaw ripple",
+        "count": 12
+      },
+      {
+        "thing": "irregular lobes of bank shelter",
+        "count": 5
+      },
+      {
+        "thing": "fluted shoal tongues",
+        "count": 7
+      },
+      {
+        "thing": "silt plumes near the bank",
+        "count": 6
+      },
+      {
+        "thing": "scoured hollows",
+        "count": 3
+      },
+      {
+        "thing": "drowned plant tangles",
+        "count": 7
+      },
+      {
+        "thing": "gaps in the stern slick",
+        "count": 4
+      },
+      {
+        "thing": "overlapping bowlets around buffalo",
+        "count": 5
+      },
+      {
+        "thing": "broken crestlets at the wake edges",
+        "count": 9
+      }
+    ],
+    "moving": [
+      "North breeze and slow current change glitter from f193 through the pass",
+      "Bow wave and wake follow the boat throughout",
+      "Six egret toe rings expand f537–590",
+      "Skiff ripples and buffalo rings broaden continuously, most visible f636–696"
+    ],
+    "seen": {
+      "S1": "near"
+    }
+  },
+  {
+    "id": "SAIL",
+    "title": "Lateen under load with four crew",
+    "box": [
+      [
+        250,
+        -320,
+        -29
+      ],
+      [
+        291,
+        -237,
+        -16
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "11 m tarred hull",
+        "count": 1
+      },
+      {
+        "thing": "pale rubbing strake",
+        "count": 1
+      },
+      {
+        "thing": "mast and foot",
+        "count": 1
+      },
+      {
+        "thing": "lashed yard spars",
+        "count": 2
+      },
+      {
+        "thing": "full lateen",
+        "count": 1
+      },
+      {
+        "thing": "vertical cloth panels",
+        "count": 9
+      },
+      {
+        "thing": "double-stitched panel seams",
+        "count": 8
+      },
+      {
+        "thing": "bolt rope",
+        "count": 1
+      },
+      {
+        "thing": "halyard",
+        "count": 1
+      },
+      {
+        "thing": "tack line",
+        "count": 1
+      },
+      {
+        "thing": "sheet",
+        "count": 1
+      },
+      {
+        "thing": "shrouds",
+        "count": 2
+      },
+      {
+        "thing": "blocks and cleats",
+        "count": 5
+      },
+      {
+        "thing": "spare rope coils",
+        "count": 3
+      },
+      {
+        "thing": "thwarts",
+        "count": 6
+      },
+      {
+        "thing": "long steering oar and pivot",
+        "count": 1
+      },
+      {
+        "thing": "helmsman",
+        "count": 1
+      },
+      {
+        "thing": "line tender",
+        "count": 1
+      },
+      {
+        "thing": "seated crew",
+        "count": 2
+      },
+      {
+        "thing": "cream cargo sacks",
+        "count": 6
+      },
+      {
+        "thing": "earthenware jars",
+        "count": 4
+      },
+      {
+        "thing": "lash-down straps",
+        "count": 3
+      },
+      {
+        "thing": "small wooden pegs or fasteners",
+        "count": 18
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "rectangular stitched darker patches",
+        "count": 6
+      },
+      {
+        "thing": "tar repairs over plank seams",
+        "count": 4
+      },
+      {
+        "thing": "worn spots on pale strake",
+        "count": 3
+      },
+      {
+        "thing": "frayed rope ends",
+        "count": 2
+      },
+      {
+        "thing": "shiny worn grip at steering oar",
+        "count": 1
+      },
+      {
+        "thing": "uneven algae line",
+        "count": 1
+      },
+      {
+        "thing": "compressed sacks",
+        "count": 4
+      },
+      {
+        "thing": "faded headcloths",
+        "count": 2
+      },
+      {
+        "thing": "scraped plank ends",
+        "count": 3
+      },
+      {
+        "thing": "chipped jar rims",
+        "count": 2
+      }
+    ],
+    "moving": [
+      "Sail travels upstream at 2 m/s throughout, visible f193–521 in glimpses",
+      "Sail belly breathes, leech trembles, yard sways and sheet tightens f404–521",
+      "Oarsman leans into the blade f498, line tender and seated crew balance with the hull"
+    ],
+    "seen": {
+      "S1": "mid"
+    }
+  },
+  {
+    "id": "LIFE",
+    "title": "Walkers, camels, working skiffs and buffalo",
+    "box": [
+      [
+        139,
+        -458,
+        -31
+      ],
+      [
+        486,
+        -145,
+        2
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "walkers",
+        "count": 2
+      },
+      {
+        "thing": "pale head wraps",
+        "count": 2
+      },
+      {
+        "thing": "walking dromedary",
+        "count": 1
+      },
+      {
+        "thing": "red saddle blanket",
+        "count": 1
+      },
+      {
+        "thing": "halter and 3 m rope",
+        "count": 1
+      },
+      {
+        "thing": "kneeling camel",
+        "count": 1
+      },
+      {
+        "thing": "tied panniers",
+        "count": 2
+      },
+      {
+        "thing": "narrow wooden skiffs",
+        "count": 3
+      },
+      {
+        "thing": "standing boatman",
+        "count": 1
+      },
+      {
+        "thing": "pole",
+        "count": 1
+      },
+      {
+        "thing": "buffalo",
+        "count": 5
+      },
+      {
+        "thing": "broad curved horns",
+        "count": 10
+      },
+      {
+        "thing": "seated herder in white",
+        "count": 1
+      },
+      {
+        "thing": "herding stick",
+        "count": 1
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "rubbed saddle hem",
+        "count": 1
+      },
+      {
+        "thing": "mismatched pannier loads",
+        "count": 2
+      },
+      {
+        "thing": "patched robe hems",
+        "count": 3
+      },
+      {
+        "thing": "twists in trailing headcloths",
+        "count": 2
+      },
+      {
+        "thing": "worn gunwales",
+        "count": 3
+      },
+      {
+        "thing": "irregular wet shoulder lines",
+        "count": 5
+      },
+      {
+        "thing": "chipped horn tips",
+        "count": 2
+      },
+      {
+        "thing": "clods of mud on flanks",
+        "count": 4
+      },
+      {
+        "thing": "tangled tail brushes",
+        "count": 3
+      },
+      {
+        "thing": "cracked walking pole grip",
+        "count": 1
+      }
+    ],
+    "moving": [
+      "Two people walk northwest with a nodding camel at 1.12 m/s f1–696",
+      "Couched camel chews f231–325",
+      "Skiff man poles every 3 s",
+      "Buffalo wade, dip heads and flick ears and tails while the rider balances, f609–696 especially"
+    ],
+    "seen": {
+      "S1": "far"
+    }
+  },
+  {
+    "id": "EGRET",
+    "title": "The white roost and the wave through the lens",
+    "box": [
+      [
+        210,
+        -410,
+        -28.3
+      ],
+      [
+        295,
+        -294,
+        11
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "western cattle egrets",
+        "count": 132
+      },
+      {
+        "thing": "close crossing birds within the flock",
+        "count": 9
+      },
+      {
+        "thing": "close late bird within the flock",
+        "count": 1
+      },
+      {
+        "thing": "launches with toe contact",
+        "count": 6
+      },
+      {
+        "thing": "articulated wing types for near and group detail",
+        "count": 2
+      },
+      {
+        "thing": "folded roost posture per rig",
+        "count": 1
+      },
+      {
+        "thing": "yellow bill and iris treatment",
+        "count": 1
+      },
+      {
+        "thing": "set of trailing legs with splayed toes per rig",
+        "count": 1
+      },
+      {
+        "thing": "brief sprays of small droplets",
+        "count": 6
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "dusty cream napes",
+        "count": 11
+      },
+      {
+        "thing": "nicked near primary edges",
+        "count": 7
+      },
+      {
+        "thing": "irregular breast tufts",
+        "count": 14
+      },
+      {
+        "thing": "staggered crouches",
+        "count": 16
+      },
+      {
+        "thing": "trailing muddy feet",
+        "count": 9
+      },
+      {
+        "thing": "briefly separated pinion tips",
+        "count": 5
+      },
+      {
+        "thing": "hesitation launches behind neighbours",
+        "count": 6
+      },
+      {
+        "thing": "ducking heads on approach",
+        "count": 9
+      },
+      {
+        "thing": "low skimming departures",
+        "count": 5
+      }
+    ],
+    "moving": [
+      "Resting birds shift heads before f531",
+      "Take-offs travel down the shore f531–567 with six water taps",
+      "Staggered strokes and near crossings f565–608",
+      "One late overhead pass f613–630 then scattered low flight"
+    ],
+    "seen": {
+      "S1": "near"
+    }
+  },
+  {
+    "id": "FALCON",
+    "title": "Two lanners, one rig, the eye beside the lens",
+    "box": [
+      [
+        -4,
+        -397,
+        -27.5
+      ],
+      [
+        271,
+        15,
+        158
+      ]
+    ],
+    "inventory": [
+      {
+        "thing": "full articulated adult lanners",
+        "count": 2
+      },
+      {
+        "thing": "common rig design",
+        "count": 1
+      },
+      {
+        "thing": "individual primaries across both birds",
+        "count": 40
+      },
+      {
+        "thing": "secondaries",
+        "count": 48
+      },
+      {
+        "thing": "short tertials",
+        "count": 8
+      },
+      {
+        "thing": "layered alulae",
+        "count": 4
+      },
+      {
+        "thing": "fanning rectrices",
+        "count": 24
+      },
+      {
+        "thing": "greater secondary covert rows",
+        "count": 4
+      },
+      {
+        "thing": "primary covert fans",
+        "count": 4
+      },
+      {
+        "thing": "lesser and median covert mantles",
+        "count": 4
+      },
+      {
+        "thing": "barred underwing covert fields",
+        "count": 4
+      },
+      {
+        "thing": "spotted breast and flank feather tracts",
+        "count": 2
+      },
+      {
+        "thing": "rust crown and nape tracts",
+        "count": 2
+      },
+      {
+        "thing": "glossy eyes with orbital rings",
+        "count": 4
+      },
+      {
+        "thing": "nictitating membranes",
+        "count": 4
+      },
+      {
+        "thing": "hooked bills with cere and nares",
+        "count": 2
+      },
+      {
+        "thing": "tucked feet with curved talons",
+        "count": 4
+      },
+      {
+        "thing": "pairs of cheek stripes",
+        "count": 2
+      },
+      {
+        "thing": "sets of tiny facial bristles",
+        "count": 2
+      }
+    ],
+    "disorder": [
+      {
+        "thing": "fine vane nicks on prototype",
+        "count": 7
+      },
+      {
+        "thing": "abraded outer primary ends",
+        "count": 3
+      },
+      {
+        "thing": "asymmetric covert edges",
+        "count": 4
+      },
+      {
+        "thing": "broken pale tail bars",
+        "count": 2
+      },
+      {
+        "thing": "raised nape tips",
+        "count": 6
+      },
+      {
+        "thing": "irregular dark flank drops",
+        "count": 8
+      },
+      {
+        "thing": "cream cheek whorls",
+        "count": 2
+      },
+      {
+        "thing": "flexing loose barbs at wrist",
+        "count": 4
+      },
+      {
+        "thing": "worn talon edge",
+        "count": 1
+      },
+      {
+        "thing": "wind-lifted scapulars",
+        "count": 3
+      }
+    ],
+    "moving": [
+      "Leader glides, beats f24, banks across stone and loops to cast a moving summit shadow f113–140",
+      "Rolled stoop f181, shallow beat f212, skim f241, pull-up f256–277",
+      "Formation and head turn f359, blink f367, four beats at 4.5 Hz f374–393",
+      "Powered return toward P2 f637–696",
+      "Companion holds close and threads moving primaries through three corners"
+    ],
+    "seen": {
+      "S1": "near"
+    }
+  }
+]

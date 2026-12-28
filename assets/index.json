@@ -1,0 +1,645 @@
+{
+  "items": [
+    {
+      "id": "palm_tree_bark",
+      "kind": "pbr",
+      "group": "bark",
+      "tags": [
+        "bark",
+        "damaged",
+        "forest",
+        "natural",
+        "nature",
+        "outdoor",
+        "palm",
+        "seaside",
+        "tree",
+        "tropical",
+        "wood"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/palm_tree_bark",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        4096
+      ],
+      "files": {
+        "color": "pbr/palm_tree_bark/color.jpg",
+        "rough": "pbr/palm_tree_bark/rough.jpg",
+        "normal": "pbr/palm_tree_bark/normal.jpg",
+        "disp": "pbr/palm_tree_bark/disp.png",
+        "ao": "pbr/palm_tree_bark/ao.jpg"
+      },
+      "size_m": 1.3,
+      "size_from": "source",
+      "author": "Dimitrios Savva, Rico Cilliers",
+      "fetched": "2026-12-21",
+      "source_id": "palm_tree_bark",
+      "res": "2k"
+    },
+    {
+      "id": "gravelly_sand",
+      "kind": "pbr",
+      "group": "gravel",
+      "tags": [
+        "coarse",
+        "collection: namaqualand",
+        "debris",
+        "dirt",
+        "dusty",
+        "gravel",
+        "ground",
+        "natural",
+        "outdoor",
+        "sand",
+        "stony",
+        "terrain"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/gravelly_sand",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/gravelly_sand/color.jpg",
+        "rough": "pbr/gravelly_sand/rough.jpg",
+        "normal": "pbr/gravelly_sand/normal.jpg",
+        "disp": "pbr/gravelly_sand/disp.png",
+        "ao": "pbr/gravelly_sand/ao.jpg"
+      },
+      "size_m": 2.48,
+      "size_from": "source",
+      "author": "Dario Barresi",
+      "fetched": "2026-12-21",
+      "source_id": "gravelly_sand",
+      "res": "2k"
+    },
+    {
+      "id": "sandy_gravel_02",
+      "kind": "pbr",
+      "group": "gravel",
+      "tags": [
+        "collection: namaqualand",
+        "debris",
+        "desert",
+        "dusty",
+        "gravel",
+        "gravelly",
+        "ground",
+        "natural",
+        "outdoor",
+        "pebbles",
+        "sand",
+        "stony",
+        "terrain"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/sandy_gravel_02",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/sandy_gravel_02/color.jpg",
+        "rough": "pbr/sandy_gravel_02/rough.jpg",
+        "normal": "pbr/sandy_gravel_02/normal.jpg",
+        "disp": "pbr/sandy_gravel_02/disp.png",
+        "ao": "pbr/sandy_gravel_02/ao.jpg"
+      },
+      "size_m": 2.53,
+      "size_from": "source",
+      "author": "Dario Barresi",
+      "fetched": "2026-12-21",
+      "source_id": "sandy_gravel_02",
+      "res": "2k"
+    },
+    {
+      "id": "coast_sand_01",
+      "kind": "pbr",
+      "group": "ground",
+      "tags": [
+        "aerial",
+        "beach",
+        "brown",
+        "collection: smugglers_cove",
+        "collection: verdant_trail",
+        "costal",
+        "damp",
+        "dirt",
+        "gravel",
+        "ground",
+        "natural",
+        "ocean",
+        "outdoor",
+        "rough",
+        "sand",
+        "seaside",
+        "stones",
+        "terrain"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/coast_sand_01",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/coast_sand_01/color.jpg",
+        "rough": "pbr/coast_sand_01/rough.jpg",
+        "normal": "pbr/coast_sand_01/normal.jpg",
+        "disp": "pbr/coast_sand_01/disp.png",
+        "ao": "pbr/coast_sand_01/ao.jpg"
+      },
+      "size_m": 15.0
+    },
+    {
+      "id": "rocky_terrain_02",
+      "kind": "pbr",
+      "group": "ground",
+      "tags": [
+        "aerial",
+        "boulders",
+        "drone",
+        "grass",
+        "ground",
+        "landform",
+        "landscape",
+        "mountain",
+        "natural",
+        "natural landscape",
+        "nature",
+        "outdoor",
+        "rocky",
+        "scenic",
+        "terrain",
+        "uneven terrain",
+        "wilderness"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rocky_terrain_02",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/rocky_terrain_02/color.jpg",
+        "rough": "pbr/rocky_terrain_02/rough.jpg",
+        "normal": "pbr/rocky_terrain_02/normal.jpg",
+        "disp": "pbr/rocky_terrain_02/disp.png",
+        "ao": "pbr/rocky_terrain_02/ao.jpg"
+      },
+      "size_m": 90.0,
+      "size_from": "source",
+      "author": "Amal Kumar",
+      "fetched": "2026-12-21",
+      "source_id": "rocky_terrain_02",
+      "res": "2k"
+    },
+    {
+      "id": "rocky_trail",
+      "kind": "pbr",
+      "group": "ground",
+      "tags": [
+        "broken",
+        "chipped",
+        "cliff",
+        "collection: pine_forest",
+        "gravel",
+        "ground",
+        "natural",
+        "nature",
+        "outdoor",
+        "path",
+        "rock",
+        "rocks",
+        "rough",
+        "stones",
+        "terrain",
+        "uneven"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rocky_trail",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/rocky_trail/color.jpg",
+        "rough": "pbr/rocky_trail/rough.jpg",
+        "normal": "pbr/rocky_trail/normal.jpg",
+        "disp": "pbr/rocky_trail/disp.png",
+        "ao": "pbr/rocky_trail/ao.jpg"
+      },
+      "size_m": 2.0,
+      "size_from": "source",
+      "author": "Amal Kumar",
+      "fetched": "2026-12-21",
+      "source_id": "rocky_trail",
+      "res": "2k"
+    },
+    {
+      "id": "brown_mud_rocks_01",
+      "kind": "pbr",
+      "group": "mud",
+      "tags": [
+        "forest",
+        "gravel",
+        "loose stones",
+        "moss",
+        "mud",
+        "natural",
+        "organic matter",
+        "outdoor",
+        "plant debris",
+        "plants",
+        "riverbank",
+        "rocks",
+        "rocky soil",
+        "scattered weeds",
+        "stones",
+        "terrain",
+        "weeds",
+        "wet ground"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/brown_mud_rocks_01",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/brown_mud_rocks_01/color.jpg",
+        "rough": "pbr/brown_mud_rocks_01/rough.jpg",
+        "normal": "pbr/brown_mud_rocks_01/normal.jpg",
+        "disp": "pbr/brown_mud_rocks_01/disp.png",
+        "ao": "pbr/brown_mud_rocks_01/ao.jpg"
+      },
+      "size_m": 1.3,
+      "size_from": "source",
+      "author": "Rob Tuytel",
+      "fetched": "2026-12-21",
+      "source_id": "brown_mud_rocks_01",
+      "res": "2k"
+    },
+    {
+      "id": "rough_plaster_broken",
+      "kind": "pbr",
+      "group": "plaster",
+      "tags": [
+        "brown",
+        "cement",
+        "damaged",
+        "dirty",
+        "man made",
+        "old",
+        "outdoor",
+        "patches",
+        "peeling",
+        "plaster",
+        "plaster-concrete",
+        "plastered",
+        "rough",
+        "uneven",
+        "wall",
+        "weathered"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rough_plaster_broken",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/rough_plaster_broken/color.jpg",
+        "rough": "pbr/rough_plaster_broken/rough.jpg",
+        "normal": "pbr/rough_plaster_broken/normal.jpg",
+        "disp": "pbr/rough_plaster_broken/disp.png",
+        "ao": "pbr/rough_plaster_broken/ao.jpg"
+      },
+      "size_m": 1.5,
+      "size_from": "source",
+      "author": "Rob Tuytel",
+      "fetched": "2026-12-21",
+      "source_id": "rough_plaster_broken",
+      "res": "2k"
+    },
+    {
+      "id": "aerial_rocks_02",
+      "kind": "pbr",
+      "group": "rock",
+      "tags": [
+        "aerial",
+        "cave",
+        "cliff",
+        "moss",
+        "natural",
+        "outdoor",
+        "rock",
+        "rock face",
+        "rocks",
+        "rough",
+        "terrain"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/aerial_rocks_02",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/aerial_rocks_02/color.jpg",
+        "rough": "pbr/aerial_rocks_02/rough.jpg",
+        "normal": "pbr/aerial_rocks_02/normal.jpg",
+        "disp": "pbr/aerial_rocks_02/disp.png",
+        "ao": "pbr/aerial_rocks_02/ao.jpg"
+      },
+      "size_m": 50.0,
+      "size_from": "source",
+      "author": "Rob Tuytel",
+      "fetched": "2026-12-21",
+      "source_id": "aerial_rocks_02",
+      "res": "2k"
+    },
+    {
+      "id": "cliff_side",
+      "kind": "pbr",
+      "group": "rock",
+      "tags": [
+        "boulder",
+        "canyon",
+        "cliff",
+        "collection: namaqualand",
+        "eroded",
+        "landscape",
+        "mountain",
+        "natural",
+        "orange",
+        "outdoor",
+        "rock",
+        "rock face",
+        "rugged",
+        "sediment",
+        "terrain"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/cliff_side",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/cliff_side/color.jpg",
+        "rough": "pbr/cliff_side/rough.jpg",
+        "normal": "pbr/cliff_side/normal.jpg",
+        "disp": "pbr/cliff_side/disp.png",
+        "ao": "pbr/cliff_side/ao.jpg"
+      },
+      "size_m": 1.83,
+      "size_from": "source",
+      "author": "Dario Barresi, James Ray Cock, Jenelle van Heerden",
+      "fetched": "2026-12-21",
+      "source_id": "cliff_side",
+      "res": "2k"
+    },
+    {
+      "id": "rock_08",
+      "kind": "pbr",
+      "group": "rock",
+      "tags": [
+        "bare",
+        "boulder",
+        "coarse",
+        "geological",
+        "natural",
+        "outdoor",
+        "rock",
+        "rock face",
+        "rough",
+        "stone",
+        "terrain",
+        "uneven"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rock_08",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/rock_08/color.jpg",
+        "rough": "pbr/rock_08/rough.jpg",
+        "normal": "pbr/rock_08/normal.jpg",
+        "disp": "pbr/rock_08/disp.png",
+        "ao": "pbr/rock_08/ao.jpg"
+      },
+      "size_m": 1.5,
+      "size_from": "source",
+      "author": "Rob Tuytel",
+      "fetched": "2026-12-21",
+      "source_id": "rock_08",
+      "res": "2k"
+    },
+    {
+      "id": "rock_boulder_dry",
+      "kind": "pbr",
+      "group": "rock",
+      "tags": [
+        "boulder",
+        "chipped",
+        "cracked",
+        "damaged",
+        "eroded",
+        "flat",
+        "natural",
+        "outdoor",
+        "rock",
+        "rocks",
+        "rough",
+        "stone",
+        "terrain",
+        "uneven",
+        "weathered"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rock_boulder_dry",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/rock_boulder_dry/color.jpg",
+        "rough": "pbr/rock_boulder_dry/rough.jpg",
+        "normal": "pbr/rock_boulder_dry/normal.jpg",
+        "disp": "pbr/rock_boulder_dry/disp.png",
+        "ao": "pbr/rock_boulder_dry/ao.jpg"
+      },
+      "size_m": 1.8
+    },
+    {
+      "id": "rock_face_03",
+      "kind": "pbr",
+      "group": "rock",
+      "tags": [
+        "chipped",
+        "cliff",
+        "collection: verdant_trail",
+        "cracked",
+        "cracks",
+        "eroded",
+        "natural",
+        "outdoor",
+        "rock",
+        "rock face",
+        "rocks",
+        "rough",
+        "rugged",
+        "stone",
+        "terrain",
+        "uneven",
+        "wall",
+        "weathered"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rock_face_03",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/rock_face_03/color.jpg",
+        "rough": "pbr/rock_face_03/rough.jpg",
+        "normal": "pbr/rock_face_03/normal.jpg",
+        "disp": "pbr/rock_face_03/disp.png",
+        "ao": "pbr/rock_face_03/ao.jpg"
+      },
+      "size_m": 2.7
+    },
+    {
+      "id": "aerial_beach_01",
+      "kind": "pbr",
+      "group": "sand",
+      "tags": [
+        "aerial",
+        "beach",
+        "costal",
+        "natural",
+        "ocean",
+        "outdoor",
+        "sand",
+        "seaside",
+        "terrain",
+        "wavy"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/aerial_beach_01",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/aerial_beach_01/color.jpg",
+        "rough": "pbr/aerial_beach_01/rough.jpg",
+        "normal": "pbr/aerial_beach_01/normal.jpg",
+        "disp": "pbr/aerial_beach_01/disp.png",
+        "ao": "pbr/aerial_beach_01/ao.jpg"
+      },
+      "size_m": 30.0,
+      "size_from": "source",
+      "author": "Rob Tuytel",
+      "fetched": "2026-12-21",
+      "source_id": "aerial_beach_01",
+      "res": "2k"
+    },
+    {
+      "id": "damp_sand",
+      "kind": "pbr",
+      "group": "sand",
+      "tags": [
+        "beach",
+        "brown",
+        "coarse",
+        "costal",
+        "footprints",
+        "grainy",
+        "granular",
+        "ground",
+        "moist",
+        "outdoor",
+        "playground",
+        "riverbank",
+        "sand",
+        "sandpit",
+        "wet"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/damp_sand",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/damp_sand/color.jpg",
+        "rough": "pbr/damp_sand/rough.jpg",
+        "normal": "pbr/damp_sand/normal.jpg",
+        "disp": "pbr/damp_sand/disp.png",
+        "ao": "pbr/damp_sand/ao.jpg"
+      },
+      "size_m": 2.04,
+      "size_from": "source",
+      "author": "eye-candy.xyz",
+      "fetched": "2026-12-21",
+      "source_id": "damp_sand",
+      "res": "2k"
+    },
+    {
+      "id": "rough_wood",
+      "kind": "pbr",
+      "group": "wood",
+      "tags": [
+        "aged",
+        "cracked",
+        "natural",
+        "natural grain",
+        "natural wood",
+        "old",
+        "outdoor",
+        "rough",
+        "timber",
+        "uneven",
+        "weathered",
+        "wood"
+      ],
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rough_wood",
+      "licence": "CC0 1.0",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "files": {
+        "color": "pbr/rough_wood/color.jpg",
+        "rough": "pbr/rough_wood/rough.jpg",
+        "normal": "pbr/rough_wood/normal.jpg",
+        "disp": "pbr/rough_wood/disp.png",
+        "ao": "pbr/rough_wood/ao.jpg"
+      },
+      "size_m": 0.5
+    }
+  ]
+}

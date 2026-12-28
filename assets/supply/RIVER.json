@@ -1,0 +1,51 @@
+{
+  "files": {
+    "ao": {
+      "path": "pbr/damp_sand/ao.jpg",
+      "sha256": "55093a8cce7ce9cc2ee4d86cb5182fb447cb747efd6faf68b2044513be0e55eb"
+    },
+    "color": {
+      "path": "pbr/damp_sand/color.jpg",
+      "sha256": "31225a161db73c919a2e6bb780d0e9b16df77a8f4d13cfb9d0ed815093b43483"
+    },
+    "disp": {
+      "path": "pbr/damp_sand/disp.png",
+      "sha256": "b579cb1fa57df50789145f9856a3f22bde35f95b1f3b4e25e7fa799f3f1d8de8"
+    },
+    "normal": {
+      "path": "pbr/damp_sand/normal.jpg",
+      "sha256": "cb4a4f7f5d87d037661aa5b312471eaccb58d071bacde24f437d5a94a41beaee"
+    },
+    "rough": {
+      "path": "pbr/damp_sand/rough.jpg",
+      "sha256": "7dabfbd6f9343efe4c8448a3795b4dda889c08ab90f6a1a4f989c397c1e686e6"
+    }
+  },
+  "package": "RIVER",
+  "request": {
+    "fallback": "Generate sediment strata, sandy grain and meandering ribbons of darker silt with procedural textures on the riverbed.",
+    "kind": "pbr",
+    "tags": [
+      "damp",
+      "sand"
+    ]
+  },
+  "source": {
+    "author": "eye-candy.xyz",
+    "extent_m": null,
+    "fetched": "2026-12-21",
+    "id": "damp_sand",
+    "kind": "pbr",
+    "licence": "CC0 1.0",
+    "measured": true,
+    "resolution": [
+      2048,
+      2048
+    ],
+    "size_from": "source",
+    "size_m": 2.04,
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/damp_sand"
+  },
+  "status": "supplied"
+}

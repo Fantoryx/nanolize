@@ -1,0 +1,51 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/sandy_gravel_02/ao.jpg",
+   "sha256": "284688f65c7b72a5bc169b352147cebff0ff335bba107375b79a27da16e5f64b"
+  },
+  "color": {
+   "path": "pbr/sandy_gravel_02/color.jpg",
+   "sha256": "db0d563089e4a4e2f6da0172297168718c9bd4413ff7912f0180bfda33b8c2b3"
+  },
+  "disp": {
+   "path": "pbr/sandy_gravel_02/disp.png",
+   "sha256": "c3bc477d7b24a836e04a300a32b30c72077294e3fe77bbc72ce98f20749e0c01"
+  },
+  "normal": {
+   "path": "pbr/sandy_gravel_02/normal.jpg",
+   "sha256": "ad1e336887cb37b7d3dd1ce4719ab393425fa715dffaffe01381d97d207d2248"
+  },
+  "rough": {
+   "path": "pbr/sandy_gravel_02/rough.jpg",
+   "sha256": "e34b6cf6f59bd17293eca5b629d2a8af8d544587c61d5ec5002e25d6c72de851"
+  }
+ },
+ "package": "DESERT",
+ "request": {
+  "fallback": "Use measured procedural wind slip profiles, flecked calcareous sand and broken reg with local CC0 gravel.",
+  "kind": "pbr",
+  "tags": [
+   "desert",
+   "sand"
+  ]
+ },
+ "source": {
+  "author": "Dario Barresi",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "sandy_gravel_02",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": true,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "source",
+  "size_m": 2.53,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/sandy_gravel_02"
+ },
+ "status": "supplied"
+}

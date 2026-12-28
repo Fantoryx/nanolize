@@ -1,0 +1,50 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/rock_boulder_dry/ao.jpg",
+   "sha256": "cc27725b9bd4b3482823ced876ea5a4ff4cef8485a8193f6f071b56a3a2bb14d"
+  },
+  "color": {
+   "path": "pbr/rock_boulder_dry/color.jpg",
+   "sha256": "c66de7f7b48ef1ba542c17af780787ca6d43da2160a46ff3544dd9fcdf65ca30"
+  },
+  "disp": {
+   "path": "pbr/rock_boulder_dry/disp.png",
+   "sha256": "e07b06123bda2156f2a0fef79b0edb77280295135cb5063e7794998ff3e69a90"
+  },
+  "normal": {
+   "path": "pbr/rock_boulder_dry/normal.jpg",
+   "sha256": "72a3c96d563fc17ac36c568802e106222e6480512d98e07318e1f431cea33dd6"
+  },
+  "rough": {
+   "path": "pbr/rock_boulder_dry/rough.jpg",
+   "sha256": "63bb4105e6f60b5968da785afc292b94026a5afa6f18388e98b00232e9e2c433"
+  }
+ },
+ "package": "RUINS",
+ "request": {
+  "fallback": "Use a layered procedural stone skin with pitted chalk, darker deposits and short flakes aligned with the bedding.",
+  "kind": "pbr",
+  "tags": [
+   "boulder",
+   "chipped",
+   "weathered"
+  ]
+ },
+ "source": {
+  "extent_m": null,
+  "id": "rock_boulder_dry",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "unspecified",
+  "size_m": 1.8,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/rock_boulder_dry"
+ },
+ "status": "supplied"
+}

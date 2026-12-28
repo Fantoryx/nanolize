@@ -1,0 +1,52 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/cliff_side/ao.jpg",
+   "sha256": "1eece16c4b89c4acc5e2d3e66cf1b34403e8404f75630df227a854f735c495cd"
+  },
+  "color": {
+   "path": "pbr/cliff_side/color.jpg",
+   "sha256": "bc6f92d72eb6383ecc3a1094ed9f5b37efb36ccf83cf29699bb5990e6775afee"
+  },
+  "disp": {
+   "path": "pbr/cliff_side/disp.png",
+   "sha256": "be974eb7ef5ecb17be1a574c8cadf09d47794983cacc0c27e953bbe47dedfd6f"
+  },
+  "normal": {
+   "path": "pbr/cliff_side/normal.jpg",
+   "sha256": "eec5c0bb3daa1ad72f0f9c1d19caf78e84dfedcf3283b35b5a5dcf163718025f"
+  },
+  "rough": {
+   "path": "pbr/cliff_side/rough.jpg",
+   "sha256": "7fd4f6d289b1b44c812533eaea7802e640dda55070b9746025a9d33117a1bd1f"
+  }
+ },
+ "package": "BLUFF",
+ "request": {
+  "fallback": "Model recessed and jointed beds, then use broken bands of patina, chalk and pitting in a procedural limestone material",
+  "kind": "pbr",
+  "tags": [
+   "cliff",
+   "sediment",
+   "eroded"
+  ]
+ },
+ "source": {
+  "author": "Dario Barresi, James Ray Cock, Jenelle van Heerden",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "cliff_side",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": true,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "source",
+  "size_m": 1.83,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/cliff_side"
+ },
+ "status": "supplied"
+}

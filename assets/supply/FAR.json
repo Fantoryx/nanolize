@@ -1,0 +1,12 @@
+{
+ "package": "FAR",
+ "reason": "no match with a unique id, allowed source page and CC0 licence",
+ "request": {
+  "fallback": "Model chipped limestone blocks with per-stone mineral colours, streaked crusts, and procedural roughness and relief in metres.",
+  "kind": "pbr",
+  "tags": [
+   "limestone"
+  ]
+ },
+ "status": "refused"
+}

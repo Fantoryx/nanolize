@@ -1,0 +1,52 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/rock_08/ao.jpg",
+   "sha256": "2785bac58ce6d53a179ea81120da211d849bdcec3bb35a108b080f76762fd213"
+  },
+  "color": {
+   "path": "pbr/rock_08/color.jpg",
+   "sha256": "1d55cc7c6357ad30b9486c38f280c6da095a0a07246b2659403a3a36006db521"
+  },
+  "disp": {
+   "path": "pbr/rock_08/disp.png",
+   "sha256": "866391452999271579c0e419bde021ea49ec86b54a87f0f226d8240ea05ddaa3"
+  },
+  "normal": {
+   "path": "pbr/rock_08/normal.jpg",
+   "sha256": "5577d9766de427110c43b4d50be021389599421fd3f0249b1ee07e40bf27738e"
+  },
+  "rough": {
+   "path": "pbr/rock_08/rough.jpg",
+   "sha256": "7605d6f529bed165c52486d221f2778632e34012f9cb06645377e374cad0b647"
+  }
+ },
+ "package": "RIDGE",
+ "request": {
+  "fallback": "Form fossil-rich limestone from aragonite flecks, pitted crust and thin eroding bedding in a procedural shader.",
+  "kind": "pbr",
+  "tags": [
+   "rock",
+   "coarse",
+   "bare"
+  ]
+ },
+ "source": {
+  "author": "Rob Tuytel",
+  "extent_m": null,
+  "fetched": "2026-12-21",
+  "id": "rock_08",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": true,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "source",
+  "size_m": 1.5,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/rock_08"
+ },
+ "status": "supplied"
+}

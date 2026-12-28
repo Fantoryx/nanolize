@@ -1,0 +1,51 @@
+{
+ "files": {
+  "ao": {
+   "path": "pbr/rough_wood/ao.jpg",
+   "sha256": "3bf2da279765a3e183686b0c27f9a5322361092980a259a0f634a75189a742e2"
+  },
+  "color": {
+   "path": "pbr/rough_wood/color.jpg",
+   "sha256": "0bd2b3195db9b54d55aa0f842801220ec5e1d389f5fc1e670b378bdaca3f8e7b"
+  },
+  "disp": {
+   "path": "pbr/rough_wood/disp.png",
+   "sha256": "11e031984e27ff58fa07b404e33ac9882b95f69b4686b7c8d352ff6f4bd4da2b"
+  },
+  "normal": {
+   "path": "pbr/rough_wood/normal.jpg",
+   "sha256": "b75cb1e989407e442c3255f3e05ea8c40162c0e5dc2efc9ef2515fce61319194"
+  },
+  "rough": {
+   "path": "pbr/rough_wood/rough.jpg",
+   "sha256": "38343cb062e7fadcda513ded0b17271c9d7f1da56765d03508dc84c8ff1bd475"
+  }
+ },
+ "package": "SAIL",
+ "request": {
+  "fallback": "Carve lengthwise grain and cracks with stretched noise on each plank.",
+  "kind": "pbr",
+  "tags": [
+   "rough",
+   "wood",
+   "cracked",
+   "timber"
+  ]
+ },
+ "source": {
+  "extent_m": null,
+  "id": "rough_wood",
+  "kind": "pbr",
+  "licence": "CC0 1.0",
+  "measured": false,
+  "resolution": [
+   2048,
+   2048
+  ],
+  "size_from": "unspecified",
+  "size_m": 0.5,
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/rough_wood"
+ },
+ "status": "supplied"
+}
